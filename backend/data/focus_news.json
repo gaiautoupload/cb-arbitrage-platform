@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T17:00:24+08:00",
+  "generated_at": "2026-11-29T17:00:30+08:00",
   "source": "Google News RSS",
   "request_policy": "focus watchlist only; one query per stock; retries with backoff; preserve prior cache on failure",
   "stocks": {
@@ -44,12 +44,6 @@
           "published_at": "2026-06-24T15:00:00+08:00"
         },
         {
-          "title": "【10:11 即時新聞】雙鍵(4764)股價大漲逾9%，特化與CCL關鍵材料題材發酵＋多頭均線與主力買盤推升創高動能 - CMoney投資網誌",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTzRxdFM2Q3YtaFhBQ0hxWjA1SmFiV1lUSG9kdjdFcEk1Qzg0bkg3ejlDUkxLa1ZwNEV2cTlNa0RCb1ZrUkxhQjB1cUREV09OLXJsNTJJbVlOMVk1c1JvbFNVSTZMZjFRRUZfdWhpdWdxMXluQ0RrU0diWFV5NmNQcDh1dDBjQUp6dWRuRUh3?oc=5",
-          "source": "CMoney投資網誌",
-          "published_at": "2026-03-12T15:00:00+08:00"
-        },
-        {
           "title": "【09:13 即時新聞】雙鍵(4764)急挫跌停，電子材料題材退燒、籌碼鬆動壓力湧現 - CMoney投資網誌",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNnZ6OWN5SzdzN29QcWh5R2I0ZVRib1ZwSzh1ZVJEOXhkR3BGejZkQWE2b3hpRU1NRGVCd1QyWDFIaUVSbFNvVWxyMnpTVmJNMDM4cnJETjdlY2lxZjlaM05mVW5LYVJqUjVyS1ZkQy1tRGtGS1NOSkYzOEtzLW5DMmVsUTRwcUdRUWlDckxR?oc=5",
           "source": "CMoney投資網誌",
@@ -60,6 +54,12 @@
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Gc091SEJ4WHY3UWxVVmhCbW16Tk82cUhsNURsQ29Banpqakd5S3F0bmYzWk9PT0FvX193b3RPLTlZcVdPdEVIX2l6UUdjR0ZNdUxhaHc2TEdHN0xIRmM1VmpxRWEtSGdpWllMLTB3emhKVEtvVVlwV1pSYkpVUQ?oc=5",
           "source": "CMoney投資網誌",
           "published_at": "2025-12-03T16:00:00+08:00"
+        },
+        {
+          "title": "【09:21 即時新聞】雙鍵(4764)強勢漲停，技術面多頭排列、籌碼活絡，化工族群資金湧入推升短線動能 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPc3JsVDI4cHpWYW9uSG5fNXlnS0RoMnlKdFRobkVFc2czbDJlRnpLU1lPVHcyNDhUMlY5RUtsOWczcUVOaTJnMjIxWHliYXduV3J1czNOa1ZNYU9XNU8xTWx2TlBGYjQ?oc=5",
+          "source": "CMoney",
+          "published_at": "2025-10-22T15:00:00+08:00"
         },
         {
           "title": "雙鍵(4764) 今日股價與討論 - 股市爆料同學會 - CMoney",
@@ -75,64 +75,64 @@
       "query_url": "https://news.google.com/rss/search?q=%22%E8%81%AF%E9%9B%BB%22%202303%20%E8%82%A1%E7%A5%A8&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "items": [
         {
-          "title": "聯電（2303）做什麼？股價為何打入跌停？成熟製程到矽光子新動能，資本支出與擴產計畫一次掌握 - 永豐金證券",
-          "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxOUzJoSS1ObzFmbm9SLWtwT21STzQ3UUhNTnZKZXY5ak5IM2o1Mk1VdmpiRFVjcDU2dDJ1TWdGaHpQMWJaS0dLN1c1NUJFX1ZnZXplczRwbmRXQXBuVHhlZlFnVnJiR2FMbDlJZW0zSDJPaXdoTjFYUnM0ejBPQ29seEI0WkQ5RzZ2RmdiR0lpZHNlcHljYTlpbFdxVVk1SjE0ZFNTeU1Rd1hhZk5UNVJIT0ozR2NOTFNvaFVxalVfcnhjV1lIMFVJNXJRRFJkSU9tekJZVFFfZFZyZ19ES3c2cnhjc0lENExaOE8zaDRZOVRTTkllckpqamZMZUFSS1Q3WTBaVmpNN2dXR1FBZXByck1MLXZobTlaY3dpTGZVVHBHWlpUcWRxTXN5dWVHYlVNVWVYMjR3QVQwdU9uV1YxVHh6SlZLVHFpdmFjclRzMXNPVEJtSlZHYnl6eDRtcG4xTDVlVWhKcGlScy15NHFJRnFXajVsWWwyYXRlNzZfalEyUTRKN2ZCdnFabm9MUHJJTjZ5d3J0UXFYNlJ5d2k3dEFhQ29LbFBObDEtVnRPaGtvLXRadnZZMkhORnFIRXVrNXpUY3hIQWVzR0VBNGhSNDEwaERpTHgwR25sMkVvYmV0b05idlBXNTlrSUZBSTdlcGVKc2g4YTgxVWdPSWM4YWdqUUxLdjdFZE01MmYwb1hPMFI4d2prRjZsc19uRnRiMWV1akMtOTlJR1BYQjZfWkxPcHh5aHhnLXdYWDRXWjhrdktLYUE?oc=5",
+          "title": "聯電（2303）二度籌資！570億海外發債是利多還是警訊？｜股市話題｜豐雲學堂 2026 年 11 月 - 永豐金證券",
+          "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxNNjV2c3QzMURleDFFd1BET1hyWWdxM0JiaXM1S1BCQ0VfOU9ZZzlrakFxMFVzUWQtTkFlWE96cWVSaXRaN1RXdFp2TWxFNjhYdURBMV9RSUhNSkNXVmNnejdIT2I3MDhVV2J2NExSZDRWblNINWtQbWdSS0FXQWs0NjNlTmpjUm9WWG9fSVNUS1h6bzhsX1RXLVJGQURTWDFJNzZ5SmZsMDFYeUdvNzhaN1lzbXNndTd4dXZOc3JxM1hoUGFHcTZ2NlhIOHFwVXhEMHRfV1pzdV9sejdDWFJjVDdKWDRLRkU5cnZuUHFuTmpnQjRPVE5qcENqNlhraENZNXpyNlAtZDJTdmg0bDQ1YTBPcW14VFBrVmxYTHh0djVQM2dGTWhJbUdwVDdQWU1hLWxmMk5lS0k0Tk9hMHB0RW4tbWRQVGpMRHB0eThuMmNCMHRVa3I2Rnc3RHdiaFdqNDlyLXlZMW9hNEtvZWdjTmdLVUZ0WWZ3RHhKdWZVSmxOWWVTOVVfSm5mOFFmTjZPT1dTag?oc=5",
           "source": "永豐金證券",
-          "published_at": "2026-11-26T08:38:30+08:00"
+          "published_at": "2026-08-27T15:24:09+08:00"
         },
         {
-          "title": "2303 聯電 - 【11/09 熱門股分析-聯電(2303)】 - 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5veWw0cS1aUWQ2NmFRcWZINmUyZTZBRm9qOElFY1FQRTRLS29tQTVrTm8wMW9LWlhUTEhfZF9JTWp1djA4a1BlODY3cmtqYmdodnk3VGFSeWY?oc=5",
-          "source": "CMoney",
-          "published_at": "2026-11-09T16:00:00+08:00"
-        },
-        {
-          "title": "2303 聯電 - 聯電2303 | 2026/10/12 盤前資訊分享- 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pZENrRmFPT0l5ZWw2d1JjTnRlOGFsYl9wVjFWRzRXaWpwQjJUUEswbDlyeHVUMUFPTW1uczFVdzJiX0dpWnpob2dEVmhzb3BzSWNrYTJoVi0?oc=5",
-          "source": "CMoney",
-          "published_at": "2026-10-11T15:00:00+08:00"
-        },
-        {
-          "title": "《台北股市》不斷更新！最旺9月營收股 聯電登最強人氣王 - 富聯網",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdUdFUEdQZWgzTzU5a1pwb2JDTURiWFhjWlZuZkloQTRuRDl3M0t1OXdJRC1veGQzUHlZMS1UVHJ0WkN2NTBqSVNYVkI1S0taUG9qZEdRYzZTZEprM3Z1WjNEeDJBS0hJRmFmanY5dHRsTTdyY05nOVZRYnpaQ1dSM1p2QWNzWFZ5?oc=5",
-          "source": "富聯網",
-          "published_at": "2026-10-11T15:00:00+08:00"
-        },
-        {
-          "title": "聯電今天爆跌的原因？ - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rUzRHTjBBVHI3V3QyVlA4MEZJWENIZmVNRlhFckVsNUxOUXg0V2p2OFl6NFRvQmR3ZFlHanQ4eHJ0RUc4RkFhcEJwQ2tacTNuTW1MbEFZNEQ?oc=5",
-          "source": "CMoney",
-          "published_at": "2026-10-05T15:00:00+08:00"
-        },
-        {
-          "title": "2303 聯電 - 量要出來- 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VZ29iT2gxbXBaS1lsQVY1b1IxQUxCbG01N0hNNHp2d0VETk5lRHNGN0FGXzI2RDF0aUZzZ083T0tQbldSem5pbzZWUHBWcDJSYUN5V19qQXI?oc=5",
-          "source": "CMoney",
-          "published_at": "2026-10-04T15:00:00+08:00"
-        },
-        {
-          "title": "三大法人買賣超 – 外資買超(2454)聯發科、(3711)日月光投控，投信買超(2303)聯電、(1815)富喬，法人合計賣超503.12億元 - 永豐金證券",
-          "url": "https://news.google.com/rss/articles/CBMi6wRBVV95cUxPRDFDVzBIRjFpMThTVU9IeGNzamtjb3pWdEdGc25OUW5pc0FRTlBRUWtQYnJRTUdNbWJ3WWxsaG96NU5SSmZER3NsMGptV21ONmdQbEI2LS1VMHdVUnVMamV2MTh2bERNQ1hWdmNQZ2JkZEl0UjhKOFpJYkc1MC1uLVhpUmtFLUtldUl0akNsTERhXzhLak1XYVZiWnN5V0c3Q1djajJPRW9FVmZrM2t1VUczUzBKVUVod1oxVFdCSUZJR0lxQjdlUzlTX0dXQkJNUFRVV2NCeDNJOHp4dFY3a0kwb1g0Y0VUaHd1M2JwXzhBUERwSGdEWE1BSUNIMGdOZ1dnMENxMzh1alo4MTN0UmNVNlpsTzE1dUhxa3pmaUd3bWxVclRTZjBUY1pwelh5dGRaNXFaUTZFcEMtNE9qTU1COGVuVEF1Y3E5eVIxX1ZJOU5VcVlMaHRIT3R3ZDVyQ0l1N0pqZ09mbnMxYU5iSGtzZlJvb2szaDRzT0Z5YVZoWmw4TzMwakhKMFo1ZmNMQjItMS1xWFl2TUZfRTA1Z1psQWRYclBuTlNUaUJYcDBoNEFoWFVzZWlNVEpTVUxDNVFScXhUTjZzaS1VN2sycncwOVlRTGljNkdUWXZrdmpCaC1WY3JMNHQwU3RFNmJKakQ0eVRmOUV5d0hhbUxoN09JenFhOV9YRzMzUkRDSGpRZVV3aFRGR0lJSUxiNW9JQUxkSHJFSUsteGc1Um82YUpvdFdlc1RQVExrendxcGZ6S2tSNUVrQU50bkp0dDFPVUlzU1JYb19qUlp4cUZpbDdLUTh1Zl95cDZj?oc=5",
+          "title": "聯電(2303)急跌後想抄底怎麼觀察？｜大戶投策略選股｜急跌抄底地板股｜豐雲學堂2026 年 11 月 - 永豐金證券",
+          "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNelhzS2VENlNXQ0RWQ003MGgxMVBhQ0hlWXhoM1ZlbGwyMS1odmZrMVY4Q1pUUHlxdFBPR2lIa2RyZnFDdHhfRkVmc0I1d2FBcWN0QjhqTHdhZ2F2ZE5YcE1rZkQtUktjd0RPaENHUTVuSXh3ZFh5VnRqa1FiTG1fYnVqZG9XMnFEWGctbmRzZjdEaUZaaFNWUmFTMzhaY3RiakhPbU5VZ1VQRE53UWFlZHdBazJxeDBueFBuMVc2RThIVmt3LVhPMmRYVkRtMS1BN2xzOU5KT1dfR2x1d1M2aWk1MnNKcm9KTkpYclFJc1BGRS1EbWJOb0xrbVdNRnIwZ3MwalkyNzRWR2FKUWlaTXA0clRlU2NiT2dSWnI2WjJhZ1BDdWdYeE9za3NhMzhHZGtHenRrUk9lRi1keVhTZ0hfdDVsdXV5UzNoVE9aTkxvZXlTSUlnUkRhSWVUeDh1WVdpVm1TZG5YWWZITG1PeHlObFVXYXlkT0dud193UktLNThZQTBOREVJTGxUZnFhOVg3d2RwYVlKVnNrenJ0aE1zRFd0TTRoT0lRM1N6ZnJEMklsMWZ0Qk1ZbGx0bHM?oc=5",
           "source": "永豐金證券",
-          "published_at": "2026-09-10T15:00:00+08:00"
+          "published_at": "2026-07-20T15:47:36+08:00"
         },
         {
-          "title": "【即時新聞】最新聯電股票爆量31萬張轉強，法人狂掃逾5萬張還能追嗎？ - CMoney投資網誌",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUWp1aWZ1SGp5NEM4WkhUY2xZX01xV3VqY2hRLUR0Z0MyVHdHNGpENjRsYVpYbWpJT25HYjQxVDdCcnNyYklsN1V2cnM5QUZoZlBrZXlBWmtYRVJqZ1VPWnl4QVJBWWZxdkJCV2ZGbXpsYUdkX2NMQ1Rpcm5oSXRCZFZNYWpvM0FIa282Y0xuNm4?oc=5",
-          "source": "CMoney投資網誌",
-          "published_at": "2026-09-08T15:00:00+08:00"
+          "title": "聯電列處置股關禁閉，股價下殺近6%可以買？外資連3天買超逾11萬張、目標價又調升：4成空間還不賴 - 今周刊",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZFM4bTY5RGtJNGlUNHlud0F6dWVsYkpabDJmSUhuczJMVXVnV0ZWQUN3TjVlLTNfODk3RjllM0hmM3hzbGtyVlhjYUY2azVPbGViREJUeWRBekZaX2IyUDdoSDF3ZEdrcG9Rd1VZQlZlQkhZNEFQSWxLYmxzeXRleQ?oc=5",
+          "source": "今周刊",
+          "published_at": "2026-07-02T15:00:00+08:00"
         },
         {
-          "title": "聯電慣性 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JMmJJN19rNUZ4UWZDb0NXdTJ4blhWWWg0S21hd2xaeEUyS0cwRkRQdjNPc0wzajlvZkRxYS02SjZRRmJLb21Rb2s5ZjBfQ2lUSjBOWWFOV0I?oc=5",
-          "source": "CMoney",
-          "published_at": "2026-09-08T15:00:00+08:00"
+          "title": "群創(3481)股價飆49元、聯電(2303)逼120元現在買還有肉？最新目標價曝光！杜金龍示警台股恐跌6千點，教你高出低進操作法 - 今周刊",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVW1yQWIzX0p5alNxVXRma29uOWRrQ3ZBSThfZXliMU5CZ2Q0bDJBUEUxZHdEWWhxWURiSlV6NU5VOWNHMkYyLW4xaTFLNFRyd2JwemgzdnhHSlRiaVc0RlJMbDhHUy15QzFsLTFTWFE1a2h2UzZhZzk1ajEzd2ZucA?oc=5",
+          "source": "今周刊",
+          "published_at": "2026-05-25T15:00:00+08:00"
         },
         {
-          "title": "【即時新聞】聯電(2303)爆量31萬張鎖漲停，這「3檔概念股」多空走勢大分歧！ - CMoney投資網誌",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV3BpbDlXRDJEZG9wTUFxTVFUTXIxOEkxbmRKMzNvNGZsU0ZOZDNMMDNQdTd4S3ZSNlppSkUyQ1Z2Nk5VYjI2Z2tVNmV5RnY2dXBqd0xoeERxdUhTSzdZYUcyVXkzcUpOazk1VDBxWWU2WDUxMXVROUFpWXZ0SHlLV3RBT2FWLW5QOEtPc0lVVm8?oc=5",
-          "source": "CMoney投資網誌",
-          "published_at": "2026-09-08T15:00:00+08:00"
+          "title": "久違了！聯電明起實施庫藏股 預計買回自家股票5萬張 - 自由財經",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XR1pYc1RrR2JkTURoY2pxQ05XMGVZeDZDSVFEcXo1aTVwV1pmY0l5YUtoa1NwMjEyYnJXeXV5bTFBVFQ2Zm41OGVWS0hJVC1IQ2Zpc084RlNlTkNRcjNj0gFkQVVfeXFMT05pbGMybWxQRkpITFBmX1pxQXBuYXRyVkVneExSQlhuWUlWSWVudDFVY18zNU9fUGJIV1BJV0V6Tmo4QmJLTWFCaWtSUlVkNlQtbGpNb2x4eUFsNlVKbU1sWmhNSg?oc=5",
+          "source": "自由財經",
+          "published_at": "2026-04-29T15:00:00+08:00"
+        },
+        {
+          "title": "聯電為什麼漲停？68.3元爆量逾2萬張等買、前波80元有機會？聯電可以買嗎「先看底氣有多強」 - 今周刊",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMUgxaW4zOW5sS0NsRzVoRHBGX1dFWDhxb3lHRkplckJ4cnpmakJzTGFFZEdqWVFlYXZhTEdrbXF0eFZmRVByVGd1SWlRTk1LMm45akNoMzNfQ1lSWmhhWHJ5MERVamJVQVZMWjVpMU52eEVjd0pqQ0lPcEo2cm0xUg?oc=5",
+          "source": "今周刊",
+          "published_at": "2026-04-16T15:00:00+08:00"
+        },
+        {
+          "title": "2026聯電股東會紀念品怎麼領？零股股東可拿嗎？最後買進日是哪天？4大QA看懂領取地點、時間 - 永豐金證券",
+          "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxNaXo5b2xvSTlGcGdsSm9xNzhacVRSY0h6b2JYWmZaM3dqd3FsVEctc29LU0lqWWdqOWh3YkhUSXpRa3BzWmJVUnNncHZoUzJEdnRfdnh4WkF2WXpiVExZZE9XRWFQUU00R2lyYXotV2FxOHJrdzBEZ29WMkZoN2xkNkdqWHpvcFhxS0NxN2FmbTVyTFpxS05hb2puQWNKazJvNGxMYm1xX1ZlUWtBbzFzWGJIX29RRTJ1TjhFZGozaVF1MUVXTFpEX3Z1UE9QN185NVBELXZDdFVMeGhaYzlSSnhZakZYeUVJVXlsc0NqaTEtT2xSQWlpdHBEUE12OEV2czVEWFVLYXUxNVRpM3dZSzA4R3A1NWN1V0VuX3l3Y1k2SVp2bmJuRTFvYmdQd0xGQTRVd1c2SFVzd3o2RTdRUDQ1Z0JrZU5oeEI5SWxONkx0TlRYWHhqSmxiNzQwcWdhWlBzVk5lR3pTRDhXTmkxR2R4UW9GRV9GVEgxU25mVW5PU0tGYjZYcTJ2VnNQWnNqcUlrMnpmWktOUGJUSDN0MG80eGdqdVlHdGY5SEhUbUc4cmxoaXc2bzNJUHpuMHVDRGRHVTVycWw1VHI4eC15dXdvUW1HUVdLRHR1a1BPak05djVqYnZQUEcyekVpZWtKR19uZEZJd3NRSDZLRmZzNHhPUXNWd1UyY2Nfd3F0ck1nZjg2Smd3b1hXdUJ6akNmM3daY3dqTjFUN3luU2Uw?oc=5",
+          "source": "永豐金證券",
+          "published_at": "2026-03-10T13:08:25+08:00"
+        },
+        {
+          "title": "聯電(2303)想等跌回5字頭才買…股市老先覺看到兩徵兆：不要只想賺6%殖利率「翻倍不是更好」？ - 今周刊",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdEtmX2tBMnpobVJmMnVvZ0o2QzY3V1BMVDRZRGJzMjFRV3hpOEJFUmxqeXJwdllGMjdraldQQkVvbDFzaDhhVzNBUUgteWZRS21aZ3U4OUFKd0lUT2h6VzJLY1pMRHFKUTFVYjB2OHU3ZEpPdUNfVnVlVlVZUU9RMQ?oc=5",
+          "source": "今周刊",
+          "published_at": "2026-02-08T16:00:00+08:00"
+        },
+        {
+          "title": "抱到「聯電」就發了！2303 衝上79.7元直逼歷史天價，沒買股票也能賺？專家點名3檔ETF 賺翻了 - Storm.mg",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwY3NfWGNXdE5ITHMzWFBqREdfV1VVQ2huYnRjYjRoMHNHTllsNWEyVGVBX1RLLU91U3FmRUsydEtoc3B2RXhpQ3BCQXNhVlZQ?oc=5",
+          "source": "Storm.mg",
+          "published_at": "2026-01-29T16:00:00+08:00"
+        },
+        {
+          "title": "群創(3481)、聯電(2303)股價暴衝還能追嗎？專家曝陷阱：崩盤前夕有2徵兆 | 玩股網 | 風生活 - Storm.mg",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UVTBIV2V3TzdPVHhjcFFySXZ5ZC02SXR6bWl6QnA3RkNOQW9lblhHenFZQkk4U0pndS1wVzZUZG1VaTRyaWVFc2xSN2xzY0lh?oc=5",
+          "source": "Storm.mg",
+          "published_at": "2026-01-26T16:00:00+08:00"
         }
       ],
       "stale_cache": false
@@ -175,7 +175,7 @@
           "title": "焦點股》雍智科技：獲納MSCI成分股 亮燈漲停 - 自由時報",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxUjdieHItZHBDdnhmN1ZiYmlDd3oyaWxuRkhVQWctc2U4OS14WGhqLW9BMnJ2Nndfel94QU1mX3VfeDlPUm1vY2JZQkwybHByLWF5YW1lYmo?oc=5",
           "source": "自由時報",
-          "published_at": "2026-08-13T15:00:00+08:00"
+          "published_at": "2026-08-13T11:26:54+08:00"
         },
         {
           "title": "【07/22處置股公告】雍智科技(6683) 07/22到08/04列入處置股，採分盤交易-CMoney 小編 - CMoney投資網誌",
