@@ -10755,6 +10755,64 @@
     "parsed_at": "2026-11-28T17:00:24"
   },
   {
+    "date": "2026-12-03",
+    "time": "190743",
+    "stock_code": "2886",
+    "company_name": "兆豐金",
+    "event_title": "代本公司之子公司兆豐票券金融(股)公司公告取得\r\n威健實業(股)公司國內第八次無擔保轉換公司債",
+    "event_type": "OTHER",
+    "stage": "N/A",
+    "wiki_details": {},
+    "sentiment": "NEUTRAL",
+    "summary": "CB 相關公告: 代本公司之子公司兆豐票券金融(股)公司公告取得\r\n威健實業(股)公司國內第八次無擔保轉換公司債",
+    "parser": "rule_v2",
+    "parsed_at": "2026-12-04T19:28:37"
+  },
+  {
+    "date": "2026-12-03",
+    "time": "133726",
+    "stock_code": "3374",
+    "company_name": "精材",
+    "event_title": "公告董事會決議發行國內第一次無擔保轉換公司債(補充公告)",
+    "event_type": "CB_ISSUANCE",
+    "stage": "BOARD_RESOLUTION",
+    "wiki_details": {
+      "board_date": "115/12/03"
+    },
+    "sentiment": "NEUTRAL",
+    "summary": "董事會/股東會決議: 公告董事會決議發行國內第一次無擔保轉換公司債(補充公告)",
+    "parser": "rule_v2",
+    "parsed_at": "2026-12-04T19:28:37"
+  },
+  {
+    "date": "2026-12-03",
+    "time": "145156",
+    "stock_code": "3455",
+    "company_name": "由田",
+    "event_title": "公告本公司申請展延115年國內第一次無擔保轉換公司債暨\r\n國內第二次無擔保轉換公司債募集期間",
+    "event_type": "CB_ISSUANCE",
+    "stage": "FINAL_PRICING",
+    "wiki_details": {},
+    "sentiment": "BULLISH",
+    "summary": "最終訂價: 公告本公司申請展延115年國內第一次無擔保轉換公司債暨\r\n國內第二次無擔保轉換公司債募集期間",
+    "parser": "rule_v2",
+    "parsed_at": "2026-12-04T19:28:37"
+  },
+  {
+    "date": "2026-12-03",
+    "time": "174117",
+    "stock_code": "4540",
+    "company_name": "全球傳動",
+    "event_title": "公告本公司國內第三次有擔保轉換公司債收足債款",
+    "event_type": "CB_ISSUANCE",
+    "stage": "PAYMENT_BANK",
+    "wiki_details": {},
+    "sentiment": "BULLISH",
+    "summary": "代收價款/專戶: 公告本公司國內第三次有擔保轉換公司債收足債款",
+    "parser": "rule_v2",
+    "parsed_at": "2026-12-04T19:28:37"
+  },
+  {
     "date": "2026-02-12",
     "time": "140510",
     "stock_code": "3260",

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T17:11:31",
-  "as_of": "2026-11-29",
+  "generated_at": "2026-12-04T19:47:15",
+  "as_of": "2026-12-04",
   "strategies": {
     "short": "官方發行日T確定後，T-16收盤審核，T-15開盤買入，T+9收盤賣出。",
     "long": "技術、法人與營收11分制；8分以上僅列候選，配合分批與移動停利。"
@@ -16,24 +16,24 @@
       "cb_stage_date": null,
       "added_at": "2026-07-16",
       "market": {
-        "date": "2026-11-27",
-        "close": 87.8,
-        "ma5": 87.68,
-        "ma10": 94.21,
-        "ma20": 110.63,
-        "ma60": 167.19,
+        "date": "2026-12-04",
+        "close": 103.0,
+        "ma5": 99.22,
+        "ma10": 93.45,
+        "ma20": 103.51,
+        "ma60": 156.05,
         "ma_bull": false,
-        "momentum_20d_pct": -39.86,
-        "distance_from_60d_high_pct": -64.45,
-        "volume_ratio_5v20": 0.66
+        "momentum_20d_pct": -8.85,
+        "distance_from_60d_high_pct": -54.53,
+        "volume_ratio_5v20": 1.06
       },
       "top1": {
-        "chip_date": "2026-11-27",
-        "foreign_net_5d_shares": 588759.0,
-        "foreign_net_20d_shares": 3620451.0,
+        "chip_date": "2026-12-04",
+        "foreign_net_5d_shares": -681317.0,
+        "foreign_net_20d_shares": 1501011.0,
         "trust_net_5d_shares": 0.0,
         "trust_net_20d_shares": 0.0,
-        "foreign_consecutive_buy_days": 2,
+        "foreign_consecutive_buy_days": 0,
         "trust_consecutive_buy_days": 0,
         "latest_trust_buy_pct_capital": 0.0,
         "share_count_date": "2025-12-31",
@@ -50,14 +50,14 @@
       "long_strategy": {
         "state": "avoid",
         "action": "暫不建立長線部位",
-        "score": 2,
+        "score": 1,
         "max_score": 11,
         "positives": [
-          "外資近5日買超",
           "最新月營收正成長"
         ],
         "risks": [
           "均線尚未多頭排列",
+          "外資近5日未買超",
           "投信近5日未買超"
         ],
         "exit_rules": [
@@ -79,26 +79,26 @@
       "cb_stage_date": "2026-06-03",
       "added_at": "2026-07-16",
       "market": {
-        "date": "2026-11-27",
-        "close": 87.5,
-        "ma5": 89.82,
-        "ma10": 89.82,
-        "ma20": 95.54,
-        "ma60": 125.4,
+        "date": "2026-12-04",
+        "close": 91.5,
+        "ma5": 93.1,
+        "ma10": 91.46,
+        "ma20": 93.37,
+        "ma60": 122.21,
         "ma_bull": false,
-        "momentum_20d_pct": -21.52,
-        "distance_from_60d_high_pct": -45.82,
-        "volume_ratio_5v20": 1.13
+        "momentum_20d_pct": -0.54,
+        "distance_from_60d_high_pct": -43.34,
+        "volume_ratio_5v20": 0.9
       },
       "top1": {
-        "chip_date": "2026-11-27",
-        "foreign_net_5d_shares": -116649750.0,
-        "foreign_net_20d_shares": -65098763.0,
-        "trust_net_5d_shares": 51592445.0,
-        "trust_net_20d_shares": -72949106.0,
+        "chip_date": "2026-12-04",
+        "foreign_net_5d_shares": -46200289.0,
+        "foreign_net_20d_shares": -57361306.0,
+        "trust_net_5d_shares": 53368604.0,
+        "trust_net_20d_shares": 8606709.0,
         "foreign_consecutive_buy_days": 0,
-        "trust_consecutive_buy_days": 3,
-        "latest_trust_buy_pct_capital": 0.1524,
+        "trust_consecutive_buy_days": 0,
+        "latest_trust_buy_pct_capital": -0.0028,
         "share_count_date": "2025-12-31",
         "outstanding_shares": 12588156300.0,
         "revenue_month": "2026-10",
@@ -145,26 +145,26 @@
       "cb_stage_date": "2026-07-08",
       "added_at": "2026-07-16",
       "market": {
-        "date": "2026-11-27",
-        "close": 697.0,
-        "ma5": 707.2,
-        "ma10": 743.6,
-        "ma20": 834.25,
-        "ma60": 1207.25,
+        "date": "2026-12-04",
+        "close": 814.0,
+        "ma5": 816.2,
+        "ma10": 761.7,
+        "ma20": 810.0,
+        "ma60": 1159.52,
         "ma_bull": false,
-        "momentum_20d_pct": -34.86,
-        "distance_from_60d_high_pct": -58.39,
-        "volume_ratio_5v20": 0.85
+        "momentum_20d_pct": 4.09,
+        "distance_from_60d_high_pct": -51.4,
+        "volume_ratio_5v20": 1.12
       },
       "top1": {
-        "chip_date": "2026-11-27",
-        "foreign_net_5d_shares": 371965.0,
-        "foreign_net_20d_shares": 658774.0,
-        "trust_net_5d_shares": -145000.0,
-        "trust_net_20d_shares": -139000.0,
-        "foreign_consecutive_buy_days": 3,
+        "chip_date": "2026-12-04",
+        "foreign_net_5d_shares": -54117.0,
+        "foreign_net_20d_shares": 473822.0,
+        "trust_net_5d_shares": -53000.0,
+        "trust_net_20d_shares": -195000.0,
+        "foreign_consecutive_buy_days": 0,
         "trust_consecutive_buy_days": 0,
-        "latest_trust_buy_pct_capital": -0.1165,
+        "latest_trust_buy_pct_capital": 0.0,
         "share_count_date": "2025-12-31",
         "outstanding_shares": 27467710.000000004,
         "revenue_month": "2026-10",
@@ -182,14 +182,16 @@
       "long_strategy": {
         "state": "avoid",
         "action": "暫不建立長線部位",
-        "score": 2,
+        "score": 3,
         "max_score": 11,
         "positives": [
-          "外資近5日買超",
+          "收盤站上MA20",
+          "20日動能為正",
           "最新月營收正成長"
         ],
         "risks": [
           "均線尚未多頭排列",
+          "外資近5日未買超",
           "投信近5日未買超"
         ],
         "exit_rules": [

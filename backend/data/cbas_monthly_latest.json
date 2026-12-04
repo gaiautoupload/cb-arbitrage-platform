@@ -1,162 +1,162 @@
 [
   {
-    "snapshot_date": "1151102",
+    "snapshot_date": "1151201",
     "institution_code": "102T",
     "institution_name": "合作金庫證券公司",
     "asw_fixed_income_outstanding": 93000.0,
     "aso_option_outstanding": 0.0,
     "total_outstanding": 93000.0,
     "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_dpsp_monthly_CBmcs007",
-    "fetched_at": "2026-11-29T17:10:27"
+    "fetched_at": "2026-12-04T19:43:15"
   },
   {
-    "snapshot_date": "1151102",
+    "snapshot_date": "1151201",
     "institution_code": "218T",
     "institution_name": "亞東證券公司",
-    "asw_fixed_income_outstanding": 142700.0,
+    "asw_fixed_income_outstanding": 146750.0,
     "aso_option_outstanding": 0.0,
-    "total_outstanding": 142700.0,
+    "total_outstanding": 146750.0,
     "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_dpsp_monthly_CBmcs007",
-    "fetched_at": "2026-11-29T17:10:27"
+    "fetched_at": "2026-12-04T19:43:15"
   },
   {
-    "snapshot_date": "1151102",
+    "snapshot_date": "1151201",
     "institution_code": "505T",
     "institution_name": "大展證券公司",
-    "asw_fixed_income_outstanding": 99370.0,
-    "aso_option_outstanding": 52930.0,
-    "total_outstanding": 152300.0,
+    "asw_fixed_income_outstanding": 106000.0,
+    "aso_option_outstanding": 63400.0,
+    "total_outstanding": 169400.0,
     "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_dpsp_monthly_CBmcs007",
-    "fetched_at": "2026-11-29T17:10:27"
+    "fetched_at": "2026-12-04T19:43:15"
   },
   {
-    "snapshot_date": "1151102",
+    "snapshot_date": "1151201",
     "institution_code": "538T",
     "institution_name": "第一金證券公司",
-    "asw_fixed_income_outstanding": 226770.0,
-    "aso_option_outstanding": 277560.0,
-    "total_outstanding": 504330.0,
+    "asw_fixed_income_outstanding": 220870.0,
+    "aso_option_outstanding": 290970.0,
+    "total_outstanding": 511840.0,
     "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_dpsp_monthly_CBmcs007",
-    "fetched_at": "2026-11-29T17:10:27"
+    "fetched_at": "2026-12-04T19:43:15"
   },
   {
-    "snapshot_date": "1151102",
+    "snapshot_date": "1151201",
     "institution_code": "585T",
     "institution_name": "統一證券公司",
-    "asw_fixed_income_outstanding": 610930.0,
-    "aso_option_outstanding": 1964900.0,
-    "total_outstanding": 2575830.0,
+    "asw_fixed_income_outstanding": 683630.0,
+    "aso_option_outstanding": 2446740.0,
+    "total_outstanding": 3130370.0,
     "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_dpsp_monthly_CBmcs007",
-    "fetched_at": "2026-11-29T17:10:27"
+    "fetched_at": "2026-12-04T19:43:15"
   },
   {
-    "snapshot_date": "1151102",
+    "snapshot_date": "1151201",
     "institution_code": "616T",
     "institution_name": "中國信託證券公司",
-    "asw_fixed_income_outstanding": 195610.0,
+    "asw_fixed_income_outstanding": 199510.0,
     "aso_option_outstanding": 0.0,
-    "total_outstanding": 195610.0,
+    "total_outstanding": 199510.0,
     "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_dpsp_monthly_CBmcs007",
-    "fetched_at": "2026-11-29T17:10:27"
+    "fetched_at": "2026-12-04T19:43:15"
   },
   {
-    "snapshot_date": "1151102",
+    "snapshot_date": "1151201",
     "institution_code": "700T",
     "institution_name": "兆豐證券公司",
-    "asw_fixed_income_outstanding": 166050.0,
+    "asw_fixed_income_outstanding": 183330.0,
     "aso_option_outstanding": 550.0,
-    "total_outstanding": 166600.0,
+    "total_outstanding": 183880.0,
     "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_dpsp_monthly_CBmcs007",
-    "fetched_at": "2026-11-29T17:10:27"
+    "fetched_at": "2026-12-04T19:43:15"
   },
   {
-    "snapshot_date": "1151102",
+    "snapshot_date": "1151201",
     "institution_code": "779T",
     "institution_name": "國票證券公司",
     "asw_fixed_income_outstanding": 36850.0,
-    "aso_option_outstanding": 314110.0,
-    "total_outstanding": 350960.0,
+    "aso_option_outstanding": 339150.0,
+    "total_outstanding": 376000.0,
     "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_dpsp_monthly_CBmcs007",
-    "fetched_at": "2026-11-29T17:10:27"
+    "fetched_at": "2026-12-04T19:43:15"
   },
   {
-    "snapshot_date": "1151102",
+    "snapshot_date": "1151201",
     "institution_code": "845T",
     "institution_name": "康和證券公司",
-    "asw_fixed_income_outstanding": 46860.0,
-    "aso_option_outstanding": 341180.0,
-    "total_outstanding": 388040.0,
+    "asw_fixed_income_outstanding": 61160.0,
+    "aso_option_outstanding": 368680.0,
+    "total_outstanding": 429840.0,
     "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_dpsp_monthly_CBmcs007",
-    "fetched_at": "2026-11-29T17:10:27"
+    "fetched_at": "2026-12-04T19:43:15"
   },
   {
-    "snapshot_date": "1151102",
+    "snapshot_date": "1151201",
     "institution_code": "910T",
     "institution_name": "群益金鼎證券公司",
-    "asw_fixed_income_outstanding": 1182610.0,
-    "aso_option_outstanding": 2442730.0,
-    "total_outstanding": 3625340.0,
+    "asw_fixed_income_outstanding": 1152850.0,
+    "aso_option_outstanding": 2499330.0,
+    "total_outstanding": 3652180.0,
     "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_dpsp_monthly_CBmcs007",
-    "fetched_at": "2026-11-29T17:10:27"
+    "fetched_at": "2026-12-04T19:43:15"
   },
   {
-    "snapshot_date": "1151102",
+    "snapshot_date": "1151201",
     "institution_code": "920T",
     "institution_name": "凱基證券公司",
-    "asw_fixed_income_outstanding": 2104340.0,
-    "aso_option_outstanding": 2857150.0,
-    "total_outstanding": 4961490.0,
+    "asw_fixed_income_outstanding": 2180130.0,
+    "aso_option_outstanding": 3070630.0,
+    "total_outstanding": 5250760.0,
     "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_dpsp_monthly_CBmcs007",
-    "fetched_at": "2026-11-29T17:10:27"
+    "fetched_at": "2026-12-04T19:43:15"
   },
   {
-    "snapshot_date": "1151102",
+    "snapshot_date": "1151201",
     "institution_code": "930T",
     "institution_name": "華南永昌證券公司",
-    "asw_fixed_income_outstanding": 81840.0,
+    "asw_fixed_income_outstanding": 94800.0,
     "aso_option_outstanding": 0.0,
-    "total_outstanding": 81840.0,
+    "total_outstanding": 94800.0,
     "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_dpsp_monthly_CBmcs007",
-    "fetched_at": "2026-11-29T17:10:27"
+    "fetched_at": "2026-12-04T19:43:15"
   },
   {
-    "snapshot_date": "1151102",
+    "snapshot_date": "1151201",
     "institution_code": "960T",
     "institution_name": "富邦證券公司",
-    "asw_fixed_income_outstanding": 1253180.0,
-    "aso_option_outstanding": 2559690.0,
-    "total_outstanding": 3812870.0,
+    "asw_fixed_income_outstanding": 1240500.0,
+    "aso_option_outstanding": 2654420.0,
+    "total_outstanding": 3894920.0,
     "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_dpsp_monthly_CBmcs007",
-    "fetched_at": "2026-11-29T17:10:27"
+    "fetched_at": "2026-12-04T19:43:15"
   },
   {
-    "snapshot_date": "1151102",
+    "snapshot_date": "1151201",
     "institution_code": "980T",
     "institution_name": "元大證券公司",
-    "asw_fixed_income_outstanding": 4327170.0,
-    "aso_option_outstanding": 7156830.0,
-    "total_outstanding": 11484000.0,
+    "asw_fixed_income_outstanding": 4583450.0,
+    "aso_option_outstanding": 7353140.0,
+    "total_outstanding": 11936590.0,
     "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_dpsp_monthly_CBmcs007",
-    "fetched_at": "2026-11-29T17:10:27"
+    "fetched_at": "2026-12-04T19:43:15"
   },
   {
-    "snapshot_date": "1151102",
+    "snapshot_date": "1151201",
     "institution_code": "9A0T",
     "institution_name": "永豐金證券公司",
-    "asw_fixed_income_outstanding": 736120.0,
-    "aso_option_outstanding": 1836360.0,
-    "total_outstanding": 2572480.0,
+    "asw_fixed_income_outstanding": 924190.0,
+    "aso_option_outstanding": 2134950.0,
+    "total_outstanding": 3059140.0,
     "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_dpsp_monthly_CBmcs007",
-    "fetched_at": "2026-11-29T17:10:27"
+    "fetched_at": "2026-12-04T19:43:15"
   },
   {
-    "snapshot_date": "1151102",
+    "snapshot_date": "1151201",
     "institution_code": "9B0T",
     "institution_name": "台新證券公司",
-    "asw_fixed_income_outstanding": 2584800.0,
-    "aso_option_outstanding": 3478240.0,
-    "total_outstanding": 6063040.0,
+    "asw_fixed_income_outstanding": 2475940.0,
+    "aso_option_outstanding": 3536080.0,
+    "total_outstanding": 6012020.0,
     "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_dpsp_monthly_CBmcs007",
-    "fetched_at": "2026-11-29T17:10:27"
+    "fetched_at": "2026-12-04T19:43:15"
   }
 ]

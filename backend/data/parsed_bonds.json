@@ -8563,5 +8563,20 @@
     "maturity_date_minguo": "120年12月3日",
     "maturity_date": "2031-12-03",
     "issue_amount": "新台幣40億元整"
+  },
+  {
+    "file_id": "11500070941",
+    "company_name": "全球傳動科技股份有限公司",
+    "bond_name": "全球傳動科技股份有限公司國內第三次有擔保轉換公司債",
+    "cb_code": "45403",
+    "stock_code": "4540",
+    "short_name": "全球傳動三",
+    "announcement_date_minguo": "115年11月30日",
+    "announcement_date": "2026-11-30",
+    "issue_date_minguo": "115年12月4日",
+    "issue_date": "2026-12-04",
+    "maturity_date_minguo": "118年12月4日",
+    "maturity_date": "2029-12-04",
+    "issue_amount": "新台幣3億元整"
   }
 ]

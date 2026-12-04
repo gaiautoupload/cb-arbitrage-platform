@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:10:27",
+  "generated_at": "2026-12-04T19:43:13",
   "source_files": {
     "mops_wiki_db": "mops_wiki_db.json",
     "parsed_bonds": "parsed_bonds.json",
@@ -12,21 +12,21 @@
     "Generated linked BOARD_RESOLUTION/EFFECTIVE dates are retained only as low-confidence proxy events."
   ],
   "summary": {
-    "total_events": 3843,
-    "actual_or_observed_events": 1574,
-    "inferred_events": 2269,
+    "total_events": 3849,
+    "actual_or_observed_events": 1579,
+    "inferred_events": 2270,
     "by_stage": {
-      "BOARD_RESOLUTION": 666,
+      "BOARD_RESOLUTION": 667,
       "FILING": 25,
-      "EFFECTIVE": 567,
-      "PRICING": 561,
-      "FINAL_PRICING": 5,
-      "PAYMENT_BANK": 66,
+      "EFFECTIVE": 568,
+      "PRICING": 562,
+      "FINAL_PRICING": 6,
+      "PAYMENT_BANK": 67,
       "AUCTION_BID_START": 76,
       "AUCTION_BID_END": 76,
       "AUCTION_RESULT_ESTIMATED": 76,
       "BOOKBUILDING_RESULT": 1,
-      "LISTING": 569,
+      "LISTING": 570,
       "CBAS_PROXY_START": 385,
       "CBAS_PROXY_END": 385,
       "T_PLUS_19_EXIT_PROXY": 385
@@ -15080,6 +15080,20 @@
       "published_at": "2026-11-13T165037"
     },
     {
+      "stock_code": "3374",
+      "company_name": "精材",
+      "short_name": "",
+      "stage": "BOARD_RESOLUTION",
+      "date": "2026-12-03",
+      "source": "mops_wiki_db",
+      "confidence": 0.85,
+      "is_inferred": false,
+      "title": "公告董事會決議發行國內第一次無擔保轉換公司債(補充公告)",
+      "summary": "董事會/股東會決議: 公告董事會決議發行國內第一次無擔保轉換公司債(補充公告)",
+      "event_type": "CB_ISSUANCE",
+      "published_at": "2026-12-03T133726"
+    },
+    {
       "stock_code": "3376",
       "company_name": "新日興股份有限公司",
       "short_name": "新日興三",
@@ -15494,6 +15508,20 @@
       "summary": "董事會/股東會決議: 公告本公司董事會決議發行國內無擔保轉換公司債",
       "event_type": "CB_ISSUANCE",
       "published_at": "2026-08-13T173538"
+    },
+    {
+      "stock_code": "3455",
+      "company_name": "由田",
+      "short_name": "",
+      "stage": "FINAL_PRICING",
+      "date": "2026-12-03",
+      "source": "mops_wiki_db",
+      "confidence": 0.85,
+      "is_inferred": false,
+      "title": "公告本公司申請展延115年國內第一次無擔保轉換公司債暨\r\n國內第二次無擔保轉換公司債募集期間",
+      "summary": "最終訂價: 公告本公司申請展延115年國內第一次無擔保轉換公司債暨\r\n國內第二次無擔保轉換公司債募集期間",
+      "event_type": "CB_ISSUANCE",
+      "published_at": "2026-12-03T145156"
     },
     {
       "stock_code": "3465",
@@ -21805,6 +21833,18 @@
     },
     {
       "stock_code": "4540",
+      "company_name": "全球傳動科技股份有限公司",
+      "short_name": "全球傳動三",
+      "stage": "EFFECTIVE",
+      "date": "2026-10-30",
+      "source": "linked_bond_stages_proxy",
+      "confidence": 0.25,
+      "is_inferred": true,
+      "title": "金管會申報生效發行無擔保轉換公司債",
+      "summary": "可轉債申報生效，正式進入定價與發行準備期"
+    },
+    {
+      "stock_code": "4540",
       "company_name": "全球傳動",
       "short_name": "全球傳動一",
       "stage": "PAYMENT_BANK",
@@ -21855,6 +21895,44 @@
       "confidence": 0.35,
       "is_inferred": true,
       "serial": "115084"
+    },
+    {
+      "stock_code": "4540",
+      "company_name": "全球傳動科技股份有限公司",
+      "short_name": "全球傳動三",
+      "stage": "PRICING",
+      "date": "2026-11-30",
+      "source": "parsed_bonds",
+      "confidence": 0.65,
+      "is_inferred": false,
+      "title": "全球傳動三 announcement/pricing date",
+      "cb_code": "45403"
+    },
+    {
+      "stock_code": "4540",
+      "company_name": "全球傳動",
+      "short_name": "全球傳動一",
+      "stage": "PAYMENT_BANK",
+      "date": "2026-12-03",
+      "source": "mops_wiki_db",
+      "confidence": 0.85,
+      "is_inferred": false,
+      "title": "公告本公司國內第三次有擔保轉換公司債收足債款",
+      "summary": "代收價款/專戶: 公告本公司國內第三次有擔保轉換公司債收足債款",
+      "event_type": "CB_ISSUANCE",
+      "published_at": "2026-12-03T174117"
+    },
+    {
+      "stock_code": "4540",
+      "company_name": "全球傳動科技股份有限公司",
+      "short_name": "全球傳動三",
+      "stage": "LISTING",
+      "date": "2026-12-04",
+      "source": "parsed_bonds",
+      "confidence": 0.65,
+      "is_inferred": false,
+      "title": "全球傳動三 issue/listing date",
+      "cb_code": "45403"
     },
     {
       "stock_code": "4541",
