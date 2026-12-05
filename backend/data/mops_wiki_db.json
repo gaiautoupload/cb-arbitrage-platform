@@ -10813,6 +10813,22 @@
     "parsed_at": "2026-12-04T19:28:37"
   },
   {
+    "date": "2026-12-04",
+    "time": "162458",
+    "stock_code": "3701",
+    "company_name": "大眾控",
+    "event_title": "公告本公司董事會決議增資子公司",
+    "event_type": "OTHER",
+    "stage": "N/A",
+    "wiki_details": {
+      "board_date": "民國115年12月4日"
+    },
+    "sentiment": "NEUTRAL",
+    "summary": "CB 相關公告: 公告本公司董事會決議增資子公司",
+    "parser": "rule_v2",
+    "parsed_at": "2026-12-05T17:00:39"
+  },
+  {
     "date": "2026-02-12",
     "time": "140510",
     "stock_code": "3260",

@@ -25,7 +25,7 @@
       },
       {
         "name": "每日資料追蹤",
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "status": "active",
         "description": "追蹤董事會、申報送件、訂價、競拍或詢圈、承銷、掛牌及 CBAS 拆解時程。"
       }
@@ -57,10 +57,10 @@
         "published_at": "2026-11-24T12:32:11+08:00"
       },
       {
-        "title": "4764 雙鍵 - 融資使用率8該噴了吧 - 股市爆料同學會 - CMoney",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yVVZ0dDV1cy1rYXpmWVJHTUNpZ2w3ZWg3Q0tTRFFPUDlycE1ISFVuX1lVQ0RINW5TTkRyOWtLZFZBRXlPVXpnX25qaU00eGItSjhTejVVbDU?oc=5",
+        "title": "4764 雙鍵- **【AI伺服器下一波材料革命】 - 股市爆料同學會 - CMoney",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84ZWJRMGhNalpZRkFEVVVILU9hY2ZDNnQxQTQ4TnNBaVNCUkhQODZNajFSOG5iMDI0Vk9VZUp6NW9BcWUteVpKUms2a3NZS0g1QmZNQnpBa24?oc=5",
         "source": "CMoney",
-        "published_at": "2026-11-24T08:38:43+08:00"
+        "published_at": "2026-10-13T15:00:00+08:00"
       }
     ],
     "is_focus": true,
@@ -157,7 +157,7 @@
       },
       {
         "name": "每日資料追蹤",
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "status": "active",
         "description": "追蹤董事會、申報送件、訂價、競拍或詢圈、承銷、掛牌及 CBAS 拆解時程。"
       }
@@ -177,22 +177,22 @@
     },
     "latest_news": [
       {
-        "title": "聯電(2303) 個股概覽 | 個股 - 股市 - CMoney",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WRTdEMGpRMzU1MmdaREF5RkZvOGdTd2dPQ3U1TGp6Y21RZGtGUG5kZi1VMWJ5RFlwZDBaUUxBMl9Wb0o0Ym9taDU5bzVjZzZvVWxR?oc=5",
-        "source": "CMoney",
-        "published_at": "2026-12-04T15:32:29+08:00"
-      },
-      {
-        "title": "2303 聯電 - 12/1(二) 投信 - 股市爆料同學會 - CMoney",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IZk5GVm5ueDU2MXZKVFpQb2dDWmRqT0RzUE5ZVFVDaVpSS0RHQTltN3RYdDIxMnVnWGhIaElGVVFYZmJRM1NtRUxyWVJ6TzBWSTJVcFZXeU8?oc=5",
-        "source": "CMoney",
-        "published_at": "2026-12-01T15:02:43+08:00"
-      },
-      {
         "title": "2303 聯電 - 11/19(四) 投信 - 股市爆料同學會 - CMoney",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xMlVlamhzbmtHV3RGNkJpRDhWZHlISi1qWHcyWmh4dHhqaDQwQnJ0ZUZsQ01EVWs1dWR2TjZDZW9LcVFSQlh2RjFvRTYyUWZsSVpmLWxOZ0w?oc=5",
         "source": "CMoney",
         "published_at": "2026-11-19T16:00:00+08:00"
+      },
+      {
+        "title": "2303 聯電 - 聯電2303 | 2026/10/12 盤前資訊分享- 股市爆料同學會 - CMoney",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pZENrRmFPT0l5ZWw2d1JjTnRlOGFsYl9wVjFWRzRXaWpwQjJUUEswbDlyeHVUMUFPTW1uczFVdzJiX0dpWnpob2dEVmhzb3BzSWNrYTJoVi0?oc=5",
+        "source": "CMoney",
+        "published_at": "2026-10-11T15:00:00+08:00"
+      },
+      {
+        "title": "《台北股市》不斷更新！最旺9月營收股 聯電登最強人氣王 - 富聯網",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdUdFUEdQZWgzTzU5a1pwb2JDTURiWFhjWlZuZkloQTRuRDl3M0t1OXdJRC1veGQzUHlZMS1UVHJ0WkN2NTBqSVNYVkI1S0taUG9qZEdRYzZTZEprM3Z1WjNEeDJBS0hJRmFmanY5dHRsTTdyY05nOVZRYnpaQ1dSM1p2QWNzWFZ5?oc=5",
+        "source": "富聯網",
+        "published_at": "2026-10-11T15:00:00+08:00"
       }
     ],
     "is_focus": true,
@@ -292,7 +292,7 @@
       },
       {
         "name": "每日資料追蹤",
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "status": "active",
         "description": "追蹤董事會、申報送件、訂價、競拍或詢圈、承銷、掛牌及 CBAS 拆解時程。"
       }
@@ -307,27 +307,27 @@
       "ma_bull": false,
       "foreign_net_5d": -54.1,
       "trust_net_5d": -53.0,
-      "volume_ratio_5v20": 1.16,
+      "volume_ratio_5v20": 1.15,
       "chip_date": "2026-12-04"
     },
     "latest_news": [
       {
-        "title": "雍智科技等6/29起打入處置 聯發科、信驊等67檔列注意股 - 自由財經",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52WjRBN3J1S1F6ZUphXy1VeWJVeW5QSGFsMzV6R2hybVpSZWVNb05vVExGd19vRVl0VW9rT0ZRQ19wWG9FRjZXUzQzaUlTTlZQWk04d2E1SFlTcmxpZ2pV0gFkQVVfeXFMUEN4dmIzVEhKNDRIMFp1TjFDN1RKVk1rVlhzYnZYVGtSTmV0RDZUQmxHZEFWaHZXUnZyWUZMZjNyWk9yYTViVUVla245NnAzT1V5dzJMUHp4YXNVM0FGTXRxMTVvYw?oc=5",
-        "source": "自由財經",
-        "published_at": "2026-06-26T19:08:43+08:00"
+        "title": "【12:26 即時新聞】雍智科技(6683)股價走強，檢測族群多頭氣氛延續 - CMoney",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1nY2g0WHI2VnlYeWN5VUlhWXRaWnlSaVVGQ1ZTWHNIVkNjWW1nZ0Q2aHdRYXRkZkhreXZxZFk2c3pIcFJOVnMtUDdsR2Z2UlBhZzVONER6alI?oc=5",
+        "source": "CMoney",
+        "published_at": "2026-12-03T12:27:25+08:00"
       },
       {
-        "title": "雍智科技(6683) 做甚麼的？AI ASIC 測試介面需求旺，毛利直逼 60% 表現亮眼 - 口袋證券",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ha3RFa2E2U1BycXZHUDNUTy0yeGRlU0RaQkFBMDNYVjJ2bmExa0RsdmJZZ0RpQ2NNOGFjczZJSHVnMW90OXpYU0NYRVpsVVFxOUtoV0pn?oc=5",
-        "source": "口袋證券",
-        "published_at": "2026-03-10T15:00:00+08:00"
+        "title": "6683 雍智科技 - 這麼貴，還不如買3219🤣 - 股市爆料同學會 - CMoney",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01S3cyb2VaZGpKc0U3M21sc1ZXZTJnaWVFdXJGdnFlUWZhYU9HSWZnNm5ZMEZPYk9wUzNVdzNHYWgzVTByYnc0el9zdEV1a3BKVTFocXpUUFI?oc=5",
+        "source": "CMoney",
+        "published_at": "2026-11-23T21:48:45+08:00"
       },
       {
-        "title": "【02/25 申報轉讓】雍智科技(6683)經理人戴育哲於25日申報轉讓雍智科技股票4張-CMoney 小編 - CMoney投資網誌",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWGFtTFBqQy1SamgxMktoZVBpSWxnckc0TkdOWG5RbDVtblBlSExnUEszSVBpSU9pS2JqTFNDRFU3T1JOSXhyQTZoM2tYdDQtT3Bpbm9kQnJaWHlMODFnWU00MzRKOXNRakZJM2dsTWh0TUNlQzhOQUMxWVRibnlrWlFfajFidEVNdGc?oc=5",
-        "source": "CMoney投資網誌",
-        "published_at": "2026-02-25T16:00:00+08:00"
+        "title": "6683 雍智科技- 凱基首評，給予「增加持股」評等，目標價2,160元 - 股市爆料同學會 - CMoney",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UQU4ydEhtbkJ6eWc5TFVCblJSUUxHN3NEWUEwc1BMOHhXd3ZwWHpIT251cklNMGc1YldYc3hDZ0ZCSTJiWUhJTkpqVUlabzJLaUpRcXUyZDU?oc=5",
+        "source": "CMoney",
+        "published_at": "2026-10-06T15:00:00+08:00"
       }
     ],
     "is_focus": true,
@@ -353,7 +353,7 @@
         "ma_bull": false,
         "momentum_20d_pct": 4.09,
         "distance_from_60d_high_pct": -51.4,
-        "volume_ratio_5v20": 1.12
+        "volume_ratio_5v20": 1.11
       },
       "top1": {
         "chip_date": "2026-12-04",
