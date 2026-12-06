@@ -25,7 +25,7 @@
       },
       {
         "name": "每日資料追蹤",
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "status": "active",
         "description": "追蹤董事會、申報送件、訂價、競拍或詢圈、承銷、掛牌及 CBAS 拆解時程。"
       }
@@ -45,12 +45,6 @@
     },
     "latest_news": [
       {
-        "title": "【11:19 即時新聞】雙鍵(4764) 股價走強，5G/6G 電子材料成盤中焦點 - CMoney",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hNWVTaFBjc3NOaDR5c0doTmk3S083Ri1PM2FjZXJBRVFQVUExUmRYMnUyRlBDbUl2VTctMGFNOEpVMFdGei1oakJOeTcxVEJDZnF4YnJUSi0?oc=5",
-        "source": "CMoney",
-        "published_at": "2026-12-03T11:20:49+08:00"
-      },
-      {
         "title": "【10:48 即時新聞】雙鍵(4764)攻上漲停，盤面聚焦電子材料擴產動能 - CMoney",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hRUZJYlg4OTZPeS1Md1hnU0EwUU9HUGxZdHNBLTBQcDRyU2l3ZlFuWUdHWVlWcjNKSUtXOFh3Mm9BT2JJVlFtLVNYRGZQaE15ZlptRlp5bzI?oc=5",
         "source": "CMoney",
@@ -61,6 +55,12 @@
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84ZWJRMGhNalpZRkFEVVVILU9hY2ZDNnQxQTQ4TnNBaVNCUkhQODZNajFSOG5iMDI0Vk9VZUp6NW9BcWUteVpKUms2a3NZS0g1QmZNQnpBa24?oc=5",
         "source": "CMoney",
         "published_at": "2026-10-13T15:00:00+08:00"
+      },
+      {
+        "title": "4764 雙鍵 - PCB產業鏈全攻略 - 股市爆料同學會 - CMoney",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XLVdaelFKZzZRQTBPZmxKU3BLYTliclBKYlZoT19xNVdCTE82TnJNQ1RXa2dlT1BhZnFueGk2TG5VVTVtZFFtX25QcmVSMWZWNDlaRVNxUnY?oc=5",
+        "source": "CMoney",
+        "published_at": "2026-10-09T09:32:41+08:00"
       }
     ],
     "is_focus": true,
@@ -157,7 +157,7 @@
       },
       {
         "name": "每日資料追蹤",
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "status": "active",
         "description": "追蹤董事會、申報送件、訂價、競拍或詢圈、承銷、掛牌及 CBAS 拆解時程。"
       }
@@ -177,6 +177,12 @@
     },
     "latest_news": [
       {
+        "title": "聯電(2303) 個股概覽 | 個股 - 股市 - CMoney",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WRTdEMGpRMzU1MmdaREF5RkZvOGdTd2dPQ3U1TGp6Y21RZGtGUG5kZi1VMWJ5RFlwZDBaUUxBMl9Wb0o0Ym9taDU5bzVjZzZvVWxR?oc=5",
+        "source": "CMoney",
+        "published_at": "2026-12-06T15:09:29+08:00"
+      },
+      {
         "title": "2303 聯電 - 11/19(四) 投信 - 股市爆料同學會 - CMoney",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xMlVlamhzbmtHV3RGNkJpRDhWZHlISi1qWHcyWmh4dHhqaDQwQnJ0ZUZsQ01EVWs1dWR2TjZDZW9LcVFSQlh2RjFvRTYyUWZsSVpmLWxOZ0w?oc=5",
         "source": "CMoney",
@@ -186,12 +192,6 @@
         "title": "2303 聯電 - 聯電2303 | 2026/10/12 盤前資訊分享- 股市爆料同學會 - CMoney",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pZENrRmFPT0l5ZWw2d1JjTnRlOGFsYl9wVjFWRzRXaWpwQjJUUEswbDlyeHVUMUFPTW1uczFVdzJiX0dpWnpob2dEVmhzb3BzSWNrYTJoVi0?oc=5",
         "source": "CMoney",
-        "published_at": "2026-10-11T15:00:00+08:00"
-      },
-      {
-        "title": "《台北股市》不斷更新！最旺9月營收股 聯電登最強人氣王 - 富聯網",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdUdFUEdQZWgzTzU5a1pwb2JDTURiWFhjWlZuZkloQTRuRDl3M0t1OXdJRC1veGQzUHlZMS1UVHJ0WkN2NTBqSVNYVkI1S0taUG9qZEdRYzZTZEprM3Z1WjNEeDJBS0hJRmFmanY5dHRsTTdyY05nOVZRYnpaQ1dSM1p2QWNzWFZ5?oc=5",
-        "source": "富聯網",
         "published_at": "2026-10-11T15:00:00+08:00"
       }
     ],
@@ -292,7 +292,7 @@
       },
       {
         "name": "每日資料追蹤",
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "status": "active",
         "description": "追蹤董事會、申報送件、訂價、競拍或詢圈、承銷、掛牌及 CBAS 拆解時程。"
       }
@@ -318,10 +318,10 @@
         "published_at": "2026-12-03T12:27:25+08:00"
       },
       {
-        "title": "6683 雍智科技 - 這麼貴，還不如買3219🤣 - 股市爆料同學會 - CMoney",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01S3cyb2VaZGpKc0U3M21sc1ZXZTJnaWVFdXJGdnFlUWZhYU9HSWZnNm5ZMEZPYk9wUzNVdzNHYWgzVTByYnc0el9zdEV1a3BKVTFocXpUUFI?oc=5",
+        "title": "6683 雍智科技 - 夠爛夠爛 😂 - 股市爆料同學會 - CMoney",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vWWhpeFpXNENTbUJQU0lQXzNieEFabWFBMTY5Ym96c3N5YmxJMUFqVExXTjNESzBLMGZ4Y3p6eXFoVHp5dHV1R1hING5TaWYwLVhCempDYnE?oc=5",
         "source": "CMoney",
-        "published_at": "2026-11-23T21:48:45+08:00"
+        "published_at": "2026-11-22T19:51:46+08:00"
       },
       {
         "title": "6683 雍智科技- 凱基首評，給予「增加持股」評等，目標價2,160元 - 股市爆料同學會 - CMoney",
