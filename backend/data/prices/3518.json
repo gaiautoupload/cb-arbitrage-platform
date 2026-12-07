@@ -16808,5 +16808,15 @@
     "volume": 1611501,
     "foreign_net": -33.4,
     "trust_net": 0.0
+  },
+  {
+    "date": "2026-12-07",
+    "open": 32.75,
+    "high": 33.0,
+    "low": 30.799999237060547,
+    "close": 31.5,
+    "volume": 1001414,
+    "foreign_net": 200.2,
+    "trust_net": 0.0
   }
 ]

@@ -25,25 +25,31 @@
       },
       {
         "name": "每日資料追蹤",
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "status": "active",
         "description": "追蹤董事會、申報送件、訂價、競拍或詢圈、承銷、掛牌及 CBAS 拆解時程。"
       }
     ],
     "performance": null,
     "market_snapshot": {
-      "date": "2026-12-04",
-      "close": 103.0,
-      "ma5": 99.22,
-      "ma10": 93.45,
-      "ma20": 103.51,
+      "date": "2026-12-07",
+      "close": 92.7,
+      "ma5": 99.04,
+      "ma10": 94.21,
+      "ma20": 101.95,
       "ma_bull": false,
-      "foreign_net_5d": -681.3,
+      "foreign_net_5d": -890.4,
       "trust_net_5d": 0.0,
-      "volume_ratio_5v20": 1.08,
-      "chip_date": "2026-12-04"
+      "volume_ratio_5v20": 1.2,
+      "chip_date": "2026-12-07"
     },
     "latest_news": [
+      {
+        "title": "【11:19 即時新聞】雙鍵(4764) 股價走強，5G/6G 電子材料成盤中焦點 - CMoney",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hNWVTaFBjc3NOaDR5c0doTmk3S083Ri1PM2FjZXJBRVFQVUExUmRYMnUyRlBDbUl2VTctMGFNOEpVMFdGei1oakJOeTcxVEJDZnF4YnJUSi0?oc=5",
+        "source": "CMoney",
+        "published_at": "2026-12-03T11:20:49+08:00"
+      },
       {
         "title": "【10:48 即時新聞】雙鍵(4764)攻上漲停，盤面聚焦電子材料擴產動能 - CMoney",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hRUZJYlg4OTZPeS1Md1hnU0EwUU9HUGxZdHNBLTBQcDRyU2l3ZlFuWUdHWVlWcjNKSUtXOFh3Mm9BT2JJVlFtLVNYRGZQaE15ZlptRlp5bzI?oc=5",
@@ -55,12 +61,6 @@
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84ZWJRMGhNalpZRkFEVVVILU9hY2ZDNnQxQTQ4TnNBaVNCUkhQODZNajFSOG5iMDI0Vk9VZUp6NW9BcWUteVpKUms2a3NZS0g1QmZNQnpBa24?oc=5",
         "source": "CMoney",
         "published_at": "2026-10-13T15:00:00+08:00"
-      },
-      {
-        "title": "4764 雙鍵 - PCB產業鏈全攻略 - 股市爆料同學會 - CMoney",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XLVdaelFKZzZRQTBPZmxKU3BLYTliclBKYlZoT19xNVdCTE82TnJNQ1RXa2dlT1BhZnFueGk2TG5VVTVtZFFtX25QcmVSMWZWNDlaRVNxUnY?oc=5",
-        "source": "CMoney",
-        "published_at": "2026-10-09T09:32:41+08:00"
       }
     ],
     "is_focus": true,
@@ -77,21 +77,21 @@
       "cb_stage_date": null,
       "added_at": "2026-07-16",
       "market": {
-        "date": "2026-12-04",
-        "close": 103.0,
-        "ma5": 99.22,
-        "ma10": 93.45,
-        "ma20": 103.51,
-        "ma60": 156.05,
+        "date": "2026-12-07",
+        "close": 92.7,
+        "ma5": 99.04,
+        "ma10": 94.21,
+        "ma20": 101.95,
+        "ma60": 153.96,
         "ma_bull": false,
-        "momentum_20d_pct": -8.85,
-        "distance_from_60d_high_pct": -54.53,
-        "volume_ratio_5v20": 1.06
+        "momentum_20d_pct": -25.24,
+        "distance_from_60d_high_pct": -59.07,
+        "volume_ratio_5v20": 1.14
       },
       "top1": {
-        "chip_date": "2026-12-04",
-        "foreign_net_5d_shares": -681317.0,
-        "foreign_net_20d_shares": 1501011.0,
+        "chip_date": "2026-12-07",
+        "foreign_net_5d_shares": -890355.0,
+        "foreign_net_20d_shares": 1118754.0,
         "trust_net_5d_shares": 0.0,
         "trust_net_20d_shares": 0.0,
         "foreign_consecutive_buy_days": 0,
@@ -157,41 +157,41 @@
       },
       {
         "name": "每日資料追蹤",
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "status": "active",
         "description": "追蹤董事會、申報送件、訂價、競拍或詢圈、承銷、掛牌及 CBAS 拆解時程。"
       }
     ],
     "performance": null,
     "market_snapshot": {
-      "date": "2026-12-04",
-      "close": 91.5,
-      "ma5": 93.1,
-      "ma10": 91.46,
-      "ma20": 93.37,
+      "date": "2026-12-07",
+      "close": 87.1,
+      "ma5": 92.2,
+      "ma10": 91.34,
+      "ma20": 92.89,
       "ma_bull": false,
-      "foreign_net_5d": -46200.3,
-      "trust_net_5d": 53368.6,
-      "volume_ratio_5v20": 0.87,
-      "chip_date": "2026-12-04"
+      "foreign_net_5d": -42317.6,
+      "trust_net_5d": 27471.9,
+      "volume_ratio_5v20": 0.78,
+      "chip_date": "2026-12-07"
     },
     "latest_news": [
       {
         "title": "聯電(2303) 個股概覽 | 個股 - 股市 - CMoney",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WRTdEMGpRMzU1MmdaREF5RkZvOGdTd2dPQ3U1TGp6Y21RZGtGUG5kZi1VMWJ5RFlwZDBaUUxBMl9Wb0o0Ym9taDU5bzVjZzZvVWxR?oc=5",
         "source": "CMoney",
-        "published_at": "2026-12-06T15:09:29+08:00"
-      },
-      {
-        "title": "2303 聯電 - 11/19(四) 投信 - 股市爆料同學會 - CMoney",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xMlVlamhzbmtHV3RGNkJpRDhWZHlISi1qWHcyWmh4dHhqaDQwQnJ0ZUZsQ01EVWs1dWR2TjZDZW9LcVFSQlh2RjFvRTYyUWZsSVpmLWxOZ0w?oc=5",
-        "source": "CMoney",
-        "published_at": "2026-11-19T16:00:00+08:00"
+        "published_at": "2026-12-07T17:12:02+08:00"
       },
       {
         "title": "2303 聯電 - 聯電2303 | 2026/10/12 盤前資訊分享- 股市爆料同學會 - CMoney",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pZENrRmFPT0l5ZWw2d1JjTnRlOGFsYl9wVjFWRzRXaWpwQjJUUEswbDlyeHVUMUFPTW1uczFVdzJiX0dpWnpob2dEVmhzb3BzSWNrYTJoVi0?oc=5",
         "source": "CMoney",
+        "published_at": "2026-10-11T15:00:00+08:00"
+      },
+      {
+        "title": "《台北股市》不斷更新！最旺9月營收股 聯電登最強人氣王 - 富聯網",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdUdFUEdQZWgzTzU5a1pwb2JDTURiWFhjWlZuZkloQTRuRDl3M0t1OXdJRC1veGQzUHlZMS1UVHJ0WkN2NTBqSVNYVkI1S0taUG9qZEdRYzZTZEprM3Z1WjNEeDJBS0hJRmFmanY5dHRsTTdyY05nOVZRYnpaQ1dSM1p2QWNzWFZ5?oc=5",
+        "source": "富聯網",
         "published_at": "2026-10-11T15:00:00+08:00"
       }
     ],
@@ -209,26 +209,26 @@
       "cb_stage_date": "2026-06-03",
       "added_at": "2026-07-16",
       "market": {
-        "date": "2026-12-04",
-        "close": 91.5,
-        "ma5": 93.1,
-        "ma10": 91.46,
-        "ma20": 93.37,
-        "ma60": 122.21,
+        "date": "2026-12-07",
+        "close": 87.1,
+        "ma5": 92.2,
+        "ma10": 91.34,
+        "ma20": 92.89,
+        "ma60": 121.38,
         "ma_bull": false,
-        "momentum_20d_pct": -0.54,
-        "distance_from_60d_high_pct": -43.34,
-        "volume_ratio_5v20": 0.9
+        "momentum_20d_pct": -9.93,
+        "distance_from_60d_high_pct": -46.07,
+        "volume_ratio_5v20": 0.82
       },
       "top1": {
-        "chip_date": "2026-12-04",
-        "foreign_net_5d_shares": -46200289.0,
-        "foreign_net_20d_shares": -57361306.0,
-        "trust_net_5d_shares": 53368604.0,
-        "trust_net_20d_shares": 8606709.0,
-        "foreign_consecutive_buy_days": 0,
+        "chip_date": "2026-12-07",
+        "foreign_net_5d_shares": -42317559.0,
+        "foreign_net_20d_shares": 6718980.0,
+        "trust_net_5d_shares": 27471909.0,
+        "trust_net_20d_shares": 87552.0,
+        "foreign_consecutive_buy_days": 1,
         "trust_consecutive_buy_days": 0,
-        "latest_trust_buy_pct_capital": -0.0028,
+        "latest_trust_buy_pct_capital": -0.0536,
         "share_count_date": "2025-12-31",
         "outstanding_shares": 12588156300.0,
         "revenue_month": "2026-10",
@@ -292,23 +292,23 @@
       },
       {
         "name": "每日資料追蹤",
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "status": "active",
         "description": "追蹤董事會、申報送件、訂價、競拍或詢圈、承銷、掛牌及 CBAS 拆解時程。"
       }
     ],
     "performance": null,
     "market_snapshot": {
-      "date": "2026-12-04",
-      "close": 814.0,
-      "ma5": 816.2,
-      "ma10": 761.7,
-      "ma20": 810.0,
+      "date": "2026-12-07",
+      "close": 748.0,
+      "ma5": 812.6,
+      "ma10": 768.6,
+      "ma20": 804.4,
       "ma_bull": false,
-      "foreign_net_5d": -54.1,
-      "trust_net_5d": -53.0,
-      "volume_ratio_5v20": 1.15,
-      "chip_date": "2026-12-04"
+      "foreign_net_5d": -204.2,
+      "trust_net_5d": -1.0,
+      "volume_ratio_5v20": 0.96,
+      "chip_date": "2026-12-07"
     },
     "latest_news": [
       {
@@ -344,24 +344,24 @@
       "cb_stage_date": "2026-07-08",
       "added_at": "2026-07-16",
       "market": {
-        "date": "2026-12-04",
-        "close": 814.0,
-        "ma5": 816.2,
-        "ma10": 761.7,
-        "ma20": 810.0,
-        "ma60": 1159.52,
+        "date": "2026-12-07",
+        "close": 748.0,
+        "ma5": 812.6,
+        "ma10": 768.6,
+        "ma20": 804.4,
+        "ma60": 1148.57,
         "ma_bull": false,
-        "momentum_20d_pct": 4.09,
-        "distance_from_60d_high_pct": -51.4,
-        "volume_ratio_5v20": 1.11
+        "momentum_20d_pct": -13.02,
+        "distance_from_60d_high_pct": -55.34,
+        "volume_ratio_5v20": 0.97
       },
       "top1": {
-        "chip_date": "2026-12-04",
-        "foreign_net_5d_shares": -54117.0,
-        "foreign_net_20d_shares": 473822.0,
-        "trust_net_5d_shares": -53000.0,
+        "chip_date": "2026-12-07",
+        "foreign_net_5d_shares": -204224.0,
+        "foreign_net_20d_shares": 553988.0,
+        "trust_net_5d_shares": -1000.0,
         "trust_net_20d_shares": -195000.0,
-        "foreign_consecutive_buy_days": 0,
+        "foreign_consecutive_buy_days": 1,
         "trust_consecutive_buy_days": 0,
         "latest_trust_buy_pct_capital": 0.0,
         "share_count_date": "2025-12-31",
@@ -381,11 +381,9 @@
       "long_strategy": {
         "state": "avoid",
         "action": "暫不建立長線部位",
-        "score": 3,
+        "score": 1,
         "max_score": 11,
         "positives": [
-          "收盤站上MA20",
-          "20日動能為正",
           "最新月營收正成長"
         ],
         "risks": [
@@ -402,144 +400,6 @@
       },
       "current_action": "暫不建立長線部位"
     }
-  },
-  {
-    "stock_code": "3141",
-    "company_name": "晶宏半導體",
-    "bond_name": "31411",
-    "expected_listing_date": null,
-    "event_date": "2026-09-07",
-    "buy_date": "2026-09-02",
-    "sell_date": "2026-09-29",
-    "current_stage_index": 4,
-    "status_text": "模擬交易已完成",
-    "status_type": "success",
-    "strategy_mode": "paper_trade_only",
-    "strategy_info": {
-      "name": "候選：競拍前法人動能（模擬）",
-      "win_rate": 80.0,
-      "avg_return": 13.52,
-      "raw_avg_return": 23.2,
-      "status": "research_only"
-    },
-    "signal": {
-      "passed": true,
-      "momentum_10d": 39.9437,
-      "foreign_net_5d": 3210.5,
-      "trust_net_5d": 3210.5,
-      "volume_ratio_5v20": 2.1559,
-      "failure_reasons": []
-    },
-    "stations": [
-      {
-        "name": "競拍時程已知",
-        "date": "2026-09-07",
-        "status": "completed",
-        "description": "使用正式競拍時程，不使用事後推算的掛牌倒數日。"
-      },
-      {
-        "name": "法人動能檢查",
-        "date": "2026-09-02",
-        "status": "completed",
-        "description": "10 日動能為正、外資 5 日買超且成交量未過熱。"
-      },
-      {
-        "name": "模擬買進",
-        "date": "2026-09-02",
-        "status": "completed",
-        "description": "條件全部成立才以買進日收盤價建立模擬部位。"
-      },
-      {
-        "name": "競拍開始",
-        "date": "2026-09-07",
-        "status": "completed",
-        "description": "進入競拍事件觀察期。"
-      },
-      {
-        "name": "第 20 天出場",
-        "date": "2026-09-29",
-        "status": "completed",
-        "description": "暫定事件後第 20 天出場；單檔 -10% 先停損。"
-      }
-    ],
-    "performance": {
-      "buy_price": 99.11,
-      "current_price": 85.2,
-      "return_pct": -14.04,
-      "state": "closed",
-      "capital": 200000.0
-    },
-    "overlap_slots": 5,
-    "allocated_capital": 200000.0
-  },
-  {
-    "stock_code": "3583",
-    "company_name": "辛耘企業",
-    "bond_name": "35831",
-    "expected_listing_date": null,
-    "event_date": "2026-09-07",
-    "buy_date": "2026-09-02",
-    "sell_date": "2026-09-29",
-    "current_stage_index": 4,
-    "status_text": "模擬交易已完成",
-    "status_type": "success",
-    "strategy_mode": "paper_trade_only",
-    "strategy_info": {
-      "name": "候選：競拍前法人動能（模擬）",
-      "win_rate": 80.0,
-      "avg_return": 13.52,
-      "raw_avg_return": 23.2,
-      "status": "research_only"
-    },
-    "signal": {
-      "passed": true,
-      "momentum_10d": 7.2238,
-      "foreign_net_5d": 21.6,
-      "trust_net_5d": 0.0,
-      "volume_ratio_5v20": 1.4055,
-      "failure_reasons": []
-    },
-    "stations": [
-      {
-        "name": "競拍時程已知",
-        "date": "2026-09-07",
-        "status": "completed",
-        "description": "使用正式競拍時程，不使用事後推算的掛牌倒數日。"
-      },
-      {
-        "name": "法人動能檢查",
-        "date": "2026-09-02",
-        "status": "completed",
-        "description": "10 日動能為正、外資 5 日買超且成交量未過熱。"
-      },
-      {
-        "name": "模擬買進",
-        "date": "2026-09-02",
-        "status": "completed",
-        "description": "條件全部成立才以買進日收盤價建立模擬部位。"
-      },
-      {
-        "name": "競拍開始",
-        "date": "2026-09-07",
-        "status": "completed",
-        "description": "進入競拍事件觀察期。"
-      },
-      {
-        "name": "第 20 天出場",
-        "date": "2026-09-29",
-        "status": "completed",
-        "description": "暫定事件後第 20 天出場；單檔 -10% 先停損。"
-      }
-    ],
-    "performance": {
-      "buy_price": 757.0,
-      "current_price": 713.0,
-      "return_pct": -5.81,
-      "state": "closed",
-      "capital": 200000.0
-    },
-    "overlap_slots": 5,
-    "allocated_capital": 200000.0
   },
   {
     "stock_code": "3006",
@@ -1667,7 +1527,7 @@
     "event_date": "2026-11-17",
     "buy_date": "2026-11-12",
     "sell_date": "2026-12-07",
-    "current_stage_index": 1,
+    "current_stage_index": 2,
     "status_text": "條件未通過：買進前 10 日動能未轉正",
     "status_type": "failed",
     "strategy_mode": "paper_trade_only",
@@ -1716,7 +1576,7 @@
       {
         "name": "第 20 天出場",
         "date": "2026-12-07",
-        "status": "upcoming",
+        "status": "active",
         "description": "暫定事件後第 20 天出場；單檔 -10% 先停損。"
       }
     ],
@@ -1730,7 +1590,7 @@
     "event_date": "2026-11-17",
     "buy_date": "2026-11-12",
     "sell_date": "2026-12-07",
-    "current_stage_index": 1,
+    "current_stage_index": 2,
     "status_text": "條件未通過：買進前 10 日動能未轉正",
     "status_type": "failed",
     "strategy_mode": "paper_trade_only",
@@ -1779,7 +1639,7 @@
       {
         "name": "第 20 天出場",
         "date": "2026-12-07",
-        "status": "upcoming",
+        "status": "active",
         "description": "暫定事件後第 20 天出場；單檔 -10% 先停損。"
       }
     ],
