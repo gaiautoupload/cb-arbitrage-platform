@@ -10829,6 +10829,20 @@
     "parsed_at": "2026-12-05T17:00:39"
   },
   {
+    "date": "2026-12-07",
+    "time": "151926",
+    "stock_code": "6870",
+    "company_name": "騰雲",
+    "event_title": "本公司近期股(債)價量異常，故公告相關訊息\r\n以利投資人區別瞭解。",
+    "event_type": "OTHER",
+    "stage": "N/A",
+    "wiki_details": {},
+    "sentiment": "NEUTRAL",
+    "summary": "CB 相關公告: 本公司近期股(債)價量異常，故公告相關訊息\r\n以利投資人區別瞭解。",
+    "parser": "rule_v2",
+    "parsed_at": "2026-12-08T17:00:44"
+  },
+  {
     "date": "2026-02-12",
     "time": "140510",
     "stock_code": "3260",
