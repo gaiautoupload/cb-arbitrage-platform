@@ -8578,5 +8578,20 @@
     "maturity_date_minguo": "118年12月4日",
     "maturity_date": "2029-12-04",
     "issue_amount": "新台幣3億元整"
+  },
+  {
+    "file_id": "11500072841",
+    "company_name": "燿華電子股份有限公司",
+    "bond_name": "燿華電子股份有限公司國內第三次無擔保轉換公司債",
+    "cb_code": "23673",
+    "stock_code": "2367",
+    "short_name": "燿華三",
+    "announcement_date_minguo": "115年12月10日",
+    "announcement_date": "2026-12-10",
+    "issue_date_minguo": "115年12月16日",
+    "issue_date": "2026-12-16",
+    "maturity_date_minguo": "120年12月16日",
+    "maturity_date": "2031-12-16",
+    "issue_amount": "新台幣10億元整"
   }
 ]

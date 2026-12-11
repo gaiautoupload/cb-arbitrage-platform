@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:00:45+08:00",
+  "generated_at": "2026-12-11T17:00:27+08:00",
   "source": "Google News RSS",
   "request_policy": "focus watchlist only; one query per stock; retries with backoff; preserve prior cache on failure",
   "stocks": {
@@ -8,22 +8,16 @@
       "query_url": "https://news.google.com/rss/search?q=%22%E9%9B%99%E9%8D%B5%22%204764%20%E8%82%A1%E7%A5%A8&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "items": [
         {
-          "title": "【10:48 即時新聞】雙鍵(4764)攻上漲停，盤面聚焦電子材料擴產動能 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hRUZJYlg4OTZPeS1Md1hnU0EwUU9HUGxZdHNBLTBQcDRyU2l3ZlFuWUdHWVlWcjNKSUtXOFh3Mm9BT2JJVlFtLVNYRGZQaE15ZlptRlp5bzI?oc=5",
-          "source": "CMoney",
-          "published_at": "2026-11-24T12:32:11+08:00"
-        },
-        {
           "title": "4764 雙鍵- **【AI伺服器下一波材料革命】 - 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84ZWJRMGhNalpZRkFEVVVILU9hY2ZDNnQxQTQ4TnNBaVNCUkhQODZNajFSOG5iMDI0Vk9VZUp6NW9BcWUteVpKUms2a3NZS0g1QmZNQnpBa24?oc=5",
           "source": "CMoney",
           "published_at": "2026-10-13T15:00:00+08:00"
         },
         {
-          "title": "4764 雙鍵 - PCB產業鏈全攻略 - 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XLVdaelFKZzZRQTBPZmxKU3BLYTliclBKYlZoT19xNVdCTE82TnJNQ1RXa2dlT1BhZnFueGk2TG5VVTVtZFFtX25QcmVSMWZWNDlaRVNxUnY?oc=5",
+          "title": "4764 雙鍵 - https://youtu.be/kKmXU7POUY4?s... - 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94Vk1xX3pOLTNMb2xGNXBfU1FfT0JyekZsSjZTZm9oaktWd1hjWmw0UWs0WU9IM25scnBEZS1YNTZnRS1QZDFlYjNqSEpxczJjOWwzZC1hYkg?oc=5",
           "source": "CMoney",
-          "published_at": "2026-10-09T09:32:41+08:00"
+          "published_at": "2026-10-13T04:41:08+08:00"
         },
         {
           "title": "【09/14 申報轉讓】雙鍵(4764)大股東利用他人名義持有者顥揚投資有限公司將於09/17申報轉讓雙鍵股票500張 - CMoney投資網誌",
@@ -32,15 +26,15 @@
           "published_at": "2026-09-14T15:00:00+08:00"
         },
         {
-          "title": "最新股票抽籤／化工大廠雙鍵「抽中賺7萬」！這檔拿2萬多去抽，中籤進帳1萬…8檔申購時間一次看 - 今周刊",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNa2g3bTB5ZWF2TXhtZzR6YU43Q3FMTUYzRzlHQTd6RllGU3dLU0Q0aldjYkFEMzR6OTJNa2VYdnBYR1hTWmgzRFZvT3g3SlRjMlNPRXZ4Ni1yLVF4S0l0LTZycHNCZExkYUZ6bnBQeGJrTTJYREhnWUF1STNUZUdQRw?oc=5",
-          "source": "今周刊",
-          "published_at": "2026-09-03T15:00:00+08:00"
-        },
-        {
           "title": "抽中賺7萬！台股本週雙鍵「8檔股票」申購：這檔本金低、價差破萬 - NOWnews今日新聞",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBVb3FaODJPcExob3NtOElYaElNTlYyWHJ0c1QxQ0E0dzdaclBrc2JVaTVIQV8xQUF3WlVJZHB5YjJPVVVWRjlQYm9MNmHSAVJBVV95cUxPR1FTZ2dBNUIybHFkemplUkFSSTh6SmJacG5HcklsWVRWNWQ4cFVlVnhmX19GTGpVWXdUcjhXX0V3OFQ5d0xUS3UtZlZFX19aUUJB?oc=5",
           "source": "NOWnews今日新聞",
+          "published_at": "2026-09-03T15:00:00+08:00"
+        },
+        {
+          "title": "最新股票抽籤／化工大廠雙鍵「抽中賺7萬」！這檔拿2萬多去抽，中籤進帳1萬…8檔申購時間一次看 - 今周刊",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNa2g3bTB5ZWF2TXhtZzR6YU43Q3FMTUYzRzlHQTd6RllGU3dLU0Q0aldjYkFEMzR6OTJNa2VYdnBYR1hTWmgzRFZvT3g3SlRjMlNPRXZ4Ni1yLVF4S0l0LTZycHNCZExkYUZ6bnBQeGJrTTJYREhnWUF1STNUZUdQRw?oc=5",
+          "source": "今周刊",
           "published_at": "2026-09-03T15:00:00+08:00"
         },
         {
@@ -56,16 +50,22 @@
           "published_at": "2026-08-13T15:00:00+08:00"
         },
         {
-          "title": "雙鍵上半年EPS 2.25元 動能升溫 - UDN",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3LVdKbUE5U1A2MWRjQVhzR09Gekx6VkZzd2RiRGxtcVhERW1YYzNWd3BZbjg0RDBtXzBienA0amRPVkFpcDNQZno5S0ZpQ0020gFWQVVfeXFMUDFERDFFdU0wUTJxS2VJRjNTNUdlWEo5ZVc0N01abVNvTkRDU0FoS2gxVGc2RGFYQ2hlaUVMazVqRVlMX1VrOVplUjdFNzljbVhZZW9HbXc?oc=5",
-          "source": "UDN",
-          "published_at": "2026-07-30T15:00:00+08:00"
-        },
-        {
           "title": "雙鍵(4764) 首季每股盈餘年增178%創新高，股價卻連續3日重挫近3成 - 口袋證券",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TR0hYOHRvT29yeF82WFNiaUVKYjV5MUNIa2VVcW81SGhfWlhpQV9RalNmUTZCZWZLSDFjSnBrSDI5bE1Ea3NINGJ1Z0szbERXdHd4b1h3?oc=5",
           "source": "口袋證券",
           "published_at": "2026-07-21T15:00:00+08:00"
+        },
+        {
+          "title": "【06/24處置股公告】雙鍵(4764) 06/24到07/07列入處置股，約每5分鐘撮合一次 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4OV9MbFZQUkw5dnFoRkZrR1RHTDh1SWRnTWVPbmY5eUtLX0xZZ2toM2pkV0dpNmhHTnhZbkNXcFp0QUZ3aFVDRjhoWG5ObnFSNjY4N3VlUjNoRkwzVi1MTVMyMlFVRE0?oc=5",
+          "source": "CMoney",
+          "published_at": "2026-06-24T15:00:00+08:00"
+        },
+        {
+          "title": "【06/11 申報轉讓】雙鍵(4764)大股東王棟海將於06/14申報轉讓雙鍵股票500張-CMoney 小編 - CMoney投資網誌",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY2R3c1ZVUTZtbXB5eDFpOUxDb0dGbGk4MHN2YnVXaS04NDlfVko3SW85X2pPSUd3N3p1d2d4WWtXLVlpSW9IWTd0bm1mSHpydFh1aEZ4ZC1HNVRDVzA3UUpaTDgybDJmWTczNkZQaGVHRDN5SXdMZlVvVWhYSzNSeDJtdEtEVGxvdXc?oc=5",
+          "source": "CMoney投資網誌",
+          "published_at": "2026-06-11T15:00:00+08:00"
         }
       ],
       "stale_cache": false
@@ -75,10 +75,10 @@
       "query_url": "https://news.google.com/rss/search?q=%22%E8%81%AF%E9%9B%BB%22%202303%20%E8%82%A1%E7%A5%A8&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "items": [
         {
-          "title": "聯電(2303) 個股概覽 | 個股 - 股市 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WRTdEMGpRMzU1MmdaREF5RkZvOGdTd2dPQ3U1TGp6Y21RZGtGUG5kZi1VMWJ5RFlwZDBaUUxBMl9Wb0o0Ym9taDU5bzVjZzZvVWxR?oc=5",
+          "title": "2303 聯電 - 11/19(四) 投信 - 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xMlVlamhzbmtHV3RGNkJpRDhWZHlISi1qWHcyWmh4dHhqaDQwQnJ0ZUZsQ01EVWs1dWR2TjZDZW9LcVFSQlh2RjFvRTYyUWZsSVpmLWxOZ0w?oc=5",
           "source": "CMoney",
-          "published_at": "2026-12-08T14:30:33+08:00"
+          "published_at": "2026-11-19T16:00:00+08:00"
         },
         {
           "title": "《台北股市》不斷更新！最旺9月營收股 聯電登最強人氣王 - 富聯網",
@@ -105,6 +105,12 @@
           "published_at": "2026-10-06T15:00:00+08:00"
         },
         {
+          "title": "2303 聯電 - 量要出來- 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VZ29iT2gxbXBaS1lsQVY1b1IxQUxCbG01N0hNNHp2d0VETk5lRHNGN0FGXzI2RDF0aUZzZ083T0tQbldSem5pbzZWUHBWcDJSYUN5V19qQXI?oc=5",
+          "source": "CMoney",
+          "published_at": "2026-10-04T15:00:00+08:00"
+        },
+        {
           "title": "2303 聯電 - 聯電股價預估- 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fZ0czLVY3T2Nod3BNaGk3YXhzY1UzVk9pM0tXSGlxMUpDekprbmFJeEdJZFhMSlYySnc0MWxLU1VZZkRXUXd6bnYzVUtCVGZhNUw5UHkzRXQ?oc=5",
           "source": "CMoney",
@@ -127,12 +133,6 @@
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV3BpbDlXRDJEZG9wTUFxTVFUTXIxOEkxbmRKMzNvNGZsU0ZOZDNMMDNQdTd4S3ZSNlppSkUyQ1Z2Nk5VYjI2Z2tVNmV5RnY2dXBqd0xoeERxdUhTSzdZYUcyVXkzcUpOazk1VDBxWWU2WDUxMXVROUFpWXZ0SHlLV3RBT2FWLW5QOEtPc0lVVm8?oc=5",
           "source": "CMoney投資網誌",
           "published_at": "2026-09-08T15:00:00+08:00"
-        },
-        {
-          "title": "三大法人買賣超 – 外資買超(2330)台積電、(2454)聯發科，投信買超(2454)聯發科、(2303)聯電，法人合計買超1138.65億元 - 永豐金證券",
-          "url": "https://news.google.com/rss/articles/CBMi4ARBVV95cUxNc0VoZHJxRHkxQXZReExLQWRtVUhMLTlJTjhtUkF4ckxySkRkRDRwc1JrY01QU3hURVpHWVl5QS1FU0d3UjZkemFZTmQtRW9MRnVaTnA4cEY2NDlVMWRIVnBCR1dOY3hqa0FBWlJxYUY0T1hYal92VmVTYlNpa1dlS2gycFBYelIzMjhyaWtEODFzUUM4LVZRS2NMcF85dWd5enU5UVJsREQ5RTBJYUtEVnRZaVJxWWtJUnY0RTB5eFprcnppOHNmczlSLS1EcWwxejkyUER0Z24tUWg3dUFpSFJDakVpSkpwUlh1SWZRLTJGTXFPRlhWVlpIb1Y4LUhyU1IyT3RJLWZscG5oeEx3eXZwamxYMXdDQno4NnYzdTVDcUgyVVNmeUNSZ2ZaWWpNYTBpRC1GNTNOMk5WOFVkVVRfNElQU2ZwdHp3eXBCNEY1b08wdW5nZmZxMnZvWFZwR1dQQi0yV3hoWUx2c3poUGY1THdkdW52dG5uNGlTQThXbEV0WjNsUWpWQXM2alpXUE1zUU1wQTFGYWlJb1V2NkJGbjlJV3VqdTE1bEhaYk1ZMGRaOU1mRmVTbmNoUlZPVXZueGlsc2tycXlUblQwZnV5NWJhOS0wdEp0NU1nZF9zT0RUUXczalU5WUpoUTZEY2NITEpDTWtrQ05qMHhIT1MzV3hheTcxT29LTFg4ZGZrZkJTTWpGUmhkci13MXR1WmtWeEdRUnlUZ3gzdHhMRXNhWmxkODR3b1FSWkZHc1RCVnQ4MVJCdjhVMFh5b1VJcEl4NUZMRVcxQnFKOHc3aQ?oc=5",
-          "source": "永豐金證券",
-          "published_at": "2026-09-07T16:44:45+08:00"
         }
       ],
       "stale_cache": false
@@ -142,10 +142,10 @@
       "query_url": "https://news.google.com/rss/search?q=%22%E9%9B%8D%E6%99%BA%E7%A7%91%E6%8A%80%22%206683%20%E8%82%A1%E7%A5%A8&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "items": [
         {
-          "title": "【12:26 即時新聞】雍智科技(6683)股價走強，檢測族群多頭氣氛延續 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1nY2g0WHI2VnlYeWN5VUlhWXRaWnlSaVVGQ1ZTWHNIVkNjWW1nZ0Q2aHdRYXRkZkhreXZxZFk2c3pIcFJOVnMtUDdsR2Z2UlBhZzVONER6alI?oc=5",
+          "title": "【12:03 即時新聞】雍智科技(6683)亮燈漲停，AI測試載板題材續成盤中焦點 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51X19NeGhPTHk4bDFHeHVYT2hOMU9Qckx6eEE4eFNoRHlUcXdrV3BDbVVwbFZmd3lhOGYtOGFSVThDTHg2UFdzckJnLWxyYzd2bkdyeW15Tlg?oc=5",
           "source": "CMoney",
-          "published_at": "2026-12-03T12:27:25+08:00"
+          "published_at": "2026-12-01T12:10:19+08:00"
         },
         {
           "title": "6683 雍智科技 - 夠爛夠爛 😂 - 股市爆料同學會 - CMoney",
@@ -175,7 +175,7 @@
           "title": "焦點股》雍智科技：獲納MSCI成分股 亮燈漲停 - 自由時報",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxUjdieHItZHBDdnhmN1ZiYmlDd3oyaWxuRkhVQWctc2U4OS14WGhqLW9BMnJ2Nndfel94QU1mX3VfeDlPUm1vY2JZQkwybHByLWF5YW1lYmo?oc=5",
           "source": "自由時報",
-          "published_at": "2026-08-13T11:26:54+08:00"
+          "published_at": "2026-08-13T15:00:00+08:00"
         },
         {
           "title": "【07/22處置股公告】雍智科技(6683) 07/22到08/04列入處置股，採分盤交易-CMoney 小編 - CMoney投資網誌",

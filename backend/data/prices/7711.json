@@ -2545,8 +2545,38 @@
     "high": 378.0,
     "low": 352.0,
     "close": 375.0,
-    "volume": 616482,
+    "volume": 604500,
     "foreign_net": 58.0,
+    "trust_net": 0.0
+  },
+  {
+    "date": "2026-12-09",
+    "open": 412.0,
+    "high": 412.5,
+    "low": 382.5,
+    "close": 391.0,
+    "volume": 1280315,
+    "foreign_net": -212.0,
+    "trust_net": 0.0
+  },
+  {
+    "date": "2026-12-10",
+    "open": 410.5,
+    "high": 410.5,
+    "low": 384.0,
+    "close": 387.0,
+    "volume": 1022200,
+    "foreign_net": -105.0,
+    "trust_net": 0.0
+  },
+  {
+    "date": "2026-12-11",
+    "open": 365.0,
+    "high": 367.5,
+    "low": 348.5,
+    "close": 348.5,
+    "volume": 927941,
+    "foreign_net": 116.3,
     "trust_net": 0.0
   }
 ]

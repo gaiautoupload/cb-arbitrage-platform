@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:35:25",
+  "generated_at": "2026-12-11T17:16:01",
   "database": "D:\\bond\\backend\\data\\cb_event_master.sqlite",
   "required_stages": [
     "BOARD_RESOLUTION",
@@ -16,15 +16,15 @@
     "CBAS_ACTUAL"
   ],
   "summary": {
-    "issues": 678,
-    "events": 3979,
-    "issues_with_missing_stages": 678
+    "issues": 680,
+    "events": 3988,
+    "issues_with_missing_stages": 680
   },
   "stage_summary": {
     "BOARD_RESOLUTION": {
-      "observed_events": 203,
-      "inferred_events": 512,
-      "issues_with_stage": 597
+      "observed_events": 205,
+      "inferred_events": 513,
+      "issues_with_stage": 599
     },
     "FILING": {
       "observed_events": 25,
@@ -33,13 +33,13 @@
     },
     "EFFECTIVE": {
       "observed_events": 13,
-      "inferred_events": 559,
-      "issues_with_stage": 561
+      "inferred_events": 560,
+      "issues_with_stage": 562
     },
     "PRICING": {
-      "observed_events": 562,
+      "observed_events": 563,
       "inferred_events": 0,
-      "issues_with_stage": 560
+      "issues_with_stage": 561
     },
     "AUCTION_BID_START": {
       "observed_events": 93,
@@ -72,9 +72,9 @@
       "issues_with_stage": 0
     },
     "LISTING": {
-      "observed_events": 570,
+      "observed_events": 571,
       "inferred_events": 0,
-      "issues_with_stage": 564
+      "issues_with_stage": 565
     },
     "CBAS_ACTUAL": {
       "observed_events": 0,
@@ -2326,6 +2326,35 @@
       "cb_code": "23581",
       "short_name": "廷鑫一",
       "company_name": "廷鑫興業股份有限公司",
+      "observed_stages": [
+        "LISTING",
+        "PRICING"
+      ],
+      "inferred_stages": [
+        "BOARD_RESOLUTION",
+        "CBAS_PROXY_END",
+        "CBAS_PROXY_START",
+        "EFFECTIVE",
+        "T_PLUS_19_EXIT_PROXY"
+      ],
+      "missing_stages": [
+        "FILING",
+        "AUCTION_BID_START",
+        "AUCTION_BID_END",
+        "BOOKBUILDING_START",
+        "BOOKBUILDING_END",
+        "BOOKBUILDING_RESULT",
+        "UNDERWRITING_NOTICE",
+        "CBAS_ACTUAL"
+      ],
+      "event_count": 7
+    },
+    {
+      "issue_id": "issue_c78f2ac7abf33c1f2ef0",
+      "stock_code": "2367",
+      "cb_code": "23673",
+      "short_name": "燿華三",
+      "company_name": "燿華電子股份有限公司",
       "observed_stages": [
         "LISTING",
         "PRICING"
@@ -12251,7 +12280,7 @@
         "UNDERWRITING_NOTICE",
         "CBAS_ACTUAL"
       ],
-      "event_count": 10
+      "event_count": 11
     },
     {
       "issue_id": "issue_1887eb7ea7eba3626351",
@@ -16183,6 +16212,31 @@
       "inferred_stages": [],
       "missing_stages": [
         "BOARD_RESOLUTION",
+        "FILING",
+        "EFFECTIVE",
+        "PRICING",
+        "AUCTION_BID_START",
+        "AUCTION_BID_END",
+        "BOOKBUILDING_START",
+        "BOOKBUILDING_END",
+        "BOOKBUILDING_RESULT",
+        "UNDERWRITING_NOTICE",
+        "LISTING",
+        "CBAS_ACTUAL"
+      ],
+      "event_count": 1
+    },
+    {
+      "issue_id": "issue_76763b2767a78f83d0db",
+      "stock_code": "6953",
+      "cb_code": null,
+      "short_name": null,
+      "company_name": "家碩",
+      "observed_stages": [
+        "BOARD_RESOLUTION"
+      ],
+      "inferred_stages": [],
+      "missing_stages": [
         "FILING",
         "EFFECTIVE",
         "PRICING",
