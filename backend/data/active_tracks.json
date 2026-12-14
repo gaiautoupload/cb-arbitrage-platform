@@ -25,42 +25,42 @@
       },
       {
         "name": "每日資料追蹤",
-        "date": "2026-12-11",
+        "date": "2026-12-14",
         "status": "active",
         "description": "追蹤董事會、申報送件、訂價、競拍或詢圈、承銷、掛牌及 CBAS 拆解時程。"
       }
     ],
     "performance": null,
     "market_snapshot": {
-      "date": "2026-12-11",
-      "close": 83.6,
-      "ma5": 90.48,
-      "ma10": 94.85,
-      "ma20": 94.53,
+      "date": "2026-12-14",
+      "close": 78.2,
+      "ma5": 87.58,
+      "ma10": 93.31,
+      "ma20": 92.77,
       "ma_bull": false,
-      "foreign_net_5d": -113.5,
+      "foreign_net_5d": 81.7,
       "trust_net_5d": 0.0,
-      "volume_ratio_5v20": 0.59,
-      "chip_date": "2026-12-11"
+      "volume_ratio_5v20": 0.52,
+      "chip_date": "2026-12-14"
     },
     "latest_news": [
+      {
+        "title": "雙鍵 | 4764.TW 股價走勢與即時報價 - BigGo 財經",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQdGVlcENpQ0xfSnhvSG9NU1dMVVE5STc5QkRDRThzUTZVZ0l2S00xbFVFeXhYNWhtZmZrYkFMSEQ4OTUzMFAzM18yWXI4aENIQTdLVA?oc=5",
+        "source": "BigGo 財經",
+        "published_at": "2026-12-11T11:29:24+08:00"
+      },
+      {
+        "title": "3105 穩懋- 雙鍵(4764)高階碳氫樹脂送樣下一款瞄準2027年春節後- 股市爆料同學會 - CMoney",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rZjRHdm1TbTc0NW04UWhYNUE0OVpFRjFuQkRmVFpBOVg3RVdDT1VqM0xlMmJPc1luUE1PNTJkYVp4ZUI1ejA5amhQbmRRa0xXNUN5MWNIZ0I?oc=5",
+        "source": "CMoney",
+        "published_at": "2026-12-07T10:22:48+08:00"
+      },
       {
         "title": "4764 雙鍵- **【AI伺服器下一波材料革命】 - 股市爆料同學會 - CMoney",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84ZWJRMGhNalpZRkFEVVVILU9hY2ZDNnQxQTQ4TnNBaVNCUkhQODZNajFSOG5iMDI0Vk9VZUp6NW9BcWUteVpKUms2a3NZS0g1QmZNQnpBa24?oc=5",
         "source": "CMoney",
         "published_at": "2026-10-13T15:00:00+08:00"
-      },
-      {
-        "title": "4764 雙鍵 - https://youtu.be/kKmXU7POUY4?s... - 股市爆料同學會 - CMoney",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94Vk1xX3pOLTNMb2xGNXBfU1FfT0JyekZsSjZTZm9oaktWd1hjWmw0UWs0WU9IM25scnBEZS1YNTZnRS1QZDFlYjNqSEpxczJjOWwzZC1hYkg?oc=5",
-        "source": "CMoney",
-        "published_at": "2026-10-13T04:41:08+08:00"
-      },
-      {
-        "title": "【09/14 申報轉讓】雙鍵(4764)大股東利用他人名義持有者顥揚投資有限公司將於09/17申報轉讓雙鍵股票500張 - CMoney投資網誌",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZC01SnhUb1A2MEc2SGJ5MmJySnlFRW1Ib2Nqb3Zmdnptbnp5emNWNjlDNFFSOEpTNGJsanpibFQzTkZxTWZEREw1X0RQVXZaT01BdVNyc2pWdDdNeG9sMS0tUGZsaVhFd0NUbjB5U1BSSWZ3bGVwLTNmQ1lYVl9VX3ZCT3ZTX1lod3c?oc=5",
-        "source": "CMoney投資網誌",
-        "published_at": "2026-09-14T15:00:00+08:00"
       }
     ],
     "is_focus": true,
@@ -77,24 +77,24 @@
       "cb_stage_date": null,
       "added_at": "2026-07-16",
       "market": {
-        "date": "2026-12-11",
-        "close": 83.6,
-        "ma5": 90.48,
-        "ma10": 94.85,
-        "ma20": 94.53,
-        "ma60": 145.46,
+        "date": "2026-12-14",
+        "close": 78.2,
+        "ma5": 87.58,
+        "ma10": 93.31,
+        "ma20": 92.77,
+        "ma60": 143.39,
         "ma_bull": false,
-        "momentum_20d_pct": -33.12,
-        "distance_from_60d_high_pct": -60.0,
-        "volume_ratio_5v20": 0.66
+        "momentum_20d_pct": -31.1,
+        "distance_from_60d_high_pct": -62.58,
+        "volume_ratio_5v20": 0.59
       },
       "top1": {
-        "chip_date": "2026-12-11",
-        "foreign_net_5d_shares": -113470.0,
-        "foreign_net_20d_shares": 968887.0,
+        "chip_date": "2026-12-14",
+        "foreign_net_5d_shares": 81673.0,
+        "foreign_net_20d_shares": 783750.0,
         "trust_net_5d_shares": 0.0,
         "trust_net_20d_shares": 0.0,
-        "foreign_consecutive_buy_days": 0,
+        "foreign_consecutive_buy_days": 1,
         "trust_consecutive_buy_days": 0,
         "latest_trust_buy_pct_capital": 0.0,
         "share_count_date": "2025-12-31",
@@ -111,12 +111,13 @@
       "long_strategy": {
         "state": "avoid",
         "action": "暫不建立長線部位",
-        "score": 0,
+        "score": 1,
         "max_score": 11,
-        "positives": [],
+        "positives": [
+          "外資近5日買超"
+        ],
         "risks": [
           "均線尚未多頭排列",
-          "外資近5日未買超",
           "投信近5日未買超",
           "最新月營收未呈正成長或缺資料"
         ],
@@ -156,31 +157,25 @@
       },
       {
         "name": "每日資料追蹤",
-        "date": "2026-12-11",
+        "date": "2026-12-14",
         "status": "active",
         "description": "追蹤董事會、申報送件、訂價、競拍或詢圈、承銷、掛牌及 CBAS 拆解時程。"
       }
     ],
     "performance": null,
     "market_snapshot": {
-      "date": "2026-12-11",
-      "close": 83.4,
-      "ma5": 86.8,
-      "ma10": 89.95,
-      "ma20": 89.89,
+      "date": "2026-12-14",
+      "close": 82.5,
+      "ma5": 85.88,
+      "ma10": 89.04,
+      "ma20": 89.25,
       "ma_bull": false,
-      "foreign_net_5d": 16419.0,
-      "trust_net_5d": -8253.5,
-      "volume_ratio_5v20": 0.47,
-      "chip_date": "2026-12-11"
+      "foreign_net_5d": 7668.6,
+      "trust_net_5d": -399.5,
+      "volume_ratio_5v20": 0.46,
+      "chip_date": "2026-12-14"
     },
     "latest_news": [
-      {
-        "title": "2303 聯電 - 11/19(四) 投信 - 股市爆料同學會 - CMoney",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xMlVlamhzbmtHV3RGNkJpRDhWZHlISi1qWHcyWmh4dHhqaDQwQnJ0ZUZsQ01EVWs1dWR2TjZDZW9LcVFSQlh2RjFvRTYyUWZsSVpmLWxOZ0w?oc=5",
-        "source": "CMoney",
-        "published_at": "2026-11-19T16:00:00+08:00"
-      },
       {
         "title": "《台北股市》不斷更新！最旺9月營收股 聯電登最強人氣王 - 富聯網",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdUdFUEdQZWgzTzU5a1pwb2JDTURiWFhjWlZuZkloQTRuRDl3M0t1OXdJRC1veGQzUHlZMS1UVHJ0WkN2NTBqSVNYVkI1S0taUG9qZEdRYzZTZEprM3Z1WjNEeDJBS0hJRmFmanY5dHRsTTdyY05nOVZRYnpaQ1dSM1p2QWNzWFZ5?oc=5",
@@ -188,10 +183,16 @@
         "published_at": "2026-10-11T15:00:00+08:00"
       },
       {
-        "title": "2303 聯電 - 聯電2303 | 2026/10/12 盤前資訊分享- 股市爆料同學會 - CMoney",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pZENrRmFPT0l5ZWw2d1JjTnRlOGFsYl9wVjFWRzRXaWpwQjJUUEswbDlyeHVUMUFPTW1uczFVdzJiX0dpWnpob2dEVmhzb3BzSWNrYTJoVi0?oc=5",
+        "title": "2303 聯電 - 聯電加油！ - 股市爆料同學會 - CMoney",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45TDdMem1KZWxKZm1NWFR4b2FtSG1jNnZlYjNFTTI5UHctd0FBNk04ZnpFdkhJSG41TXJ0NHo3aUN6UWVYb0ppbEZIdGdMcXRxOFBtUmhqaVc?oc=5",
         "source": "CMoney",
-        "published_at": "2026-10-11T15:00:00+08:00"
+        "published_at": "2026-10-08T15:00:00+08:00"
+      },
+      {
+        "title": "聯電9月營收衝破歷史新高！股價連跌兩天摜破150元 - 理財周刊",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JU2JUVVd4bjJmVDdsUDlwRFU1ZVIzWHNJblpBSjY3WjZFZWE3dDEtYnhlOHZuT0RncTQ4ZWVOSTFxYmNnUml1US1xVHdmWmdOMEVnQVJYTE5fcklSMWVjd2x1YzMtZUtoeXJMQXM4Yw?oc=5",
+        "source": "理財周刊",
+        "published_at": "2026-10-06T15:00:00+08:00"
       }
     ],
     "is_focus": true,
@@ -208,26 +209,26 @@
       "cb_stage_date": "2026-06-03",
       "added_at": "2026-07-16",
       "market": {
-        "date": "2026-12-11",
-        "close": 83.4,
-        "ma5": 86.8,
-        "ma10": 89.95,
-        "ma20": 89.89,
-        "ma60": 117.71,
+        "date": "2026-12-14",
+        "close": 82.5,
+        "ma5": 85.88,
+        "ma10": 89.04,
+        "ma20": 89.25,
+        "ma60": 116.78,
         "ma_bull": false,
-        "momentum_20d_pct": -17.83,
-        "distance_from_60d_high_pct": -48.36,
+        "momentum_20d_pct": -13.34,
+        "distance_from_60d_high_pct": -48.92,
         "volume_ratio_5v20": 0.54
       },
       "top1": {
-        "chip_date": "2026-12-11",
-        "foreign_net_5d_shares": 16419026.0,
-        "foreign_net_20d_shares": -40009181.0,
-        "trust_net_5d_shares": -8253492.0,
-        "trust_net_20d_shares": 27726431.0,
-        "foreign_consecutive_buy_days": 0,
-        "trust_consecutive_buy_days": 1,
-        "latest_trust_buy_pct_capital": 0.0052,
+        "chip_date": "2026-12-14",
+        "foreign_net_5d_shares": 7668583.0,
+        "foreign_net_20d_shares": -48078892.0,
+        "trust_net_5d_shares": -399492.0,
+        "trust_net_20d_shares": 50162781.0,
+        "foreign_consecutive_buy_days": 1,
+        "trust_consecutive_buy_days": 2,
+        "latest_trust_buy_pct_capital": 0.0088,
         "share_count_date": "2025-12-31",
         "outstanding_shares": 12588156300.0,
         "revenue_month": "2026-11",
@@ -291,36 +292,36 @@
       },
       {
         "name": "每日資料追蹤",
-        "date": "2026-12-11",
+        "date": "2026-12-14",
         "status": "active",
         "description": "追蹤董事會、申報送件、訂價、競拍或詢圈、承銷、掛牌及 CBAS 拆解時程。"
       }
     ],
     "performance": null,
     "market_snapshot": {
-      "date": "2026-12-11",
-      "close": 720.0,
-      "ma5": 756.0,
-      "ma10": 786.1,
-      "ma20": 764.85,
+      "date": "2026-12-14",
+      "close": 681.0,
+      "ma5": 742.6,
+      "ma10": 777.6,
+      "ma20": 755.45,
       "ma_bull": false,
-      "foreign_net_5d": 43.2,
-      "trust_net_5d": 0.0,
-      "volume_ratio_5v20": 0.57,
-      "chip_date": "2026-12-11"
+      "foreign_net_5d": 38.0,
+      "trust_net_5d": -1.0,
+      "volume_ratio_5v20": 0.59,
+      "chip_date": "2026-12-14"
     },
     "latest_news": [
       {
-        "title": "【12:03 即時新聞】雍智科技(6683)亮燈漲停，AI測試載板題材續成盤中焦點 - CMoney",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51X19NeGhPTHk4bDFHeHVYT2hOMU9Qckx6eEE4eFNoRHlUcXdrV3BDbVVwbFZmd3lhOGYtOGFSVThDTHg2UFdzckJnLWxyYzd2bkdyeW15Tlg?oc=5",
+        "title": "雍智科技(6683) 個股概覽 | 個股 - 股市 - CMoney",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aYkRjN1RvR3dfSmJqbFdtN2dEdGc4UmxnWDN3eHZRdWU1aDdsbHJkc0h6c2xUUUpkTkJxcHExcjJUVGw2TUtaYm1wUVp3Q2VZRWQ4?oc=5",
         "source": "CMoney",
-        "published_at": "2026-12-01T12:10:19+08:00"
+        "published_at": "2026-12-14T14:24:30+08:00"
       },
       {
-        "title": "6683 雍智科技 - 夠爛夠爛 😂 - 股市爆料同學會 - CMoney",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vWWhpeFpXNENTbUJQU0lQXzNieEFabWFBMTY5Ym96c3N5YmxJMUFqVExXTjNESzBLMGZ4Y3p6eXFoVHp5dHV1R1hING5TaWYwLVhCempDYnE?oc=5",
+        "title": "6683 雍智科技- 股市最新爆料，掌握股友們對眾個股股價、技術分析、新聞的第一手... - 股市爆料同學會 - CMoney",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUU280bkFGYThkY3F5em5sU25SOVJhWUdDRkxKWHdHdnZxRjNKMGlCdjh2MmtTMm4xZlFoRTZoUXI3Z0VDRmJjck44Ymx4T3huektyQmNVOU8?oc=5",
         "source": "CMoney",
-        "published_at": "2026-11-22T19:51:46+08:00"
+        "published_at": "2026-11-26T16:00:00+08:00"
       },
       {
         "title": "6683 雍智科技- 凱基首評，給予「增加持股」評等，目標價2,160元 - 股市爆料同學會 - CMoney",
@@ -343,26 +344,26 @@
       "cb_stage_date": "2026-07-08",
       "added_at": "2026-07-16",
       "market": {
-        "date": "2026-12-11",
-        "close": 720.0,
-        "ma5": 756.0,
-        "ma10": 786.1,
-        "ma20": 764.85,
-        "ma60": 1111.02,
+        "date": "2026-12-14",
+        "close": 681.0,
+        "ma5": 742.6,
+        "ma10": 777.6,
+        "ma20": 755.45,
+        "ma60": 1098.2,
         "ma_bull": false,
-        "momentum_20d_pct": -25.39,
-        "distance_from_60d_high_pct": -57.01,
-        "volume_ratio_5v20": 0.64
+        "momentum_20d_pct": -21.63,
+        "distance_from_60d_high_pct": -59.34,
+        "volume_ratio_5v20": 0.66
       },
       "top1": {
-        "chip_date": "2026-12-11",
-        "foreign_net_5d_shares": 43211.0,
-        "foreign_net_20d_shares": 560053.0,
-        "trust_net_5d_shares": 0.0,
-        "trust_net_20d_shares": -199000.0,
-        "foreign_consecutive_buy_days": 0,
+        "chip_date": "2026-12-14",
+        "foreign_net_5d_shares": 38000.0,
+        "foreign_net_20d_shares": 570178.0,
+        "trust_net_5d_shares": -1000.0,
+        "trust_net_20d_shares": -200000.0,
+        "foreign_consecutive_buy_days": 1,
         "trust_consecutive_buy_days": 0,
-        "latest_trust_buy_pct_capital": 0.0,
+        "latest_trust_buy_pct_capital": -0.0036,
         "share_count_date": "2025-12-31",
         "outstanding_shares": 27467710.000000004,
         "revenue_month": "2026-11",
