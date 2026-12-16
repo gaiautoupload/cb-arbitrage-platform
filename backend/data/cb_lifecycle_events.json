@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:12:32",
+  "generated_at": "2026-12-16T17:23:35",
   "source_files": {
     "mops_wiki_db": "mops_wiki_db.json",
     "parsed_bonds": "parsed_bonds.json",
@@ -12,24 +12,24 @@
     "Generated linked BOARD_RESOLUTION/EFFECTIVE dates are retained only as low-confidence proxy events."
   ],
   "summary": {
-    "total_events": 3858,
-    "actual_or_observed_events": 1583,
-    "inferred_events": 2275,
+    "total_events": 3870,
+    "actual_or_observed_events": 1589,
+    "inferred_events": 2281,
     "by_stage": {
-      "BOARD_RESOLUTION": 670,
+      "BOARD_RESOLUTION": 673,
       "FILING": 25,
-      "EFFECTIVE": 569,
-      "PRICING": 563,
+      "EFFECTIVE": 570,
+      "PRICING": 564,
       "FINAL_PRICING": 6,
       "PAYMENT_BANK": 67,
-      "AUCTION_BID_START": 76,
-      "AUCTION_BID_END": 76,
-      "AUCTION_RESULT_ESTIMATED": 76,
+      "AUCTION_BID_START": 77,
+      "AUCTION_BID_END": 77,
+      "AUCTION_RESULT_ESTIMATED": 77,
       "BOOKBUILDING_RESULT": 1,
-      "LISTING": 571,
-      "CBAS_PROXY_START": 386,
-      "CBAS_PROXY_END": 386,
-      "T_PLUS_19_EXIT_PROXY": 386
+      "LISTING": 572,
+      "CBAS_PROXY_START": 387,
+      "CBAS_PROXY_END": 387,
+      "T_PLUS_19_EXIT_PROXY": 387
     }
   },
   "events": [
@@ -4928,6 +4928,20 @@
       "summary": "董事會/股東會決議: 本公司董事會決議發行國內第四次及第五次無擔保轉換\r\n公司債",
       "event_type": "CB_ISSUANCE",
       "published_at": "2026-11-05T150948"
+    },
+    {
+      "stock_code": "2313",
+      "company_name": "華通",
+      "short_name": "",
+      "stage": "BOARD_RESOLUTION",
+      "date": "2026-12-15",
+      "source": "mops_wiki_db",
+      "confidence": 0.85,
+      "is_inferred": false,
+      "title": "(補充115/11/5公告)本公司董事會決議發行國內第四次及\r\n第五次無擔保轉換公司債",
+      "summary": "董事會/股東會決議: (補充115/11/5公告)本公司董事會決議發行國內第四次及\r\n第五次無擔保轉換公司債",
+      "event_type": "CB_ISSUANCE",
+      "published_at": "2026-12-15T160013"
     },
     {
       "stock_code": "2316",
@@ -12035,8 +12049,20 @@
     },
     {
       "stock_code": "3147",
+      "company_name": "大綜電腦系統股份有限公司",
+      "short_name": "大綜一",
+      "stage": "BOARD_RESOLUTION",
+      "date": "2026-10-07",
+      "source": "linked_bond_stages_proxy",
+      "confidence": 0.25,
+      "is_inferred": true,
+      "title": "董事會決議發行無擔保轉換公司債",
+      "summary": "董事會通過發行可轉債以充實營運資金或償還債務"
+    },
+    {
+      "stock_code": "3147",
       "company_name": "大綜",
-      "short_name": "",
+      "short_name": "大綜一",
       "stage": "PAYMENT_BANK",
       "date": "2026-11-06",
       "source": "mops_wiki_db",
@@ -12046,6 +12072,75 @@
       "summary": "代收價款/專戶: 公告本公司國內第一次無擔保轉換公司債之委託代收價款及\r\n存儲專戶行庫",
       "event_type": "CB_ISSUANCE",
       "published_at": "2026-11-06T175208"
+    },
+    {
+      "stock_code": "3147",
+      "company_name": "大綜電腦系統股份有限公司",
+      "short_name": "大綜一",
+      "stage": "EFFECTIVE",
+      "date": "2026-11-16",
+      "source": "linked_bond_stages_proxy",
+      "confidence": 0.25,
+      "is_inferred": true,
+      "title": "金管會申報生效發行無擔保轉換公司債",
+      "summary": "可轉債申報生效，正式進入定價與發行準備期"
+    },
+    {
+      "stock_code": "3147",
+      "company_name": "大綜電腦系統股份有限公司",
+      "short_name": "大綜一",
+      "stage": "PRICING",
+      "date": "2026-12-15",
+      "source": "parsed_bonds",
+      "confidence": 0.65,
+      "is_inferred": false,
+      "title": "大綜一 announcement/pricing date",
+      "cb_code": "31471"
+    },
+    {
+      "stock_code": "3147",
+      "company_name": "大綜電腦系統股份有限公司",
+      "short_name": "大綜一",
+      "stage": "LISTING",
+      "date": "2026-12-21",
+      "source": "parsed_bonds",
+      "confidence": 0.65,
+      "is_inferred": false,
+      "title": "大綜一 issue/listing date",
+      "cb_code": "31471"
+    },
+    {
+      "stock_code": "3147",
+      "company_name": "大綜電腦系統股份有限公司",
+      "short_name": "大綜一",
+      "stage": "CBAS_PROXY_START",
+      "date": "2026-12-22",
+      "source": "cbas_proxy",
+      "confidence": 0.3,
+      "is_inferred": true,
+      "based_on": "2026-12-21"
+    },
+    {
+      "stock_code": "3147",
+      "company_name": "大綜電腦系統股份有限公司",
+      "short_name": "大綜一",
+      "stage": "CBAS_PROXY_END",
+      "date": "2027-01-08",
+      "source": "cbas_proxy",
+      "confidence": 0.3,
+      "is_inferred": true,
+      "based_on": "2026-12-21"
+    },
+    {
+      "stock_code": "3147",
+      "company_name": "大綜電腦系統股份有限公司",
+      "short_name": "大綜一",
+      "stage": "T_PLUS_19_EXIT_PROXY",
+      "date": "2027-01-09",
+      "source": "cbas_proxy",
+      "confidence": 0.3,
+      "is_inferred": true,
+      "based_on": "2026-12-21"
     },
     {
       "stock_code": "3149",
@@ -22682,6 +22777,45 @@
       "based_on": "2020-12-22"
     },
     {
+      "stock_code": "4556",
+      "company_name": "旭然",
+      "short_name": "旭然一",
+      "stage": "AUCTION_BID_START",
+      "date": "2026-12-15",
+      "source": "twsa_bids",
+      "confidence": 0.9,
+      "is_inferred": false,
+      "serial": "115085",
+      "underwriter": "統一綜合證券股份有限公司",
+      "min_price": "101.00",
+      "bidding_period": "2026/12/15~2026/12/17"
+    },
+    {
+      "stock_code": "4556",
+      "company_name": "旭然",
+      "short_name": "旭然一",
+      "stage": "AUCTION_BID_END",
+      "date": "2026-12-17",
+      "source": "twsa_bids",
+      "confidence": 0.9,
+      "is_inferred": false,
+      "serial": "115085",
+      "underwriter": "統一綜合證券股份有限公司",
+      "min_price": "101.00",
+      "bidding_period": "2026/12/15~2026/12/17"
+    },
+    {
+      "stock_code": "4556",
+      "company_name": "旭然",
+      "short_name": "旭然一",
+      "stage": "AUCTION_RESULT_ESTIMATED",
+      "date": "2026-12-18",
+      "source": "calendar_proxy",
+      "confidence": 0.35,
+      "is_inferred": true,
+      "serial": "115085"
+    },
+    {
       "stock_code": "4564",
       "company_name": "元翎精密工業股份有限公司",
       "short_name": "元翎一",
@@ -29175,6 +29309,20 @@
       "confidence": 0.3,
       "is_inferred": true,
       "based_on": "2024-01-25"
+    },
+    {
+      "stock_code": "6139",
+      "company_name": "亞翔",
+      "short_name": "亞翔四",
+      "stage": "BOARD_RESOLUTION",
+      "date": "2026-12-15",
+      "source": "mops_wiki_db",
+      "confidence": 0.85,
+      "is_inferred": false,
+      "title": "本公司董事會決議發行國內第五次及第六次無擔保轉換公司債",
+      "summary": "董事會/股東會決議: 本公司董事會決議發行國內第五次及第六次無擔保轉換公司債",
+      "event_type": "CB_ISSUANCE",
+      "published_at": "2026-12-15T165434"
     },
     {
       "stock_code": "6150",

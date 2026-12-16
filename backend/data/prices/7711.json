@@ -2585,8 +2585,28 @@
     "high": 356.0,
     "low": 325.0,
     "close": 328.0,
-    "volume": 904303,
+    "volume": 865235,
     "foreign_net": 57.1,
+    "trust_net": 0.0
+  },
+  {
+    "date": "2026-12-15",
+    "open": 321.0,
+    "high": 330.5,
+    "low": 310.5,
+    "close": 316.5,
+    "volume": 543500,
+    "foreign_net": 130.0,
+    "trust_net": -3.0
+  },
+  {
+    "date": "2026-12-16",
+    "open": 321.5,
+    "high": 345.0,
+    "low": 300.0,
+    "close": 336.0,
+    "volume": 1118485,
+    "foreign_net": -45.5,
     "trust_net": 0.0
   }
 ]

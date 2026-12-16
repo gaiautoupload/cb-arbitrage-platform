@@ -8593,5 +8593,20 @@
     "maturity_date_minguo": "120年12月16日",
     "maturity_date": "2031-12-16",
     "issue_amount": "新台幣10億元整"
+  },
+  {
+    "file_id": "11500073611",
+    "company_name": "大綜電腦系統股份有限公司",
+    "bond_name": "大綜電腦系統股份有限公司國內第一次無擔保轉換公司債",
+    "cb_code": "31471",
+    "stock_code": "3147",
+    "short_name": "大綜一",
+    "announcement_date_minguo": "115年12月15日",
+    "announcement_date": "2026-12-15",
+    "issue_date_minguo": "115年12月21日",
+    "issue_date": "2026-12-21",
+    "maturity_date_minguo": "118年12月21日",
+    "maturity_date": "2029-12-21",
+    "issue_amount": "新台幣12億元整"
   }
 ]
