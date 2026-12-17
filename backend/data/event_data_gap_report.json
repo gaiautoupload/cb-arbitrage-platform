@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:23:39",
+  "generated_at": "2026-12-17T17:12:24",
   "database": "D:\\bond\\backend\\data\\cb_event_master.sqlite",
   "required_stages": [
     "BOARD_RESOLUTION",
@@ -17,12 +17,12 @@
   ],
   "summary": {
     "issues": 681,
-    "events": 4001,
+    "events": 4005,
     "issues_with_missing_stages": 681
   },
   "stage_summary": {
     "BOARD_RESOLUTION": {
-      "observed_events": 207,
+      "observed_events": 209,
       "inferred_events": 514,
       "issues_with_stage": 600
     },
@@ -11839,7 +11839,7 @@
         "UNDERWRITING_NOTICE",
         "CBAS_ACTUAL"
       ],
-      "event_count": 10
+      "event_count": 11
     },
     {
       "issue_id": "issue_62f81e0061d9e1feff9c",
@@ -12907,8 +12907,9 @@
       "stock_code": "6243",
       "cb_code": "62433",
       "short_name": "迅杰三",
-      "company_name": "迅杰科技股份有限公司",
+      "company_name": "迅杰",
       "observed_stages": [
+        "BOARD_RESOLUTION",
         "LISTING",
         "PRICING"
       ],
@@ -12929,7 +12930,7 @@
         "UNDERWRITING_NOTICE",
         "CBAS_ACTUAL"
       ],
-      "event_count": 7
+      "event_count": 8
     },
     {
       "issue_id": "issue_83718d0322e8e5fcbc07",
@@ -15155,7 +15156,8 @@
       "short_name": null,
       "company_name": "緯穎",
       "observed_stages": [
-        "BOARD_RESOLUTION"
+        "BOARD_RESOLUTION",
+        "FINAL_PRICING"
       ],
       "inferred_stages": [],
       "missing_stages": [
@@ -15171,7 +15173,7 @@
         "LISTING",
         "CBAS_ACTUAL"
       ],
-      "event_count": 2
+      "event_count": 3
     },
     {
       "issue_id": "issue_365c15eed8eb77817ce3",
@@ -16214,7 +16216,8 @@
       "short_name": null,
       "company_name": "天虹",
       "observed_stages": [
-        "BOARD_RESOLUTION"
+        "BOARD_RESOLUTION",
+        "FINAL_PRICING"
       ],
       "inferred_stages": [],
       "missing_stages": [
@@ -16230,7 +16233,7 @@
         "LISTING",
         "CBAS_ACTUAL"
       ],
-      "event_count": 1
+      "event_count": 2
     },
     {
       "issue_id": "issue_abb277d4654d3dd35062",

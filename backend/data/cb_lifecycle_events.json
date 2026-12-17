@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:23:35",
+  "generated_at": "2026-12-17T17:12:23",
   "source_files": {
     "mops_wiki_db": "mops_wiki_db.json",
     "parsed_bonds": "parsed_bonds.json",
@@ -12,15 +12,15 @@
     "Generated linked BOARD_RESOLUTION/EFFECTIVE dates are retained only as low-confidence proxy events."
   ],
   "summary": {
-    "total_events": 3870,
-    "actual_or_observed_events": 1589,
+    "total_events": 3874,
+    "actual_or_observed_events": 1593,
     "inferred_events": 2281,
     "by_stage": {
-      "BOARD_RESOLUTION": 673,
+      "BOARD_RESOLUTION": 675,
       "FILING": 25,
       "EFFECTIVE": 570,
       "PRICING": 564,
-      "FINAL_PRICING": 6,
+      "FINAL_PRICING": 8,
       "PAYMENT_BANK": 67,
       "AUCTION_BID_START": 77,
       "AUCTION_BID_END": 77,
@@ -29033,6 +29033,20 @@
       "published_at": "2026-11-06T151014"
     },
     {
+      "stock_code": "6126",
+      "company_name": "信音",
+      "short_name": "信音三",
+      "stage": "BOARD_RESOLUTION",
+      "date": "2026-12-16",
+      "source": "mops_wiki_db",
+      "confidence": 0.85,
+      "is_inferred": false,
+      "title": "公告本公司國內第三次無擔保轉換公司債115年第四季轉換普通股\r\n之增資基準日",
+      "summary": "董事會/股東會決議: 公告本公司國內第三次無擔保轉換公司債115年第四季轉換普通股\r\n之增資基準日",
+      "event_type": "CB_ISSUANCE",
+      "published_at": "2026-12-16T152205"
+    },
+    {
       "stock_code": "6134",
       "company_name": "萬旭電業股份有限公司",
       "short_name": "萬旭二",
@@ -31750,6 +31764,20 @@
       "confidence": 0.3,
       "is_inferred": true,
       "based_on": "2024-06-25"
+    },
+    {
+      "stock_code": "6243",
+      "company_name": "迅杰",
+      "short_name": "迅杰三",
+      "stage": "BOARD_RESOLUTION",
+      "date": "2026-12-16",
+      "source": "mops_wiki_db",
+      "confidence": 0.85,
+      "is_inferred": false,
+      "title": "公告本公司董事會決議發行第四次無擔保轉換公司債",
+      "summary": "董事會/股東會決議: 公告本公司董事會決議發行第四次無擔保轉換公司債",
+      "event_type": "CB_ISSUANCE",
+      "published_at": "2026-12-16T160356"
     },
     {
       "stock_code": "6248",
@@ -37237,6 +37265,20 @@
       "published_at": "2026-11-06T175611"
     },
     {
+      "stock_code": "6669",
+      "company_name": "緯穎",
+      "short_name": "",
+      "stage": "FINAL_PRICING",
+      "date": "2026-12-16",
+      "source": "mops_wiki_db",
+      "confidence": 0.85,
+      "is_inferred": false,
+      "title": "公告本公司國內第一次無擔保轉換公司債申請延長募集期間\r\n三個月，業經金融監督管理委員會准予備查",
+      "summary": "最終訂價: 公告本公司國內第一次無擔保轉換公司債申請延長募集期間\r\n三個月，業經金融監督管理委員會准予備查",
+      "event_type": "CB_ISSUANCE",
+      "published_at": "2026-12-16T161040"
+    },
+    {
       "stock_code": "6670",
       "company_name": "復盛應用科技股份有限公司",
       "short_name": "復盛應用一",
@@ -39539,6 +39581,20 @@
       "summary": "董事會/股東會決議: 公告本公司董事會決議通過發行國內第一次無擔保轉\r\n換公司債",
       "event_type": "CB_ISSUANCE",
       "published_at": "2026-09-01T173655"
+    },
+    {
+      "stock_code": "6937",
+      "company_name": "天虹",
+      "short_name": "",
+      "stage": "FINAL_PRICING",
+      "date": "2026-12-16",
+      "source": "mops_wiki_db",
+      "confidence": 0.85,
+      "is_inferred": false,
+      "title": "公告本公司申請展延國內第一次無擔保轉換公司債募集期間",
+      "summary": "最終訂價: 公告本公司申請展延國內第一次無擔保轉換公司債募集期間",
+      "event_type": "CB_ISSUANCE",
+      "published_at": "2026-12-16T190650"
     },
     {
       "stock_code": "6944",

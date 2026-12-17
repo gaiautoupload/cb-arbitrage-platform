@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T17:32:33",
-  "as_of": "2026-12-16",
+  "generated_at": "2026-12-17T17:13:35",
+  "as_of": "2026-12-17",
   "strategies": {
     "short": "官方發行日T確定後，T-16收盤審核，T-15開盤買入，T+9收盤賣出。",
     "long": "技術、法人與營收11分制；8分以上僅列候選，配合分批與移動停利。"
@@ -16,16 +16,16 @@
       "cb_stage_date": null,
       "added_at": "2026-07-16",
       "market": {
-        "date": "2026-12-16",
-        "close": 75.8,
-        "ma5": 80.78,
-        "ma10": 88.59,
-        "ma20": 89.73,
-        "ma60": 139.0,
+        "date": "2026-12-17",
+        "close": 79.9,
+        "ma5": 78.2,
+        "ma10": 86.28,
+        "ma20": 88.99,
+        "ma60": 136.93,
         "ma_bull": false,
-        "momentum_20d_pct": -27.46,
-        "distance_from_60d_high_pct": -63.29,
-        "volume_ratio_5v20": 0.66
+        "momentum_20d_pct": -15.72,
+        "distance_from_60d_high_pct": -61.31,
+        "volume_ratio_5v20": 0.76
       },
       "top1": {
         "chip_date": "2026-12-16",
@@ -79,16 +79,16 @@
       "cb_stage_date": "2026-06-03",
       "added_at": "2026-07-16",
       "market": {
-        "date": "2026-12-16",
-        "close": 82.6,
-        "ma5": 83.26,
-        "ma10": 86.5,
-        "ma20": 88.1,
-        "ma60": 114.66,
+        "date": "2026-12-17",
+        "close": 86.1,
+        "ma5": 82.86,
+        "ma10": 85.64,
+        "ma20": 87.99,
+        "ma60": 113.49,
         "ma_bull": false,
-        "momentum_20d_pct": -11.18,
-        "distance_from_60d_high_pct": -48.85,
-        "volume_ratio_5v20": 0.6
+        "momentum_20d_pct": -2.38,
+        "distance_from_60d_high_pct": -46.69,
+        "volume_ratio_5v20": 0.64
       },
       "top1": {
         "chip_date": "2026-12-16",
@@ -145,16 +145,16 @@
       "cb_stage_date": "2026-07-08",
       "added_at": "2026-07-16",
       "market": {
-        "date": "2026-12-16",
-        "close": 701.0,
-        "ma5": 715.4,
-        "ma10": 752.0,
-        "ma20": 743.1,
-        "ma60": 1068.3,
+        "date": "2026-12-17",
+        "close": 763.0,
+        "ma5": 708.0,
+        "ma10": 741.4,
+        "ma20": 744.2,
+        "ma60": 1053.18,
         "ma_bull": false,
-        "momentum_20d_pct": -14.82,
-        "distance_from_60d_high_pct": -58.15,
-        "volume_ratio_5v20": 0.92
+        "momentum_20d_pct": 2.97,
+        "distance_from_60d_high_pct": -54.45,
+        "volume_ratio_5v20": 0.91
       },
       "top1": {
         "chip_date": "2026-12-16",
@@ -182,9 +182,11 @@
       "long_strategy": {
         "state": "avoid",
         "action": "暫不建立長線部位",
-        "score": 2,
+        "score": 4,
         "max_score": 11,
         "positives": [
+          "收盤站上MA20",
+          "20日動能為正",
           "外資近5日買超",
           "最新月營收正成長"
         ],
