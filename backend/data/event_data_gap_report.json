@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:12:24",
+  "generated_at": "2026-12-18T17:37:58",
   "database": "D:\\bond\\backend\\data\\cb_event_master.sqlite",
   "required_stages": [
     "BOARD_RESOLUTION",
@@ -17,12 +17,12 @@
   ],
   "summary": {
     "issues": 681,
-    "events": 4005,
+    "events": 4007,
     "issues_with_missing_stages": 681
   },
   "stage_summary": {
     "BOARD_RESOLUTION": {
-      "observed_events": 209,
+      "observed_events": 210,
       "inferred_events": 514,
       "issues_with_stage": 600
     },
@@ -32,9 +32,9 @@
       "issues_with_stage": 20
     },
     "EFFECTIVE": {
-      "observed_events": 13,
+      "observed_events": 14,
       "inferred_events": 561,
-      "issues_with_stage": 563
+      "issues_with_stage": 564
     },
     "PRICING": {
       "observed_events": 564,
@@ -12312,7 +12312,7 @@
         "UNDERWRITING_NOTICE",
         "CBAS_ACTUAL"
       ],
-      "event_count": 11
+      "event_count": 12
     },
     {
       "issue_id": "issue_1887eb7ea7eba3626351",
@@ -14232,12 +14232,12 @@
       "company_name": "正瀚-創",
       "observed_stages": [
         "BOARD_RESOLUTION",
+        "EFFECTIVE",
         "PAYMENT_BANK"
       ],
       "inferred_stages": [],
       "missing_stages": [
         "FILING",
-        "EFFECTIVE",
         "PRICING",
         "AUCTION_BID_START",
         "AUCTION_BID_END",
@@ -14248,7 +14248,7 @@
         "LISTING",
         "CBAS_ACTUAL"
       ],
-      "event_count": 2
+      "event_count": 3
     },
     {
       "issue_id": "issue_12ca5f3bf2a07d0810f0",

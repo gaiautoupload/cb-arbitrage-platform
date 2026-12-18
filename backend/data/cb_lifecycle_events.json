@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:12:23",
+  "generated_at": "2026-12-18T17:37:54",
   "source_files": {
     "mops_wiki_db": "mops_wiki_db.json",
     "parsed_bonds": "parsed_bonds.json",
@@ -12,13 +12,13 @@
     "Generated linked BOARD_RESOLUTION/EFFECTIVE dates are retained only as low-confidence proxy events."
   ],
   "summary": {
-    "total_events": 3874,
-    "actual_or_observed_events": 1593,
+    "total_events": 3876,
+    "actual_or_observed_events": 1595,
     "inferred_events": 2281,
     "by_stage": {
-      "BOARD_RESOLUTION": 675,
+      "BOARD_RESOLUTION": 676,
       "FILING": 25,
-      "EFFECTIVE": 570,
+      "EFFECTIVE": 571,
       "PRICING": 564,
       "FINAL_PRICING": 8,
       "PAYMENT_BANK": 67,
@@ -30268,6 +30268,20 @@
       "published_at": "2026-12-10T231501"
     },
     {
+      "stock_code": "6182",
+      "company_name": "合晶",
+      "short_name": "合晶七",
+      "stage": "BOARD_RESOLUTION",
+      "date": "2026-12-17",
+      "source": "mops_wiki_db",
+      "confidence": 0.85,
+      "is_inferred": false,
+      "title": "公告本公司變更辦理發行國內第十次無擔保轉換公司債",
+      "summary": "董事會/股東會決議: 公告本公司變更辦理發行國內第十次無擔保轉換公司債",
+      "event_type": "CB_ISSUANCE",
+      "published_at": "2026-12-17T201208"
+    },
+    {
       "stock_code": "6184",
       "company_name": "大豐有線電視股份有限公司",
       "short_name": "大豐電三",
@@ -35085,6 +35099,20 @@
       "summary": "代收價款/專戶: 公告本公司簽定國內第一次有擔保轉換公司債代收及\r\n存儲債款專戶合約",
       "event_type": "CB_ISSUANCE",
       "published_at": "2026-10-20T142009"
+    },
+    {
+      "stock_code": "6534",
+      "company_name": "正瀚-創",
+      "short_name": "",
+      "stage": "EFFECTIVE",
+      "date": "2026-12-17",
+      "source": "mops_wiki_db",
+      "confidence": 0.85,
+      "is_inferred": false,
+      "title": "公告本公司發行國內第一次有擔保轉換公司債案向金管會\r\n申請延長募集期間，業經金管會准予備查",
+      "summary": "申報生效: 公告本公司發行國內第一次有擔保轉換公司債案向金管會\r\n申請延長募集期間，業經金管會准予備查",
+      "event_type": "CB_ISSUANCE",
+      "published_at": "2026-12-17T161641"
     },
     {
       "stock_code": "6538",
