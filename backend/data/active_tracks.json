@@ -25,7 +25,7 @@
       },
       {
         "name": "每日資料追蹤",
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "status": "active",
         "description": "追蹤董事會、申報送件、訂價、競拍或詢圈、承銷、掛牌及 CBAS 拆解時程。"
       }
@@ -45,6 +45,12 @@
     },
     "latest_news": [
       {
+        "title": "雙鍵（4764）深度解析：AI 伺服器與高頻通訊材料驅動，特用化學品龍頭迎向高階電子材料爆發期 - 913 理財估測站",
+        "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBEc3JWM0Q3dHhUYWswWUVUblhwemFYQ3kxWWhaWUVaeFNGT08yekszY0RXUEl3Z1dSMWNKRjhHNjEzRTg?oc=5",
+        "source": "913 理財估測站",
+        "published_at": "2026-12-18T07:31:26+08:00"
+      },
+      {
         "title": "4764 雙鍵- 努力往下耶- 股市爆料同學會 - CMoney",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YT2JWR0hXLTcyMjVGeUVTU0NMRGwtTDVxZnZ4SUdmU0dPNnAzQ2pKZS0yYXdremw1OTRxOTh0aVMyN0FadW1hRnhqYkV6aVlPWDQ4WGE3UkU?oc=5",
         "source": "CMoney",
@@ -55,12 +61,6 @@
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rZjRHdm1TbTc0NW04UWhYNUE0OVpFRjFuQkRmVFpBOVg3RVdDT1VqM0xlMmJPc1luUE1PNTJkYVp4ZUI1ejA5amhQbmRRa0xXNUN5MWNIZ0I?oc=5",
         "source": "CMoney",
         "published_at": "2026-12-07T10:22:48+08:00"
-      },
-      {
-        "title": "【10:48 即時新聞】雙鍵(4764)攻上漲停，盤面聚焦電子材料擴產動能 - CMoney",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hRUZJYlg4OTZPeS1Md1hnU0EwUU9HUGxZdHNBLTBQcDRyU2l3ZlFuWUdHWVlWcjNKSUtXOFh3Mm9BT2JJVlFtLVNYRGZQaE15ZlptRlp5bzI?oc=5",
-        "source": "CMoney",
-        "published_at": "2026-11-23T16:00:00+08:00"
       }
     ],
     "is_focus": true,
@@ -157,7 +157,7 @@
       },
       {
         "name": "每日資料追蹤",
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "status": "active",
         "description": "追蹤董事會、申報送件、訂價、競拍或詢圈、承銷、掛牌及 CBAS 拆解時程。"
       }
@@ -294,7 +294,7 @@
       },
       {
         "name": "每日資料追蹤",
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "status": "active",
         "description": "追蹤董事會、申報送件、訂價、競拍或詢圈、承銷、掛牌及 CBAS 拆解時程。"
       }
@@ -309,27 +309,27 @@
       "ma_bull": false,
       "foreign_net_5d": 81.0,
       "trust_net_5d": -1.0,
-      "volume_ratio_5v20": 0.99,
+      "volume_ratio_5v20": 0.98,
       "chip_date": "2026-12-18"
     },
     "latest_news": [
-      {
-        "title": "雍智科技(6683) 個股概覽 | 個股 - 股市 - CMoney",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aYkRjN1RvR3dfSmJqbFdtN2dEdGc4UmxnWDN3eHZRdWU1aDdsbHJkc0h6c2xUUUpkTkJxcHExcjJUVGw2TUtaYm1wUVp3Q2VZRWQ4?oc=5",
-        "source": "CMoney",
-        "published_at": "2026-12-18T12:07:28+08:00"
-      },
-      {
-        "title": "雍智科技（6683）融資高還在攤平－熱門話題｜股市爆料同學會 - CMoney",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BSmFHenBUMjhOdUluWjRVemtySXNHLXktenQ0a3JYTGd4V0VaNWdJOXkzU1NIdEc4NEE1cVAzcXNTZjF5VDkxeENwaDJRZHBESnBvZW9TMWpPLUJhaHZzOHdiWWpKZU9aSm45MUlYcEdlQjEtNFpJ?oc=5",
-        "source": "CMoney",
-        "published_at": "2026-12-16T17:31:20+08:00"
-      },
       {
         "title": "雍智科技（6683）法說新聞被酸成法會－熱門話題｜股市爆料同學會 - CMoney",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGV1FVbmdnY3lNWUVBaHd6YmtQTVNOaFM2Vk93MHluel9iNzQ5TlpZNTdVckt3bmVPeXg0NDlNUW9KZVlVc1FVb0kxcFZfanhaVHptZU8xUG9qRWFBYkJiakJINUI1Wm9EMnJHOTE2S3hieEtrN3Jz?oc=5",
         "source": "CMoney",
         "published_at": "2026-12-16T17:04:28+08:00"
+      },
+      {
+        "title": "雍智科技（6683）2500跌到六百多－熱門話題｜股市爆料同學會 - CMoney",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91ZjhMUDJlclQwWTRrX0VtRlhvcWcwUWpCcHoxNHhSU0xNTE1ENWlRUXQ4WWd2Y1RTeU9lajFhdmt5dkJHOG5PRGMwVGRrX1E5SUcwdEZraHFvMTc2dmF3UU9wWnFLcUp5amNSb3cxS0VJZXlwS0V3?oc=5",
+        "source": "CMoney",
+        "published_at": "2026-12-16T17:02:17+08:00"
+      },
+      {
+        "title": "雍智科技（6683）法說開完像法會－熱門話題｜股市爆料同學會 - CMoney",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PSWJTS3NlcHlEMW43c2ptWkJ5Q0RQc0tBUHUzcm93MFVXaGY0b3lSZ0VkWF9IVV9DQlVub1RYaWZMMFZoTHZLNF9ieTVmbnllczRqTWpKNkVQbUdXNFE?oc=5",
+        "source": "CMoney",
+        "published_at": "2026-12-15T13:34:09+08:00"
       }
     ],
     "is_focus": true,
@@ -355,7 +355,7 @@
         "ma_bull": false,
         "momentum_20d_pct": 7.95,
         "distance_from_60d_high_pct": -54.72,
-        "volume_ratio_5v20": 0.99
+        "volume_ratio_5v20": 0.98
       },
       "top1": {
         "chip_date": "2026-12-18",

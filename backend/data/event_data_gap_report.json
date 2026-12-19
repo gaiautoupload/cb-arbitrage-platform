@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:37:58",
+  "generated_at": "2026-12-19T17:13:12",
   "database": "D:\\bond\\backend\\data\\cb_event_master.sqlite",
   "required_stages": [
     "BOARD_RESOLUTION",
@@ -16,15 +16,15 @@
     "CBAS_ACTUAL"
   ],
   "summary": {
-    "issues": 681,
-    "events": 4007,
-    "issues_with_missing_stages": 681
+    "issues": 684,
+    "events": 4014,
+    "issues_with_missing_stages": 684
   },
   "stage_summary": {
     "BOARD_RESOLUTION": {
-      "observed_events": 210,
+      "observed_events": 216,
       "inferred_events": 514,
-      "issues_with_stage": 600
+      "issues_with_stage": 604
     },
     "FILING": {
       "observed_events": 25,
@@ -32,7 +32,7 @@
       "issues_with_stage": 20
     },
     "EFFECTIVE": {
-      "observed_events": 14,
+      "observed_events": 15,
       "inferred_events": 561,
       "issues_with_stage": 564
     },
@@ -2321,6 +2321,31 @@
       "event_count": 1
     },
     {
+      "issue_id": "issue_47b32e885f5785bed625",
+      "stock_code": "2355",
+      "cb_code": null,
+      "short_name": null,
+      "company_name": "敬鵬",
+      "observed_stages": [
+        "BOARD_RESOLUTION"
+      ],
+      "inferred_stages": [],
+      "missing_stages": [
+        "FILING",
+        "EFFECTIVE",
+        "PRICING",
+        "AUCTION_BID_START",
+        "AUCTION_BID_END",
+        "BOOKBUILDING_START",
+        "BOOKBUILDING_END",
+        "BOOKBUILDING_RESULT",
+        "UNDERWRITING_NOTICE",
+        "LISTING",
+        "CBAS_ACTUAL"
+      ],
+      "event_count": 1
+    },
+    {
       "issue_id": "issue_e15a668db90a49d2b55a",
       "stock_code": "2358",
       "cb_code": "23581",
@@ -2950,13 +2975,13 @@
       "company_name": "志聖",
       "observed_stages": [
         "AUCTION_BID_END",
-        "AUCTION_BID_START"
+        "AUCTION_BID_START",
+        "BOARD_RESOLUTION"
       ],
       "inferred_stages": [
         "AUCTION_RESULT_ESTIMATED"
       ],
       "missing_stages": [
-        "BOARD_RESOLUTION",
         "FILING",
         "EFFECTIVE",
         "PRICING",
@@ -2967,7 +2992,7 @@
         "LISTING",
         "CBAS_ACTUAL"
       ],
-      "event_count": 3
+      "event_count": 4
     },
     {
       "issue_id": "issue_c677263ccc6ce1895d1e",
@@ -6651,7 +6676,7 @@
         "UNDERWRITING_NOTICE",
         "CBAS_ACTUAL"
       ],
-      "event_count": 8
+      "event_count": 9
     },
     {
       "issue_id": "issue_c794a01fd9805c593664",
@@ -8079,6 +8104,31 @@
       "event_count": 7
     },
     {
+      "issue_id": "issue_b2ed181d17d10a4f606b",
+      "stock_code": "3701",
+      "cb_code": null,
+      "short_name": null,
+      "company_name": "大眾控",
+      "observed_stages": [
+        "BOARD_RESOLUTION"
+      ],
+      "inferred_stages": [],
+      "missing_stages": [
+        "FILING",
+        "EFFECTIVE",
+        "PRICING",
+        "AUCTION_BID_START",
+        "AUCTION_BID_END",
+        "BOOKBUILDING_START",
+        "BOOKBUILDING_END",
+        "BOOKBUILDING_RESULT",
+        "UNDERWRITING_NOTICE",
+        "LISTING",
+        "CBAS_ACTUAL"
+      ],
+      "event_count": 1
+    },
+    {
       "issue_id": "issue_ecbe973b56acdc875716",
       "stock_code": "3702",
       "cb_code": "37022",
@@ -9429,6 +9479,7 @@
       "company_name": "時碩工業",
       "observed_stages": [
         "BOARD_RESOLUTION",
+        "EFFECTIVE",
         "LISTING",
         "PRICING"
       ],
@@ -9449,7 +9500,7 @@
         "UNDERWRITING_NOTICE",
         "CBAS_ACTUAL"
       ],
-      "event_count": 9
+      "event_count": 10
     },
     {
       "issue_id": "issue_4a1bc45e7f48853baf35",
@@ -10825,6 +10876,31 @@
         "CBAS_ACTUAL"
       ],
       "event_count": 9
+    },
+    {
+      "issue_id": "issue_d4d1e086abf0226210f1",
+      "stock_code": "5292",
+      "cb_code": null,
+      "short_name": null,
+      "company_name": "華懋",
+      "observed_stages": [
+        "BOARD_RESOLUTION"
+      ],
+      "inferred_stages": [],
+      "missing_stages": [
+        "FILING",
+        "EFFECTIVE",
+        "PRICING",
+        "AUCTION_BID_START",
+        "AUCTION_BID_END",
+        "BOOKBUILDING_START",
+        "BOOKBUILDING_END",
+        "BOOKBUILDING_RESULT",
+        "UNDERWRITING_NOTICE",
+        "LISTING",
+        "CBAS_ACTUAL"
+      ],
+      "event_count": 1
     },
     {
       "issue_id": "issue_9870e5ae8a39feddccbc",
@@ -17207,8 +17283,9 @@
       "stock_code": "8104",
       "cb_code": "81041",
       "short_name": "錸寶一",
-      "company_name": "錸寶科技股份有限公司",
+      "company_name": "錸寶",
       "observed_stages": [
+        "BOARD_RESOLUTION",
         "LISTING",
         "PRICING"
       ],
@@ -17229,7 +17306,7 @@
         "UNDERWRITING_NOTICE",
         "CBAS_ACTUAL"
       ],
-      "event_count": 7
+      "event_count": 8
     },
     {
       "issue_id": "issue_3a7c537996ad415e4557",

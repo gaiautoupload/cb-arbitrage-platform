@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:37:54",
+  "generated_at": "2026-12-19T17:13:11",
   "source_files": {
     "mops_wiki_db": "mops_wiki_db.json",
     "parsed_bonds": "parsed_bonds.json",
@@ -12,11 +12,11 @@
     "Generated linked BOARD_RESOLUTION/EFFECTIVE dates are retained only as low-confidence proxy events."
   ],
   "summary": {
-    "total_events": 3876,
-    "actual_or_observed_events": 1595,
-    "inferred_events": 2281,
+    "total_events": 3880,
+    "actual_or_observed_events": 1602,
+    "inferred_events": 2278,
     "by_stage": {
-      "BOARD_RESOLUTION": 676,
+      "BOARD_RESOLUTION": 680,
       "FILING": 25,
       "EFFECTIVE": 571,
       "PRICING": 564,
@@ -5339,6 +5339,20 @@
       "published_at": "2026-11-09T173910"
     },
     {
+      "stock_code": "2355",
+      "company_name": "敬鵬",
+      "short_name": "",
+      "stage": "BOARD_RESOLUTION",
+      "date": "2026-12-18",
+      "source": "mops_wiki_db",
+      "confidence": 0.85,
+      "is_inferred": false,
+      "title": "本公司董事會決議通過對泰國子公司Chin Poon Electronics \r\n(Thailand) Public Co., Ltd. 現金增資認股案",
+      "summary": "董事會/股東會決議: 本公司董事會決議通過對泰國子公司Chin Poon Electronics \r\n(Thailand) Public Co., Ltd. 現金增資認股案",
+      "event_type": "CB_ISSUANCE",
+      "published_at": "2026-12-18T142659"
+    },
+    {
       "stock_code": "2358",
       "company_name": "廷鑫興業股份有限公司",
       "short_name": "廷鑫一",
@@ -7020,6 +7034,20 @@
       "confidence": 0.35,
       "is_inferred": true,
       "serial": "115004"
+    },
+    {
+      "stock_code": "2467",
+      "company_name": "志聖",
+      "short_name": "",
+      "stage": "BOARD_RESOLUTION",
+      "date": "2026-12-18",
+      "source": "mops_wiki_db",
+      "confidence": 0.85,
+      "is_inferred": false,
+      "title": "本公司董事會決議通過發行國內第四次無擔保轉換公司債",
+      "summary": "董事會/股東會決議: 本公司董事會決議通過發行國內第四次無擔保轉換公司債",
+      "event_type": "CB_ISSUANCE",
+      "published_at": "2026-12-18T162907"
     },
     {
       "stock_code": "2472",
@@ -15832,18 +15860,6 @@
       "stock_code": "3479",
       "company_name": "安勤科技股份有限公司",
       "short_name": "安勤三",
-      "stage": "BOARD_RESOLUTION",
-      "date": "2023-11-08",
-      "source": "linked_bond_stages_proxy",
-      "confidence": 0.25,
-      "is_inferred": true,
-      "title": "董事會決議發行無擔保轉換公司債",
-      "summary": "董事會通過發行可轉債以充實營運資金或償還債務"
-    },
-    {
-      "stock_code": "3479",
-      "company_name": "安勤科技股份有限公司",
-      "short_name": "安勤三",
       "stage": "EFFECTIVE",
       "date": "2023-12-18",
       "source": "linked_bond_stages_proxy",
@@ -15922,6 +15938,20 @@
       "summary": "董事會/股東會決議: 公告本公司董事會決議發行國內第四次無擔保轉換公司債",
       "event_type": "CB_ISSUANCE",
       "published_at": "2026-09-22T154715"
+    },
+    {
+      "stock_code": "3479",
+      "company_name": "安勤",
+      "short_name": "安勤三",
+      "stage": "BOARD_RESOLUTION",
+      "date": "2026-12-18",
+      "source": "mops_wiki_db",
+      "confidence": 0.85,
+      "is_inferred": false,
+      "title": "公告本公司國內第三次無擔保轉換公司債到期還本暨終止上\r\n櫃事宜",
+      "summary": "董事會/股東會決議: 公告本公司國內第三次無擔保轉換公司債到期還本暨終止上\r\n櫃事宜",
+      "event_type": "CB_ISSUANCE",
+      "published_at": "2026-12-18T143617"
     },
     {
       "stock_code": "3483",
@@ -19510,6 +19540,20 @@
       "based_on": "2024-08-30"
     },
     {
+      "stock_code": "3701",
+      "company_name": "大眾控",
+      "short_name": "",
+      "stage": "BOARD_RESOLUTION",
+      "date": "2026-12-18",
+      "source": "mops_wiki_db",
+      "confidence": 0.85,
+      "is_inferred": false,
+      "title": "公告本公司不繼續辦理114年10月3日董事會\r\n通過之國內第三次無擔保轉換公司債發行案",
+      "summary": "董事會/股東會決議: 公告本公司不繼續辦理114年10月3日董事會\r\n通過之國內第三次無擔保轉換公司債發行案",
+      "event_type": "CB_ISSUANCE",
+      "published_at": "2026-12-18T174241"
+    },
+    {
       "stock_code": "3702",
       "company_name": "大聯大控股股份有限公司",
       "short_name": "大聯大二",
@@ -22997,18 +23041,6 @@
       "stock_code": "4566",
       "company_name": "時碩工業股份有限公司",
       "short_name": "時碩工業三",
-      "stage": "EFFECTIVE",
-      "date": "2023-10-23",
-      "source": "linked_bond_stages_proxy",
-      "confidence": 0.25,
-      "is_inferred": true,
-      "title": "金管會申報生效發行無擔保轉換公司債",
-      "summary": "可轉債申報生效，正式進入定價與發行準備期"
-    },
-    {
-      "stock_code": "4566",
-      "company_name": "時碩工業股份有限公司",
-      "short_name": "時碩工業三",
       "stage": "PRICING",
       "date": "2023-11-20",
       "source": "parsed_bonds",
@@ -23056,6 +23088,20 @@
       "summary": "董事會/股東會決議: 本公司董事會決議國內第三次無擔保轉換公司債轉換普通股\r\n之增資基準日",
       "event_type": "CB_ISSUANCE",
       "published_at": "2026-11-09T173123"
+    },
+    {
+      "stock_code": "4566",
+      "company_name": "時碩工業",
+      "short_name": "時碩工業二",
+      "stage": "EFFECTIVE",
+      "date": "2026-12-18",
+      "source": "mops_wiki_db",
+      "confidence": 0.85,
+      "is_inferred": false,
+      "title": "公告本公司申請展延國內第四次無擔保轉換公司債之募集期\r\n間三個月，業經金管會准予備查",
+      "summary": "申報生效: 公告本公司申請展延國內第四次無擔保轉換公司債之募集期\r\n間三個月，業經金管會准予備查",
+      "event_type": "CB_ISSUANCE",
+      "published_at": "2026-12-18T135750"
     },
     {
       "stock_code": "4572",
@@ -26442,6 +26488,20 @@
       "confidence": 0.3,
       "is_inferred": true,
       "based_on": "2026-07-29"
+    },
+    {
+      "stock_code": "5292",
+      "company_name": "華懋",
+      "short_name": "",
+      "stage": "BOARD_RESOLUTION",
+      "date": "2026-12-18",
+      "source": "mops_wiki_db",
+      "confidence": 0.85,
+      "is_inferred": false,
+      "title": "公告本公司董事會決議發行國內第一次無擔保轉換公司債",
+      "summary": "董事會/股東會決議: 公告本公司董事會決議發行國內第一次無擔保轉換公司債",
+      "event_type": "CB_ISSUANCE",
+      "published_at": "2026-12-18T172519"
     },
     {
       "stock_code": "5306",
@@ -41739,18 +41799,6 @@
       "stock_code": "8104",
       "company_name": "錸寶科技股份有限公司",
       "short_name": "錸寶二",
-      "stage": "BOARD_RESOLUTION",
-      "date": "2021-10-28",
-      "source": "linked_bond_stages_proxy",
-      "confidence": 0.25,
-      "is_inferred": true,
-      "title": "董事會決議發行無擔保轉換公司債",
-      "summary": "董事會通過發行可轉債以充實營運資金或償還債務"
-    },
-    {
-      "stock_code": "8104",
-      "company_name": "錸寶科技股份有限公司",
-      "short_name": "錸寶二",
       "stage": "EFFECTIVE",
       "date": "2021-12-07",
       "source": "linked_bond_stages_proxy",
@@ -41782,6 +41830,20 @@
       "is_inferred": false,
       "title": "錸寶二 issue/listing date",
       "cb_code": "81042"
+    },
+    {
+      "stock_code": "8104",
+      "company_name": "錸寶",
+      "short_name": "錸寶一",
+      "stage": "BOARD_RESOLUTION",
+      "date": "2026-12-18",
+      "source": "mops_wiki_db",
+      "confidence": 0.85,
+      "is_inferred": false,
+      "title": "公告本公司國內第二次無擔保轉換\r\n公司債到期還本暨終止上櫃事宜",
+      "summary": "董事會/股東會決議: 公告本公司國內第二次無擔保轉換\r\n公司債到期還本暨終止上櫃事宜",
+      "event_type": "CB_ISSUANCE",
+      "published_at": "2026-12-18T165736"
     },
     {
       "stock_code": "8109",
