@@ -25,7 +25,7 @@
       },
       {
         "name": "每日資料追蹤",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "status": "active",
         "description": "追蹤董事會、申報送件、訂價、競拍或詢圈、承銷、掛牌及 CBAS 拆解時程。"
       }
@@ -157,7 +157,7 @@
       },
       {
         "name": "每日資料追蹤",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "status": "active",
         "description": "追蹤董事會、申報送件、訂價、競拍或詢圈、承銷、掛牌及 CBAS 拆解時程。"
       }
@@ -177,6 +177,12 @@
     },
     "latest_news": [
       {
+        "title": "聯電(2303) 個股概覽 | 個股 - 股市 - CMoney",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WRTdEMGpRMzU1MmdaREF5RkZvOGdTd2dPQ3U1TGp6Y21RZGtGUG5kZi1VMWJ5RFlwZDBaUUxBMl9Wb0o0Ym9taDU5bzVjZzZvVWxR?oc=5",
+        "source": "CMoney",
+        "published_at": "2026-12-20T06:11:41+08:00"
+      },
+      {
         "title": "聯電（2303）做什麼？重訊記者會：砸1,389億擴充產能！成熟製程到矽光子，資本支出與擴產計畫一次掌握 - 永豐金證券",
         "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxOYzZncHBKeGlqS0d4UUpOOVNYaFdzLVg1eEFTNzhQNy05UDAxX3JZQnRQdlJhMjloLVFoQVAtU09IQnhZRkNiOGdiUl9rZEI4X3lVLUVCaFA4V2dkTExBOGJPdFQ3eXFJSU80QmdGQkNOQndzSm9HQU9uSmlxa1hVSkxvd0NpNEhiV0tjMjh2U0dGX3BpNGNkM3ZpeVpRQnBBTXhvZVZzSW1ET3JmbVV0VEVoVHFXVlQ5MVNaN3l3a2hpeFV5a0tjSVBWejBXX1NrTVlnSGpqcGx4WVRuSjljeS12R1ZhaGdvVG55bUdoX2luWE9oc01PcGU1Z2RJNmJoUGpaZ2Q3WHdDQjFIUFRuaVNJWklVeXhzOW51OWV1a0lkSzJ1VERBRjdoZFRvNG1FaDhUY1ptbU9MWXZLVThwako0cVM2OUdtanY1NUtYU2V3ZkZCQy1HYlFMVzZLcnhZaVVpOXZzZi1KaTkxN090blRKZDlpbS1IU0FsOU1PNWVWWTVmY0hYalg2ekwzMlBpQy1pMUJwdjNBUUxJazJjdGctU19PN2JHTlctaThBaElQa1Z4QjdFOVRYTzhrYVhSMVI1YXloOHhjYlhNa2ZFZWlSb1BGQWlKRC12NXpSbmtjb2tSZkVjOENKSXpRU2tqeWNoZGVWSVhmTHpRQmI5ODE5V090Q1E5TGR6QWhyazU2aFg2WFJLR01XRGhXSmNyMS1JUkZrVmdGSTBaUVFBRmJqSVNtakdHRXRLeEFtSWpUa255dktObC1Zd0t0Zw?oc=5",
         "source": "永豐金證券",
@@ -187,12 +193,6 @@
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WUGtqN0s0Z1JGdmdQeXlCdWxaQm9nbHBJM2FIUmJYOUYzN2hrYUxEVEVSU0tBckxmZmVUQzlhTEotTVN3aXNBRThQSVNQcUtqUmZyNW5vU3g?oc=5",
         "source": "CMoney",
         "published_at": "2026-12-16T18:08:34+08:00"
-      },
-      {
-        "title": "快訊／救市特效藥發威！台股、台積電黑翻紅　聯電漲停 - ETtoday財經雲",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qdVdvZVI4T01GZWcwSXJnalBUQ25WMEpFUlVmM3dWMnQ4NVhIc3k2VDJOZU83eGxYSlM0OUNvMXpKVU9qN1JidFZPMjV3VHp0aHfSAVBBVV95cUxQLWowUXlqSVY5Q1B0TzAwQ0NPVmZfdFRfdi1PSnR5ZDFUUHFwX1pndXlJWFNOVUxkcVd0WlEtcUZmdldoM3gtcjZ0S1ZlemIzdw?oc=5",
-        "source": "ETtoday財經雲",
-        "published_at": "2026-11-23T16:00:00+08:00"
       }
     ],
     "is_focus": true,
@@ -294,7 +294,7 @@
       },
       {
         "name": "每日資料追蹤",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "status": "active",
         "description": "追蹤董事會、申報送件、訂價、競拍或詢圈、承銷、掛牌及 CBAS 拆解時程。"
       }
@@ -314,22 +314,22 @@
     },
     "latest_news": [
       {
-        "title": "雍智科技（6683）法說新聞被酸成法會－熱門話題｜股市爆料同學會 - CMoney",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGV1FVbmdnY3lNWUVBaHd6YmtQTVNOaFM2Vk93MHluel9iNzQ5TlpZNTdVckt3bmVPeXg0NDlNUW9KZVlVc1FVb0kxcFZfanhaVHptZU8xUG9qRWFBYkJiakJINUI1Wm9EMnJHOTE2S3hieEtrN3Jz?oc=5",
-        "source": "CMoney",
-        "published_at": "2026-12-16T17:04:28+08:00"
-      },
-      {
         "title": "雍智科技（6683）2500跌到六百多－熱門話題｜股市爆料同學會 - CMoney",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91ZjhMUDJlclQwWTRrX0VtRlhvcWcwUWpCcHoxNHhSU0xNTE1ENWlRUXQ4WWd2Y1RTeU9lajFhdmt5dkJHOG5PRGMwVGRrX1E5SUcwdEZraHFvMTc2dmF3UU9wWnFLcUp5amNSb3cxS0VJZXlwS0V3?oc=5",
         "source": "CMoney",
         "published_at": "2026-12-16T17:02:17+08:00"
       },
       {
-        "title": "雍智科技（6683）法說開完像法會－熱門話題｜股市爆料同學會 - CMoney",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PSWJTS3NlcHlEMW43c2ptWkJ5Q0RQc0tBUHUzcm93MFVXaGY0b3lSZ0VkWF9IVV9DQlVub1RYaWZMMFZoTHZLNF9ieTVmbnllczRqTWpKNkVQbUdXNFE?oc=5",
+        "title": "雍智科技(6683)千張大戶與散戶持股比例，持股籌碼集中度查詢 - 股市爆料同學會 - CMoney",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxR2tyVUVyTnpoc1k2dU02WExHOXEtbFpsamxoQ0JlSmNXbVJNcEZrcnNWazNneExnRHZsR2YwUmxtVVZqeEpRQWRBdEdpUFA2N2pfUWwtalhxNkdpOFNubzVaTkc?oc=5",
         "source": "CMoney",
-        "published_at": "2026-12-15T13:34:09+08:00"
+        "published_at": "2026-12-14T16:00:00+08:00"
+      },
+      {
+        "title": "6683 雍智科技 - 請問這支股票何時會下市 沒量又沒價 - 股市爆料同學會 - CMoney",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDckl2UF9fU0VhMFE0YUtRVzV4NmpNdXRnSFIwYUZaay1rWTh0V3E0NzVjYWNuMjkzQ3FWSHFta0ZDNFlxTmZGVlVZVTJBX0h1OWt2VEVReGk?oc=5",
+        "source": "CMoney",
+        "published_at": "2026-12-11T14:51:02+08:00"
       }
     ],
     "is_focus": true,
