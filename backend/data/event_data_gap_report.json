@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:12:50",
+  "generated_at": "2026-12-23T17:18:04",
   "database": "D:\\bond\\backend\\data\\cb_event_master.sqlite",
   "required_stages": [
     "BOARD_RESOLUTION",
@@ -16,15 +16,15 @@
     "CBAS_ACTUAL"
   ],
   "summary": {
-    "issues": 684,
-    "events": 4014,
-    "issues_with_missing_stages": 684
+    "issues": 685,
+    "events": 4016,
+    "issues_with_missing_stages": 685
   },
   "stage_summary": {
     "BOARD_RESOLUTION": {
-      "observed_events": 216,
+      "observed_events": 218,
       "inferred_events": 514,
-      "issues_with_stage": 604
+      "issues_with_stage": 605
     },
     "FILING": {
       "observed_events": 25,
@@ -2768,6 +2768,31 @@
       "event_count": 4
     },
     {
+      "issue_id": "issue_70db9e6f6935fe57a10d",
+      "stock_code": "2451",
+      "cb_code": null,
+      "short_name": null,
+      "company_name": "創見",
+      "observed_stages": [
+        "BOARD_RESOLUTION"
+      ],
+      "inferred_stages": [],
+      "missing_stages": [
+        "FILING",
+        "EFFECTIVE",
+        "PRICING",
+        "AUCTION_BID_START",
+        "AUCTION_BID_END",
+        "BOOKBUILDING_START",
+        "BOOKBUILDING_END",
+        "BOOKBUILDING_RESULT",
+        "UNDERWRITING_NOTICE",
+        "LISTING",
+        "CBAS_ACTUAL"
+      ],
+      "event_count": 1
+    },
+    {
       "issue_id": "issue_63163f27805d951cf758",
       "stock_code": "2454",
       "cb_code": null,
@@ -4939,7 +4964,7 @@
         "LISTING",
         "CBAS_ACTUAL"
       ],
-      "event_count": 1
+      "event_count": 2
     },
     {
       "issue_id": "issue_6b7eabc29a53dd7423ef",
