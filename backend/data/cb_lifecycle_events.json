@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:18:01",
+  "generated_at": "2026-12-24T17:12:01",
   "source_files": {
     "mops_wiki_db": "mops_wiki_db.json",
     "parsed_bonds": "parsed_bonds.json",
@@ -12,8 +12,8 @@
     "Generated linked BOARD_RESOLUTION/EFFECTIVE dates are retained only as low-confidence proxy events."
   ],
   "summary": {
-    "total_events": 3882,
-    "actual_or_observed_events": 1604,
+    "total_events": 3883,
+    "actual_or_observed_events": 1605,
     "inferred_events": 2278,
     "by_stage": {
       "BOARD_RESOLUTION": 682,
@@ -21,7 +21,7 @@
       "EFFECTIVE": 571,
       "PRICING": 564,
       "FINAL_PRICING": 8,
-      "PAYMENT_BANK": 67,
+      "PAYMENT_BANK": 68,
       "AUCTION_BID_START": 77,
       "AUCTION_BID_END": 77,
       "AUCTION_RESULT_ESTIMATED": 77,
@@ -38098,6 +38098,20 @@
       "is_inferred": false,
       "title": "嘉基二 issue/listing date",
       "cb_code": "67152"
+    },
+    {
+      "stock_code": "6725",
+      "company_name": "矽科宏晟",
+      "short_name": "",
+      "stage": "PAYMENT_BANK",
+      "date": "2026-12-23",
+      "source": "mops_wiki_db",
+      "confidence": 0.85,
+      "is_inferred": false,
+      "title": "公告本公司國內第一次無擔保轉換公司債之代收價款及專戶存儲\r\n相關事宜",
+      "summary": "代收價款/專戶: 公告本公司國內第一次無擔保轉換公司債之代收價款及專戶存儲\r\n相關事宜",
+      "event_type": "CB_ISSUANCE",
+      "published_at": "2026-12-23T184627"
     },
     {
       "stock_code": "6727",

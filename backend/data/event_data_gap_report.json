@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:18:04",
+  "generated_at": "2026-12-24T17:12:04",
   "database": "D:\\bond\\backend\\data\\cb_event_master.sqlite",
   "required_stages": [
     "BOARD_RESOLUTION",
@@ -16,9 +16,9 @@
     "CBAS_ACTUAL"
   ],
   "summary": {
-    "issues": 685,
-    "events": 4016,
-    "issues_with_missing_stages": 685
+    "issues": 686,
+    "events": 4017,
+    "issues_with_missing_stages": 686
   },
   "stage_summary": {
     "BOARD_RESOLUTION": {
@@ -15586,6 +15586,32 @@
         "CBAS_ACTUAL"
       ],
       "event_count": 4
+    },
+    {
+      "issue_id": "issue_c398352cef7b7188a3da",
+      "stock_code": "6725",
+      "cb_code": null,
+      "short_name": null,
+      "company_name": "矽科宏晟",
+      "observed_stages": [
+        "PAYMENT_BANK"
+      ],
+      "inferred_stages": [],
+      "missing_stages": [
+        "BOARD_RESOLUTION",
+        "FILING",
+        "EFFECTIVE",
+        "PRICING",
+        "AUCTION_BID_START",
+        "AUCTION_BID_END",
+        "BOOKBUILDING_START",
+        "BOOKBUILDING_END",
+        "BOOKBUILDING_RESULT",
+        "UNDERWRITING_NOTICE",
+        "LISTING",
+        "CBAS_ACTUAL"
+      ],
+      "event_count": 1
     },
     {
       "issue_id": "issue_68cddec538f4851ddf3e",
