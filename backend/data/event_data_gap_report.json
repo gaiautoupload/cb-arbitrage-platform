@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:12:04",
+  "generated_at": "2026-12-25T17:11:15",
   "database": "D:\\bond\\backend\\data\\cb_event_master.sqlite",
   "required_stages": [
     "BOARD_RESOLUTION",
@@ -17,12 +17,12 @@
   ],
   "summary": {
     "issues": 686,
-    "events": 4017,
+    "events": 4020,
     "issues_with_missing_stages": 686
   },
   "stage_summary": {
     "BOARD_RESOLUTION": {
-      "observed_events": 218,
+      "observed_events": 221,
       "inferred_events": 514,
       "issues_with_stage": 605
     },
@@ -3829,7 +3829,7 @@
         "LISTING",
         "CBAS_ACTUAL"
       ],
-      "event_count": 1
+      "event_count": 2
     },
     {
       "issue_id": "issue_4c76561eb261e6ee124d",
@@ -9324,7 +9324,7 @@
         "UNDERWRITING_NOTICE",
         "CBAS_ACTUAL"
       ],
-      "event_count": 8
+      "event_count": 9
     },
     {
       "issue_id": "issue_4847d57cebf3b803495b",
@@ -12034,8 +12034,9 @@
       "stock_code": "6150",
       "cb_code": "61504",
       "short_name": "撼訊四",
-      "company_name": "撼訊科技股份有限公司",
+      "company_name": "撼訊",
       "observed_stages": [
+        "BOARD_RESOLUTION",
         "LISTING",
         "PRICING"
       ],
@@ -12056,7 +12057,7 @@
         "UNDERWRITING_NOTICE",
         "CBAS_ACTUAL"
       ],
-      "event_count": 7
+      "event_count": 8
     },
     {
       "issue_id": "issue_337e0afff0b718824334",

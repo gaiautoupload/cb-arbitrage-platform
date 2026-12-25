@@ -25,7 +25,7 @@
       },
       {
         "name": "每日資料追蹤",
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "status": "active",
         "description": "追蹤董事會、申報送件、訂價、競拍或詢圈、承銷、掛牌及 CBAS 拆解時程。"
       }
@@ -40,10 +40,16 @@
       "ma_bull": false,
       "foreign_net_5d": 256.3,
       "trust_net_5d": -500.0,
-      "volume_ratio_5v20": 0.73,
+      "volume_ratio_5v20": 0.72,
       "chip_date": "2026-12-24"
     },
     "latest_news": [
+      {
+        "title": "雙鍵(4764) 個股概覽 | 個股 - 股市 - CMoney",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWekwyR09tLWs5dzBsRk5Bc0d3WnhKRlcwOHpSZV9EcE1NQ3dfRzhBTTgwTDdpWHpabUdTbEpiLVFaemE5YldyOGRzS1B5N2NhZkV3?oc=5",
+        "source": "CMoney",
+        "published_at": "2026-12-24T11:36:37+08:00"
+      },
       {
         "title": "雙鍵（4764）深度解析：AI 伺服器與高頻通訊材料驅動，特用化學品龍頭迎向高階電子材料爆發期 - 913 理財估測站",
         "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBEc3JWM0Q3dHhUYWswWUVUblhwemFYQ3kxWWhaWUVaeFNGT08yekszY0RXUEl3Z1dSMWNKRjhHNjEzRTg?oc=5",
@@ -51,16 +57,10 @@
         "published_at": "2026-12-20T16:00:00+08:00"
       },
       {
-        "title": "雙鍵（4764）塑膠添加劑老廠變身AI材料股！CCL樹脂從M7打到M9？ - 玩股網",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yU3FNVVUtRk9CTGVldEIyenJjZHF1QWk2MjhTdVpMazRpNWJwQXh3UHBWbjNxRXc5UDdaMDZDSmRjQ2JhTG1odlUyUmJTRDFfcTcxVkpB?oc=5",
-        "source": "玩股網",
-        "published_at": "2026-11-08T16:00:00+08:00"
-      },
-      {
-        "title": "4764 雙鍵- **【AI伺服器下一波材料革命】 - 股市爆料同學會 - CMoney",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84ZWJRMGhNalpZRkFEVVVILU9hY2ZDNnQxQTQ4TnNBaVNCUkhQODZNajFSOG5iMDI0Vk9VZUp6NW9BcWUteVpKUms2a3NZS0g1QmZNQnpBa24?oc=5",
+        "title": "3105 穩懋- 雙鍵(4764)高階碳氫樹脂送樣下一款瞄準2027年春節後- 股市爆料同學會 - CMoney",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rZjRHdm1TbTc0NW04UWhYNUE0OVpFRjFuQkRmVFpBOVg3RVdDT1VqM0xlMmJPc1luUE1PNTJkYVp4ZUI1ejA5amhQbmRRa0xXNUN5MWNIZ0I?oc=5",
         "source": "CMoney",
-        "published_at": "2026-10-14T15:00:00+08:00"
+        "published_at": "2026-12-06T16:00:00+08:00"
       }
     ],
     "is_focus": true,
@@ -157,7 +157,7 @@
       },
       {
         "name": "每日資料追蹤",
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "status": "active",
         "description": "追蹤董事會、申報送件、訂價、競拍或詢圈、承銷、掛牌及 CBAS 拆解時程。"
       }
@@ -189,10 +189,10 @@
         "published_at": "2026-11-23T16:00:00+08:00"
       },
       {
-        "title": "【09:03 即時新聞】聯電(2303)股價走強，外資買盤持續成為焦點 - CMoney投資網誌",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTU9jTjhjdGRIclBGLS1WcFozWkdud3dlNGdNb3o4akdlaGZZMk82UWFrLVlVdmlTZ3hhcmRCbzlFQ2FJZ0dTYUVlSWJtUlpTR2FPd09sd2p3Y2dFemZwQzRVZDFXUTRLLUNLUmZ1OUNkdWExSWktMjd5SXV3Q0ZZbm1rb1lvWTNoNnhILUF3?oc=5",
-        "source": "CMoney投資網誌",
-        "published_at": "2026-11-22T16:00:00+08:00"
+        "title": "三大法人買賣超 – 外資買超(2303)聯電、(3008)大立光，投信買超(2412)中華電、(3037)欣興，法人合計賣超522.46億元 - 永豐金證券",
+        "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxORWNYbkJ1cnpwQUg2SXZ2YU9PZ3JzRXdGUmFPZ0o0N3RuNTZtNDdBLVk5Ml9aX19FeXpPeXJ0eXZUdUE2MWg0QWgyeUFFc0pMaU5jSTl0dUlELXB2cFAzYVlFVm01akNobXVCZFdJZUZOMjhnYldZS0xxX1I1NnFjQjJEaTBOOEVVOVhYTXVXd3Y4QThRaUc3SW9qZ1FTcWp6QnVMaXdLdXJtMkltanl6WUNkcTY4amxuX01vZzNpbmZ2cEJCQ3FnRUhIaVJQRjI5SkFmWUhKcmtNUm54c2dKVmw4QWI2eHhzY0o4SEJuQ0VadmVDVk5HcG1XQ1BOcVhNQjA5ZnlJandxa2QySWZ0VzkyanhkNkJmcUc2dUhMM2duTlVMbnJQVGtzMjFNWWdoYjRIYV9SNmQ5STA5d3hPTUJsdjk3Xy03bW1sZ2tleF9FdFRfcFg3UXhWS01ia1lxWWdUN011bDVMLUNWU1VwVTlKV3NjVGpYWGNaYkctbnhVUGRGcnlkdnJ3MDJpNmh1eTBKczhvdTBHYWdNY1gwWTVxeFBWd0ZYTFhjaHNKcGZhSDBDMWNmaTEyaUw2MENUZkVQU3lpeWdjcVJLVHoxYUhobzlrRmZxbnA2elBYTmtNSm5HaFdDeF9oNEQtUmlySWpPQWhPaTFYNGR3bVVQZHdxTk9aWHE1djdhc0FzSi1tUzBJSm5JcFNMRjFhVVZ6ZWpERGVhTXVESXl4OXFEN3VfMjdMV1pHMWNnUkdOcWZuX3NNR255SXNSajVEMHBZYTRZ?oc=5",
+        "source": "永豐金證券",
+        "published_at": "2026-11-20T16:00:00+08:00"
       }
     ],
     "is_focus": true,
@@ -292,7 +292,7 @@
       },
       {
         "name": "每日資料追蹤",
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "status": "active",
         "description": "追蹤董事會、申報送件、訂價、競拍或詢圈、承銷、掛牌及 CBAS 拆解時程。"
       }
@@ -312,6 +312,12 @@
     },
     "latest_news": [
       {
+        "title": "雍智科技(6683) 個股概覽 | 個股 - 股市 - CMoney",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aYkRjN1RvR3dfSmJqbFdtN2dEdGc4UmxnWDN3eHZRdWU1aDdsbHJkc0h6c2xUUUpkTkJxcHExcjJUVGw2TUtaYm1wUVp3Q2VZRWQ4?oc=5",
+        "source": "CMoney",
+        "published_at": "2026-12-25T07:46:27+08:00"
+      },
+      {
         "title": "雍智科技（6683）走弱後盯六字頭－熱門話題｜股市爆料同學會 - CMoney",
         "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSam5JNVNVbmNGSEltN08xeXpOOGFZMXBnTHdKUkNEaGU5QTVYbXRZRTZnbXpBdDF3S3puWWhtLTkwQjJhckctbTZhTDBWdVB4V0hCOEQ4Mk9kRUxtZm9NalZpZzRNT3dod0xOa2FncFljSmVDUEg1WkpR?oc=5",
         "source": "CMoney",
@@ -322,12 +328,6 @@
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XdVUyUlViU0xwZkZWeUw2V2VDdTJnU2xGOVhoY0k0WXE2MTlud28zN081dXpiQ0x6dHZjUkVnRlJleHdmNzd5bU5BRkYzczdVTFdaZ3BNWDE?oc=5",
         "source": "CMoney",
         "published_at": "2026-12-20T02:16:03+08:00"
-      },
-      {
-        "title": "6683 雍智科技- 送給愛甲賽的股東- 股市爆料同學會 - CMoney",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtdGM1V2hvWUxsTENUNE16Y0NLWW4xNmVwbC1NX0E5OEp2bU8xT2V2dmhUTzhtVmNmeDJ4NG16cElvc3hKaHlndmRobkpiT2dIODI3cG5vR18?oc=5",
-        "source": "CMoney",
-        "published_at": "2026-12-17T16:11:17+08:00"
       }
     ],
     "is_focus": true,

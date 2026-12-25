@@ -11365,6 +11365,94 @@
     "parsed_at": "2026-12-24T17:00:27"
   },
   {
+    "date": "2026-12-24",
+    "time": "151444",
+    "stock_code": "2755",
+    "company_name": "揚秦",
+    "event_title": "公告本公司董事會訂定國內第一次\r\n無擔保轉換公司債轉換發行新股之增資基準日",
+    "event_type": "CB_ISSUANCE",
+    "stage": "BOARD_RESOLUTION",
+    "wiki_details": {
+      "board_date": "115/12/24"
+    },
+    "sentiment": "NEUTRAL",
+    "summary": "董事會/股東會決議: 公告本公司董事會訂定國內第一次\r\n無擔保轉換公司債轉換發行新股之增資基準日",
+    "parser": "rule_v2",
+    "parsed_at": "2026-12-25T17:00:29"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "160616",
+    "stock_code": "3708",
+    "company_name": "上緯投控",
+    "event_title": "本公司庫藏股註銷減資及可轉換公司債轉換普通股\r\n變更登記完成",
+    "event_type": "OTHER",
+    "stage": "N/A",
+    "wiki_details": {},
+    "sentiment": "NEUTRAL",
+    "summary": "CB 相關公告: 本公司庫藏股註銷減資及可轉換公司債轉換普通股\r\n變更登記完成",
+    "parser": "rule_v2",
+    "parsed_at": "2026-12-25T17:00:29"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "152545",
+    "stock_code": "4542",
+    "company_name": "科嶠",
+    "event_title": "公告本公司發行國內第二次無擔保\r\n轉換公司債暨國內第三次無擔保轉換公\r\n司債，向金管會申請延長募集期間三個月",
+    "event_type": "CB_ISSUANCE",
+    "stage": "BOARD_RESOLUTION",
+    "wiki_details": {},
+    "sentiment": "NEUTRAL",
+    "summary": "董事會/股東會決議: 公告本公司發行國內第二次無擔保\r\n轉換公司債暨國內第三次無擔保轉換公\r\n司債，向金管會申請延長募集期間三個月",
+    "parser": "rule_v2",
+    "parsed_at": "2026-12-25T17:00:29"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "162424",
+    "stock_code": "6150",
+    "company_name": "撼訊",
+    "event_title": "公告本公司國內第六次無擔保轉換公司債轉換普通股\r\n之增資基準日",
+    "event_type": "CB_ISSUANCE",
+    "stage": "BOARD_RESOLUTION",
+    "wiki_details": {
+      "board_date": "115/12/24"
+    },
+    "sentiment": "NEUTRAL",
+    "summary": "董事會/股東會決議: 公告本公司國內第六次無擔保轉換公司債轉換普通股\r\n之增資基準日",
+    "parser": "rule_v2",
+    "parsed_at": "2026-12-25T17:00:29"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "122422",
+    "stock_code": "6196",
+    "company_name": "帆宣",
+    "event_title": "澄清115年12月24日經濟日報C1版報導內容",
+    "event_type": "OTHER",
+    "stage": "N/A",
+    "wiki_details": {},
+    "sentiment": "NEUTRAL",
+    "summary": "CB 相關公告: 澄清115年12月24日經濟日報C1版報導內容",
+    "parser": "rule_v2",
+    "parsed_at": "2026-12-25T17:00:29"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "162518",
+    "stock_code": "6550",
+    "company_name": "北極星藥業-KY",
+    "event_title": "本公司受邀參加國泰綜合證券舉辦之線上法人說明會說明本公司營運概況",
+    "event_type": "OTHER",
+    "stage": "N/A",
+    "wiki_details": {},
+    "sentiment": "NEUTRAL",
+    "summary": "CB 相關公告: 本公司受邀參加國泰綜合證券舉辦之線上法人說明會說明本公司營運概況",
+    "parser": "rule_v2",
+    "parsed_at": "2026-12-25T17:00:29"
+  },
+  {
     "date": "2026-02-12",
     "time": "140510",
     "stock_code": "3260",

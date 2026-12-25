@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:12:01",
+  "generated_at": "2026-12-25T17:11:13",
   "source_files": {
     "mops_wiki_db": "mops_wiki_db.json",
     "parsed_bonds": "parsed_bonds.json",
@@ -12,11 +12,11 @@
     "Generated linked BOARD_RESOLUTION/EFFECTIVE dates are retained only as low-confidence proxy events."
   ],
   "summary": {
-    "total_events": 3883,
-    "actual_or_observed_events": 1605,
-    "inferred_events": 2278,
+    "total_events": 3885,
+    "actual_or_observed_events": 1608,
+    "inferred_events": 2277,
     "by_stage": {
-      "BOARD_RESOLUTION": 682,
+      "BOARD_RESOLUTION": 684,
       "FILING": 25,
       "EFFECTIVE": 571,
       "PRICING": 564,
@@ -9066,6 +9066,20 @@
       "summary": "董事會/股東會決議: 公告本公司董事會訂定國內第一次\r\n無擔保轉換公司債轉換發行新股之增資基準日",
       "event_type": "CB_ISSUANCE",
       "published_at": "2026-11-04T133224"
+    },
+    {
+      "stock_code": "2755",
+      "company_name": "揚秦",
+      "short_name": "",
+      "stage": "BOARD_RESOLUTION",
+      "date": "2026-12-24",
+      "source": "mops_wiki_db",
+      "confidence": 0.85,
+      "is_inferred": false,
+      "title": "公告本公司董事會訂定國內第一次\r\n無擔保轉換公司債轉換發行新股之增資基準日",
+      "summary": "董事會/股東會決議: 公告本公司董事會訂定國內第一次\r\n無擔保轉換公司債轉換發行新股之增資基準日",
+      "event_type": "CB_ISSUANCE",
+      "published_at": "2026-12-24T151444"
     },
     {
       "stock_code": "2756",
@@ -22474,6 +22488,20 @@
       "published_at": "2026-09-07T152631"
     },
     {
+      "stock_code": "4542",
+      "company_name": "科嶠",
+      "short_name": "科嶠一",
+      "stage": "BOARD_RESOLUTION",
+      "date": "2026-12-24",
+      "source": "mops_wiki_db",
+      "confidence": 0.85,
+      "is_inferred": false,
+      "title": "公告本公司發行國內第二次無擔保\r\n轉換公司債暨國內第三次無擔保轉換公\r\n司債，向金管會申請延長募集期間三個月",
+      "summary": "董事會/股東會決議: 公告本公司發行國內第二次無擔保\r\n轉換公司債暨國內第三次無擔保轉換公\r\n司債，向金管會申請延長募集期間三個月",
+      "event_type": "CB_ISSUANCE",
+      "published_at": "2026-12-24T152545"
+    },
+    {
       "stock_code": "4549",
       "company_name": "桓達科技股份有限公司",
       "short_name": "桓達一",
@@ -29559,18 +29587,6 @@
       "stock_code": "6150",
       "company_name": "撼訊科技股份有限公司",
       "short_name": "撼訊六",
-      "stage": "BOARD_RESOLUTION",
-      "date": "2023-12-22",
-      "source": "linked_bond_stages_proxy",
-      "confidence": 0.25,
-      "is_inferred": true,
-      "title": "董事會決議發行無擔保轉換公司債",
-      "summary": "董事會通過發行可轉債以充實營運資金或償還債務"
-    },
-    {
-      "stock_code": "6150",
-      "company_name": "撼訊科技股份有限公司",
-      "short_name": "撼訊六",
       "stage": "EFFECTIVE",
       "date": "2024-02-01",
       "source": "linked_bond_stages_proxy",
@@ -29602,6 +29618,20 @@
       "is_inferred": false,
       "title": "撼訊六 issue/listing date",
       "cb_code": "61506"
+    },
+    {
+      "stock_code": "6150",
+      "company_name": "撼訊",
+      "short_name": "撼訊四",
+      "stage": "BOARD_RESOLUTION",
+      "date": "2026-12-24",
+      "source": "mops_wiki_db",
+      "confidence": 0.85,
+      "is_inferred": false,
+      "title": "公告本公司國內第六次無擔保轉換公司債轉換普通股\r\n之增資基準日",
+      "summary": "董事會/股東會決議: 公告本公司國內第六次無擔保轉換公司債轉換普通股\r\n之增資基準日",
+      "event_type": "CB_ISSUANCE",
+      "published_at": "2026-12-24T162424"
     },
     {
       "stock_code": "6156",
