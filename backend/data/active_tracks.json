@@ -25,23 +25,23 @@
       },
       {
         "name": "每日資料追蹤",
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "status": "active",
         "description": "追蹤董事會、申報送件、訂價、競拍或詢圈、承銷、掛牌及 CBAS 拆解時程。"
       }
     ],
     "performance": null,
     "market_snapshot": {
-      "date": "2026-12-28",
-      "close": 69.4,
-      "ma5": 73.02,
-      "ma10": 74.97,
-      "ma20": 84.91,
+      "date": "2026-12-29",
+      "close": 72.4,
+      "ma5": 71.78,
+      "ma10": 74.39,
+      "ma20": 83.85,
       "ma_bull": false,
-      "foreign_net_5d": 398.4,
+      "foreign_net_5d": 375.3,
       "trust_net_5d": -500.0,
-      "volume_ratio_5v20": 0.59,
-      "chip_date": "2026-12-28"
+      "volume_ratio_5v20": 0.56,
+      "chip_date": "2026-12-29"
     },
     "latest_news": [
       {
@@ -77,24 +77,24 @@
       "cb_stage_date": null,
       "added_at": "2026-07-16",
       "market": {
-        "date": "2026-12-28",
-        "close": 69.4,
-        "ma5": 73.02,
-        "ma10": 74.97,
-        "ma20": 84.91,
-        "ma60": 125.27,
+        "date": "2026-12-29",
+        "close": 72.4,
+        "ma5": 71.78,
+        "ma10": 74.39,
+        "ma20": 83.85,
+        "ma60": 123.4,
         "ma_bull": false,
-        "momentum_20d_pct": -20.96,
-        "distance_from_60d_high_pct": -66.39,
-        "volume_ratio_5v20": 0.66
+        "momentum_20d_pct": -22.65,
+        "distance_from_60d_high_pct": -64.94,
+        "volume_ratio_5v20": 0.63
       },
       "top1": {
-        "chip_date": "2026-12-28",
-        "foreign_net_5d_shares": 398358.0,
-        "foreign_net_20d_shares": -320605.0,
+        "chip_date": "2026-12-29",
+        "foreign_net_5d_shares": 375294.0,
+        "foreign_net_20d_shares": -324510.0,
         "trust_net_5d_shares": -500000.0,
         "trust_net_20d_shares": -500000.0,
-        "foreign_consecutive_buy_days": 2,
+        "foreign_consecutive_buy_days": 3,
         "trust_consecutive_buy_days": 0,
         "latest_trust_buy_pct_capital": 0.0,
         "share_count_date": "2025-12-31",
@@ -157,42 +157,42 @@
       },
       {
         "name": "每日資料追蹤",
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "status": "active",
         "description": "追蹤董事會、申報送件、訂價、競拍或詢圈、承銷、掛牌及 CBAS 拆解時程。"
       }
     ],
     "performance": null,
     "market_snapshot": {
-      "date": "2026-12-28",
-      "close": 81.6,
-      "ma5": 84.1,
-      "ma10": 83.74,
-      "ma20": 86.84,
+      "date": "2026-12-29",
+      "close": 84.8,
+      "ma5": 83.34,
+      "ma10": 83.97,
+      "ma20": 86.5,
       "ma_bull": false,
-      "foreign_net_5d": -77123.1,
-      "trust_net_5d": 66840.0,
-      "volume_ratio_5v20": 0.71,
-      "chip_date": "2026-12-28"
+      "foreign_net_5d": -41707.8,
+      "trust_net_5d": 37093.8,
+      "volume_ratio_5v20": 0.69,
+      "chip_date": "2026-12-29"
     },
     "latest_news": [
       {
-        "title": "聯電（2303）做什麼？重訊記者會：砸1,389億擴充產能！成熟製程到矽光子，資本支出與擴產計畫一次掌握 - 永豐金證券",
-        "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxOYzZncHBKeGlqS0d4UUpOOVNYaFdzLVg1eEFTNzhQNy05UDAxX3JZQnRQdlJhMjloLVFoQVAtU09IQnhZRkNiOGdiUl9rZEI4X3lVLUVCaFA4V2dkTExBOGJPdFQ3eXFJSU80QmdGQkNOQndzSm9HQU9uSmlxa1hVSkxvd0NpNEhiV0tjMjh2U0dGX3BpNGNkM3ZpeVpRQnBBTXhvZVZzSW1ET3JmbVV0VEVoVHFXVlQ5MVNaN3l3a2hpeFV5a0tjSVBWejBXX1NrTVlnSGpqcGx4WVRuSjljeS12R1ZhaGdvVG55bUdoX2luWE9oc01PcGU1Z2RJNmJoUGpaZ2Q3WHdDQjFIUFRuaVNJWklVeXhzOW51OWV1a0lkSzJ1VERBRjdoZFRvNG1FaDhUY1ptbU9MWXZLVThwako0cVM2OUdtanY1NUtYU2V3ZkZCQy1HYlFMVzZLcnhZaVVpOXZzZi1KaTkxN090blRKZDlpbS1IU0FsOU1PNWVWWTVmY0hYalg2ekwzMlBpQy1pMUJwdjNBUUxJazJjdGctU19PN2JHTlctaThBaElQa1Z4QjdFOVRYTzhrYVhSMVI1YXloOHhjYlhNa2ZFZWlSb1BGQWlKRC12NXpSbmtjb2tSZkVjOENKSXpRU2tqeWNoZGVWSVhmTHpRQmI5ODE5V090Q1E5TGR6QWhyazU2aFg2WFJLR01XRGhXSmNyMS1JUkZrVmdGSTBaUVFBRmJqSVNtakdHRXRLeEFtSWpUa255dktObC1Zd0t0Zw?oc=5",
+        "title": "聯電（2303）做什麼？砸1,389億擴充產能，股價能否順利表態？成熟製程到矽光子，資本支出與擴產計畫一次掌握 - 永豐金證券",
+        "url": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxQVWROekZCTEM4bnJfNnFsRGV6Rm84UkFsNDhqNkRMaUZITVdaQ1JDaWVlci0zT3V4djgzeGJMaU9USHNGRWh3S2l6eTA5SEVZS1lSSldxbS03eUlYRGdheXNtZC1BakFqNkdkN1J4N0pRbVI5bnFIZzZPcjJoeFdoVE1oQm9sQzRvQThBQkpvaHpnWXo5NDI0Z1VRMUJQQmRoWUpyd3AtU1JEQm9QV24zT1h1VWZNUnZLdjRKOFhGV0VySjRrNDljUFNIcEgyaVIwcVBUZ2hKZ25xVnVHQ2FTSXFmdjN1WEFrZUNDUFM1UG0tMkdwcWdqQTRkeU9ZWUVuX2owOGI5SktYLXFrZE9QcjVoR1A0dkpRSnctU3V0Y3ZjSTV3ZkRLQWRmY1ZfdmhzYlNBbkVLM3Z4Q2l6YXUyZjEwSi1ady0wMlFCQUVNN0dxWkZ3VHA3MVVKZ1o1NGtpY1FCOG5qMWJSdHRsTUpRSFlNS2trWTBQRUJLSFZ3b19TS21rYXpmZkoxZi1penBnLW1OT1dmbEhHOERUT1dEQV90V1dKVW5Bcl9CaTVXYTExbTF2NUhRVGczalFmRjdFR25FQ1lBQm9URk9SaDl1b1RfN1hxeE15NU55bXVxQmJJUnptSTg3djVpY3IweGQzUzR6eHpnQjVjd2o2SWRrRzFETHFjZnN3dVdFNzNjdzNmN3R0VnFxbWltVURaYktETUFRYmc4OVFxSWdVbHBaX0lTdGFTM3hwanZpNkpQOG5feXdvR1h4bHBnWE1mS1BqQllzOHZKVEcwenRaYm4zVDY5YjE4Q25GbmMtb3lCOUFQZw?oc=5",
         "source": "永豐金證券",
-        "published_at": "2026-12-17T08:37:28+08:00"
+        "published_at": "2026-12-28T16:13:17+08:00"
+      },
+      {
+        "title": "聯電友達群創...股價腰斬「裝死躺平」最危險！老手曝1秘技避險「200萬護1000萬」：不砍股票也能把錢賺回來 - 今周刊",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNnVTZkNRVFVsVlZtLXBjNmZlc3BDLWtQQ0R6LVBIam5YNXlIQmZubDR6cmxwdWNpSGtLUUNHM0RLZmk1ZU9KdGllanNDRGJZbUpoSmRoWGlZNHl3QnY4eVFpNk11ekhSeHRtcTVrbjh0UTl5TGlxRF9teHpkbVFxMQ?oc=5",
+        "source": "今周刊",
+        "published_at": "2026-12-08T16:00:00+08:00"
       },
       {
         "title": "2303 聯電 - 12/1(二) 投信 - 股市爆料同學會 - CMoney",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IZk5GVm5ueDU2MXZKVFpQb2dDWmRqT0RzUE5ZVFVDaVpSS0RHQTltN3RYdDIxMnVnWGhIaElGVVFYZmJRM1NtRUxyWVJ6TzBWSTJVcFZXeU8?oc=5",
         "source": "CMoney",
         "published_at": "2026-11-30T16:00:00+08:00"
-      },
-      {
-        "title": "快訊／救市特效藥發威！台股、台積電黑翻紅　聯電漲停 - ETtoday財經雲",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qdVdvZVI4T01GZWcwSXJnalBUQ25WMEpFUlVmM3dWMnQ4NVhIc3k2VDJOZU83eGxYSlM0OUNvMXpKVU9qN1JidFZPMjV3VHp0aHfSAVBBVV95cUxQLWowUXlqSVY5Q1B0TzAwQ0NPVmZfdFRfdi1PSnR5ZDFUUHFwX1pndXlJWFNOVUxkcVd0WlEtcUZmdldoM3gtcjZ0S1ZlemIzdw?oc=5",
-        "source": "ETtoday財經雲",
-        "published_at": "2026-11-23T16:00:00+08:00"
       }
     ],
     "is_focus": true,
@@ -209,26 +209,26 @@
       "cb_stage_date": "2026-06-03",
       "added_at": "2026-07-16",
       "market": {
-        "date": "2026-12-28",
-        "close": 81.6,
-        "ma5": 84.1,
-        "ma10": 83.74,
-        "ma20": 86.84,
-        "ma60": 106.29,
+        "date": "2026-12-29",
+        "close": 84.8,
+        "ma5": 83.34,
+        "ma10": 83.97,
+        "ma20": 86.5,
+        "ma60": 105.01,
         "ma_bull": false,
-        "momentum_20d_pct": -6.74,
-        "distance_from_60d_high_pct": -49.47,
-        "volume_ratio_5v20": 0.77
+        "momentum_20d_pct": -7.42,
+        "distance_from_60d_high_pct": -47.49,
+        "volume_ratio_5v20": 0.74
       },
       "top1": {
-        "chip_date": "2026-12-28",
-        "foreign_net_5d_shares": -77123085.0,
-        "foreign_net_20d_shares": -116444788.0,
-        "trust_net_5d_shares": 66840041.0,
-        "trust_net_20d_shares": 134104383.0,
-        "foreign_consecutive_buy_days": 1,
+        "chip_date": "2026-12-29",
+        "foreign_net_5d_shares": -41707778.0,
+        "foreign_net_20d_shares": -108999664.0,
+        "trust_net_5d_shares": 37093814.0,
+        "trust_net_20d_shares": 112941139.0,
+        "foreign_consecutive_buy_days": 2,
         "trust_consecutive_buy_days": 0,
-        "latest_trust_buy_pct_capital": -0.0244,
+        "latest_trust_buy_pct_capital": -0.016,
         "share_count_date": "2025-12-31",
         "outstanding_shares": 12588156300.0,
         "revenue_month": "2026-11",
@@ -292,25 +292,31 @@
       },
       {
         "name": "每日資料追蹤",
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "status": "active",
         "description": "追蹤董事會、申報送件、訂價、競拍或詢圈、承銷、掛牌及 CBAS 拆解時程。"
       }
     ],
     "performance": null,
     "market_snapshot": {
-      "date": "2026-12-28",
-      "close": 628.0,
-      "ma5": 678.8,
-      "ma10": 693.4,
-      "ma20": 739.75,
+      "date": "2026-12-29",
+      "close": 670.0,
+      "ma5": 665.0,
+      "ma10": 692.3,
+      "ma20": 734.95,
       "ma_bull": false,
-      "foreign_net_5d": 6.2,
-      "trust_net_5d": 1.0,
-      "volume_ratio_5v20": 0.62,
-      "chip_date": "2026-12-28"
+      "foreign_net_5d": 47.9,
+      "trust_net_5d": 0.0,
+      "volume_ratio_5v20": 0.68,
+      "chip_date": "2026-12-29"
     },
     "latest_news": [
+      {
+        "title": "6683 雍智科技- 真的爛- 股市爆料同學會 - CMoney",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12RUE0Y3NWeE5hUE9NQ21nZVZGcDlhVDFpak4yVUN4R1AwNjJoSnZUMmgxemdQSWVHMmRvYm9GSVUxLVBhT3NmanBoZFBNYkFaQWkxdlZFOHk?oc=5",
+        "source": "CMoney",
+        "published_at": "2026-12-28T21:21:51+08:00"
+      },
       {
         "title": "6683 雍智科技- 股市最新爆料，掌握股友們對眾個股股價、技術分析、新聞的第一手... - 股市爆料同學會 - CMoney",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1keWxmYTB0YURVclZxcWVzcGZpbzJ2aWdocXhIYlVFLUdQWEdLMUxjbjRMMTh0dWhoeURMQUttT1hxRUY0SVo1QW1tZFN0QzM2TWthalJTTmM?oc=5",
@@ -322,12 +328,6 @@
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RcUVneFBwN0M5TlY3N2RsNUhWdUVpc2c5WnVYYXpmaGl2bmZGbkc0ekJpWV9Na2lBYktfUmVIMi1OendpUGliajZnejI3VDN6MjFEZmNvWHNMV0xWM1RRb1cwcGhCN0QxcjRDOFRZLUpXOUtnSGtZ?oc=5",
         "source": "CMoney",
         "published_at": "2026-12-25T21:53:56+08:00"
-      },
-      {
-        "title": "6683 雍智科技- 爛到無話可說- 股市爆料同學會 - CMoney",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBocDBwT3RYa21rV2xqaXg0VlRFcU9RamMzWXFNMGtWeXJMNk5uRzNLSE9OVm1ucWNVU19sQi1zUlVCdjlTZmZOajRHVnNreFVyU19JWVp6U2o?oc=5",
-        "source": "CMoney",
-        "published_at": "2026-12-23T21:04:57+08:00"
       }
     ],
     "is_focus": true,
@@ -344,24 +344,24 @@
       "cb_stage_date": "2026-07-08",
       "added_at": "2026-07-16",
       "market": {
-        "date": "2026-12-28",
-        "close": 628.0,
-        "ma5": 678.8,
-        "ma10": 693.4,
-        "ma20": 739.75,
-        "ma60": 965.0,
+        "date": "2026-12-29",
+        "close": 670.0,
+        "ma5": 665.0,
+        "ma10": 692.3,
+        "ma20": 734.95,
+        "ma60": 949.92,
         "ma_bull": false,
-        "momentum_20d_pct": -9.9,
-        "distance_from_60d_high_pct": -60.13,
-        "volume_ratio_5v20": 0.69
+        "momentum_20d_pct": -12.53,
+        "distance_from_60d_high_pct": -55.48,
+        "volume_ratio_5v20": 0.74
       },
       "top1": {
-        "chip_date": "2026-12-28",
-        "foreign_net_5d_shares": 6230.0,
-        "foreign_net_20d_shares": 76297.0,
-        "trust_net_5d_shares": 1000.0,
-        "trust_net_20d_shares": -53000.0,
-        "foreign_consecutive_buy_days": 1,
+        "chip_date": "2026-12-29",
+        "foreign_net_5d_shares": 47898.0,
+        "foreign_net_20d_shares": -43196.0,
+        "trust_net_5d_shares": 0.0,
+        "trust_net_20d_shares": -1000.0,
+        "foreign_consecutive_buy_days": 2,
         "trust_consecutive_buy_days": 0,
         "latest_trust_buy_pct_capital": 0.0,
         "share_count_date": "2025-12-31",
@@ -381,15 +381,15 @@
       "long_strategy": {
         "state": "avoid",
         "action": "暫不建立長線部位",
-        "score": 3,
+        "score": 2,
         "max_score": 11,
         "positives": [
           "外資近5日買超",
-          "投信近5日買超",
           "最新月營收正成長"
         ],
         "risks": [
-          "均線尚未多頭排列"
+          "均線尚未多頭排列",
+          "投信近5日未買超"
         ],
         "exit_rules": [
           "獲利達100%分批出場",
@@ -876,8 +876,8 @@
     ],
     "performance": {
       "buy_price": 119.5,
-      "current_price": 93.6,
-      "return_pct": -21.67,
+      "current_price": 88.3,
+      "return_pct": -26.11,
       "state": "holding",
       "capital": 1000000.0
     },

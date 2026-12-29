@@ -11453,6 +11453,64 @@
     "parsed_at": "2026-12-25T17:00:29"
   },
   {
+    "date": "2026-12-28",
+    "time": "134517",
+    "stock_code": "1316",
+    "company_name": "上曜",
+    "event_title": "公告本公司國內第六次有擔保轉換公司債受託人異動",
+    "event_type": "OTHER",
+    "stage": "N/A",
+    "wiki_details": {},
+    "sentiment": "NEUTRAL",
+    "summary": "CB 相關公告: 公告本公司國內第六次有擔保轉換公司債受託人異動",
+    "parser": "rule_v2",
+    "parsed_at": "2026-12-29T17:00:26"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "143212",
+    "stock_code": "2059",
+    "company_name": "川湖",
+    "event_title": "公告本公司申請展延國內第三次無擔保轉換公司債募集期間",
+    "event_type": "CB_ISSUANCE",
+    "stage": "FINAL_PRICING",
+    "wiki_details": {},
+    "sentiment": "BULLISH",
+    "summary": "最終訂價: 公告本公司申請展延國內第三次無擔保轉換公司債募集期間",
+    "parser": "rule_v2",
+    "parsed_at": "2026-12-29T17:00:26"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "143230",
+    "stock_code": "2059",
+    "company_name": "川湖",
+    "event_title": "公告本公司申請展延國內第四次無擔保轉換公司債募集期間",
+    "event_type": "CB_ISSUANCE",
+    "stage": "FINAL_PRICING",
+    "wiki_details": {},
+    "sentiment": "BULLISH",
+    "summary": "最終訂價: 公告本公司申請展延國內第四次無擔保轉換公司債募集期間",
+    "parser": "rule_v2",
+    "parsed_at": "2026-12-29T17:00:26"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "141841",
+    "stock_code": "6873",
+    "company_name": "泓德能源",
+    "event_title": "公告本公司決議買回國內第二次無擔保轉換公司債",
+    "event_type": "OTHER",
+    "stage": "N/A",
+    "wiki_details": {
+      "board_date": "民國115年12月28日"
+    },
+    "sentiment": "NEUTRAL",
+    "summary": "CB 相關公告: 公告本公司決議買回國內第二次無擔保轉換公司債",
+    "parser": "rule_v2",
+    "parsed_at": "2026-12-29T17:00:26"
+  },
+  {
     "date": "2026-02-12",
     "time": "140510",
     "stock_code": "3260",

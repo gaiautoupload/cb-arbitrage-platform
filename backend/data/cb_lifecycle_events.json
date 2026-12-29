@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:12:13",
+  "generated_at": "2026-12-29T17:14:42",
   "source_files": {
     "mops_wiki_db": "mops_wiki_db.json",
     "parsed_bonds": "parsed_bonds.json",
@@ -12,21 +12,21 @@
     "Generated linked BOARD_RESOLUTION/EFFECTIVE dates are retained only as low-confidence proxy events."
   ],
   "summary": {
-    "total_events": 3885,
-    "actual_or_observed_events": 1608,
-    "inferred_events": 2277,
+    "total_events": 3890,
+    "actual_or_observed_events": 1611,
+    "inferred_events": 2279,
     "by_stage": {
-      "BOARD_RESOLUTION": 684,
+      "BOARD_RESOLUTION": 685,
       "FILING": 25,
-      "EFFECTIVE": 571,
-      "PRICING": 564,
-      "FINAL_PRICING": 8,
+      "EFFECTIVE": 572,
+      "PRICING": 565,
+      "FINAL_PRICING": 9,
       "PAYMENT_BANK": 68,
       "AUCTION_BID_START": 77,
       "AUCTION_BID_END": 77,
       "AUCTION_RESULT_ESTIMATED": 77,
       "BOOKBUILDING_RESULT": 1,
-      "LISTING": 572,
+      "LISTING": 573,
       "CBAS_PROXY_START": 387,
       "CBAS_PROXY_END": 387,
       "T_PLUS_19_EXIT_PROXY": 387
@@ -3764,6 +3764,20 @@
       "summary": "董事會/股東會決議: 本公司擬認購子公司川益科技(股)公司（下稱「川益科技」）現金增資所發行之\r\n普通股新股",
       "event_type": "CB_ISSUANCE",
       "published_at": "2026-10-30T162805"
+    },
+    {
+      "stock_code": "2059",
+      "company_name": "川湖",
+      "short_name": "",
+      "stage": "FINAL_PRICING",
+      "date": "2026-12-28",
+      "source": "mops_wiki_db",
+      "confidence": 0.85,
+      "is_inferred": false,
+      "title": "公告本公司申請展延國內第三次無擔保轉換公司債募集期間",
+      "summary": "最終訂價: 公告本公司申請展延國內第三次無擔保轉換公司債募集期間",
+      "event_type": "CB_ISSUANCE",
+      "published_at": "2026-12-28T143212"
     },
     {
       "stock_code": "2061",
@@ -22878,6 +22892,30 @@
     },
     {
       "stock_code": "4556",
+      "company_name": "旭然國際股份有限公司",
+      "short_name": "旭然三",
+      "stage": "BOARD_RESOLUTION",
+      "date": "2026-10-16",
+      "source": "linked_bond_stages_proxy",
+      "confidence": 0.25,
+      "is_inferred": true,
+      "title": "董事會決議發行無擔保轉換公司債",
+      "summary": "董事會通過發行可轉債以充實營運資金或償還債務"
+    },
+    {
+      "stock_code": "4556",
+      "company_name": "旭然國際股份有限公司",
+      "short_name": "旭然三",
+      "stage": "EFFECTIVE",
+      "date": "2026-11-26",
+      "source": "linked_bond_stages_proxy",
+      "confidence": 0.25,
+      "is_inferred": true,
+      "title": "金管會申報生效發行無擔保轉換公司債",
+      "summary": "可轉債申報生效，正式進入定價與發行準備期"
+    },
+    {
+      "stock_code": "4556",
       "company_name": "旭然",
       "short_name": "旭然一",
       "stage": "AUCTION_BID_START",
@@ -22914,6 +22952,30 @@
       "confidence": 0.35,
       "is_inferred": true,
       "serial": "115085"
+    },
+    {
+      "stock_code": "4556",
+      "company_name": "旭然國際股份有限公司",
+      "short_name": "旭然三",
+      "stage": "PRICING",
+      "date": "2026-12-29",
+      "source": "parsed_bonds",
+      "confidence": 0.65,
+      "is_inferred": false,
+      "title": "旭然三 announcement/pricing date",
+      "cb_code": "45563"
+    },
+    {
+      "stock_code": "4556",
+      "company_name": "旭然國際股份有限公司",
+      "short_name": "旭然三",
+      "stage": "LISTING",
+      "date": "2026-12-31",
+      "source": "parsed_bonds",
+      "confidence": 0.65,
+      "is_inferred": false,
+      "title": "旭然三 issue/listing date",
+      "cb_code": "45563"
     },
     {
       "stock_code": "4564",
