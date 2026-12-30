@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:14:45",
+  "generated_at": "2026-12-30T17:15:52",
   "database": "D:\\bond\\backend\\data\\cb_event_master.sqlite",
   "required_stages": [
     "BOARD_RESOLUTION",
@@ -17,12 +17,12 @@
   ],
   "summary": {
     "issues": 687,
-    "events": 4025,
+    "events": 4027,
     "issues_with_missing_stages": 687
   },
   "stage_summary": {
     "BOARD_RESOLUTION": {
-      "observed_events": 221,
+      "observed_events": 222,
       "inferred_events": 515,
       "issues_with_stage": 606
     },
@@ -13000,7 +13000,7 @@
         "LISTING",
         "CBAS_ACTUAL"
       ],
-      "event_count": 1
+      "event_count": 2
     },
     {
       "issue_id": "issue_81d1980b2775f0474dab",
@@ -17816,6 +17816,7 @@
       "observed_stages": [
         "BOARD_RESOLUTION",
         "LISTING",
+        "PAYMENT_BANK",
         "PRICING"
       ],
       "inferred_stages": [
@@ -17835,7 +17836,7 @@
         "UNDERWRITING_NOTICE",
         "CBAS_ACTUAL"
       ],
-      "event_count": 8
+      "event_count": 9
     },
     {
       "issue_id": "issue_db05bdea5c494db92e21",

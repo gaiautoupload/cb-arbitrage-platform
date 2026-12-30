@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:14:42",
+  "generated_at": "2026-12-30T17:15:49",
   "source_files": {
     "mops_wiki_db": "mops_wiki_db.json",
     "parsed_bonds": "parsed_bonds.json",
@@ -12,16 +12,16 @@
     "Generated linked BOARD_RESOLUTION/EFFECTIVE dates are retained only as low-confidence proxy events."
   ],
   "summary": {
-    "total_events": 3890,
-    "actual_or_observed_events": 1611,
+    "total_events": 3892,
+    "actual_or_observed_events": 1613,
     "inferred_events": 2279,
     "by_stage": {
-      "BOARD_RESOLUTION": 685,
+      "BOARD_RESOLUTION": 686,
       "FILING": 25,
       "EFFECTIVE": 572,
       "PRICING": 565,
       "FINAL_PRICING": 9,
-      "PAYMENT_BANK": 68,
+      "PAYMENT_BANK": 69,
       "AUCTION_BID_START": 77,
       "AUCTION_BID_END": 77,
       "AUCTION_RESULT_ESTIMATED": 77,
@@ -31798,6 +31798,20 @@
       "published_at": "2026-11-10T182746"
     },
     {
+      "stock_code": "6222",
+      "company_name": "立軒",
+      "short_name": "",
+      "stage": "BOARD_RESOLUTION",
+      "date": "2026-12-29",
+      "source": "mops_wiki_db",
+      "confidence": 0.85,
+      "is_inferred": false,
+      "title": "公告本公司115年第四次股東臨時會重要決議事項",
+      "summary": "董事會/股東會決議: 公告本公司115年第四次股東臨時會重要決議事項",
+      "event_type": "PRIVATE_CB_ISSUANCE",
+      "published_at": "2026-12-29T181829"
+    },
+    {
       "stock_code": "6224",
       "company_name": "聚鼎科技股份有限公司",
       "short_name": "聚鼎一",
@@ -43056,6 +43070,20 @@
       "summary": "董事會/股東會決議: 公告本公司董事會決議發行國內第二次無擔保轉換公司債",
       "event_type": "CB_ISSUANCE",
       "published_at": "2026-11-04T171026"
+    },
+    {
+      "stock_code": "8255",
+      "company_name": "朋程",
+      "short_name": "朋程一",
+      "stage": "PAYMENT_BANK",
+      "date": "2026-12-29",
+      "source": "mops_wiki_db",
+      "confidence": 0.85,
+      "is_inferred": false,
+      "title": "公告本公司國內第二次無擔保轉換公司債代收價款行庫及\r\n存儲專戶行庫",
+      "summary": "代收價款/專戶: 公告本公司國內第二次無擔保轉換公司債代收價款行庫及\r\n存儲專戶行庫",
+      "event_type": "CB_ISSUANCE",
+      "published_at": "2026-12-29T151612"
     },
     {
       "stock_code": "8271",
